@@ -1,0 +1,214 @@
+{
+  "Total_Raw_STRING_Lines_Scanned": 13715404,
+  "Total_Standard_Interactome_Edges_Score_400": 929472,
+  "Total_High_Confidence_Edges_Score_700": 236930,
+  "Total_Unique_Proteins_in_Interactome": 19488,
+  "RHD_Seed_Genes_Count": 586,
+  "RHD_Subnetwork_Edges_Count": 67106,
+  "RHD_Subnetwork_Nodes_Count": 11740,
+  "Top_RHD_Signaling_Hubs": [
+    {
+      "Gene": "ACTB",
+      "Degree_in_RHD_Subnet": 1852
+    },
+    {
+      "Gene": "TNF",
+      "Degree_in_RHD_Subnet": 1561
+    },
+    {
+      "Gene": "IL6",
+      "Degree_in_RHD_Subnet": 1377
+    },
+    {
+      "Gene": "HSP90AA1",
+      "Degree_in_RHD_Subnet": 1292
+    },
+    {
+      "Gene": "IL1B",
+      "Degree_in_RHD_Subnet": 1220
+    },
+    {
+      "Gene": "CD4",
+      "Degree_in_RHD_Subnet": 1126
+    },
+    {
+      "Gene": "IFNG",
+      "Degree_in_RHD_Subnet": 1049
+    },
+    {
+      "Gene": "NFKB1",
+      "Degree_in_RHD_Subnet": 963
+    },
+    {
+      "Gene": "MAPK3",
+      "Degree_in_RHD_Subnet": 943
+    },
+    {
+      "Gene": "CD8A",
+      "Degree_in_RHD_Subnet": 921
+    },
+    {
+      "Gene": "TGFB1",
+      "Degree_in_RHD_Subnet": 845
+    },
+    {
+      "Gene": "MMP9",
+      "Degree_in_RHD_Subnet": 755
+    },
+    {
+      "Gene": "MAPK1",
+      "Degree_in_RHD_Subnet": 667
+    },
+    {
+      "Gene": "IL4",
+      "Degree_in_RHD_Subnet": 655
+    },
+    {
+      "Gene": "RELA",
+      "Degree_in_RHD_Subnet": 651
+    },
+    {
+      "Gene": "ICAM1",
+      "Degree_in_RHD_Subnet": 642
+    },
+    {
+      "Gene": "SMAD3",
+      "Degree_in_RHD_Subnet": 611
+    },
+    {
+      "Gene": "ITGB1",
+      "Degree_in_RHD_Subnet": 610
+    },
+    {
+      "Gene": "SMAD4",
+      "Degree_in_RHD_Subnet": 585
+    },
+    {
+      "Gene": "SMARCA4",
+      "Degree_in_RHD_Subnet": 559
+    },
+    {
+      "Gene": "SMAD2",
+      "Degree_in_RHD_Subnet": 550
+    },
+    {
+      "Gene": "IL17A",
+      "Degree_in_RHD_Subnet": 535
+    },
+    {
+      "Gene": "TRAF6",
+      "Degree_in_RHD_Subnet": 515
+    },
+    {
+      "Gene": "MRNIP",
+      "Degree_in_RHD_Subnet": 506
+    },
+    {
+      "Gene": "GATA3",
+      "Degree_in_RHD_Subnet": 486
+    }
+  ],
+  "Top_Global_Human_Interactome_Hubs": [
+    {
+      "Gene": "TP53",
+      "Degree_in_Interactome": 2267
+    },
+    {
+      "Gene": "GAPDH",
+      "Degree_in_Interactome": 1937
+    },
+    {
+      "Gene": "ACTB",
+      "Degree_in_Interactome": 1852
+    },
+    {
+      "Gene": "AKT1",
+      "Degree_in_Interactome": 1820
+    },
+    {
+      "Gene": "MYC",
+      "Degree_in_Interactome": 1579
+    },
+    {
+      "Gene": "UBA52",
+      "Degree_in_Interactome": 1563
+    },
+    {
+      "Gene": "TNF",
+      "Degree_in_Interactome": 1561
+    },
+    {
+      "Gene": "CTNNB1",
+      "Degree_in_Interactome": 1547
+    },
+    {
+      "Gene": "RPS27A",
+      "Degree_in_Interactome": 1545
+    },
+    {
+      "Gene": "EGFR",
+      "Degree_in_Interactome": 1527
+    },
+    {
+      "Gene": "SRC",
+      "Degree_in_Interactome": 1451
+    },
+    {
+      "Gene": "UBC",
+      "Degree_in_Interactome": 1397
+    },
+    {
+      "Gene": "IL6",
+      "Degree_in_Interactome": 1377
+    },
+    {
+      "Gene": "UBB",
+      "Degree_in_Interactome": 1303
+    },
+    {
+      "Gene": "HSP90AA1",
+      "Degree_in_Interactome": 1292
+    },
+    {
+      "Gene": "INS",
+      "Degree_in_Interactome": 1284
+    },
+    {
+      "Gene": "ALB",
+      "Degree_in_Interactome": 1265
+    },
+    {
+      "Gene": "IL1B",
+      "Degree_in_Interactome": 1220
+    },
+    {
+      "Gene": "STAT3",
+      "Degree_in_Interactome": 1183
+    },
+    {
+      "Gene": "HSP90AB1",
+      "Degree_in_Interactome": 1153
+    },
+    {
+      "Gene": "PRKACA",
+      "Degree_in_Interactome": 1131
+    },
+    {
+      "Gene": "CD4",
+      "Degree_in_Interactome": 1126
+    },
+    {
+      "Gene": "ESR1",
+      "Degree_in_Interactome": 1096
+    },
+    {
+      "Gene": "JUN",
+      "Degree_in_Interactome": 1088
+    },
+    {
+      "Gene": "H3C13",
+      "Degree_in_Interactome": 1067
+    }
+  ],
+  "Execution_Time_Seconds": 11.95
+}

@@ -1,0 +1,1978 @@
+locus_tag	gene	product	protein_id
+M28_Spy0001	dnaA	chromosomal replication initiator protein	
+M28_Spy0002	dnaN	DNA polymerase III, beta chain	AAX71116.1
+M28_Spy0003	M28_Spy0003	hypothetical cytosolic protein	AAX71117.1
+M28_Spy0004	M28_Spy0004	GTP-binding protein	AAX71118.1
+M28_Spy0005	pth	peptidyl-tRNA hydrolase	AAX71119.1
+M28_Spy0006	trcF	transcription-repair coupling factor	AAX71120.1
+M28_Spy0007	M28_Spy0007	ribosome-associated heat shock protein	AAX71121.1
+M28_Spy0008	divIC	cell division protein	AAX71122.1
+M28_Spy0009	M28_Spy0009	hypothetical protein	AAX71123.1
+M28_Spy0010	M28_Spy0010	conserved hypothetical protein	AAX71124.1
+M28_Spy0011	tilS	tRNA(Ile)-lysidine synthetase	AAX71125.1
+M28_Spy0012	hpt	hypoxanthine-guanine phosphoribosyltransferase	AAX71126.1
+M28_Spy0013	ftsH	cell division protein	AAX71127.1
+M28_Spy0014	M28_Spy0014	amino acid permease	AAX71128.1
+M28_Spy0015	M28_Spy0015	hypothetical protein	AAX71129.1
+M28_SpyR0001	M28_SpyR0001	16S small subunit ribosomal RNA	AAX71130.1
+M28_SpyT0001	M28_SpyT0001	tRNA-Ala	
+M28_SpyR0002	M28_SpyR0002	23S large subunit ribosomal RNA	
+M28_SpyR0003	M28_SpyR0003	5S RNA	
+M28_SpyT0002	M28_SpyT0002	tRNA-Val	
+M28_SpyT0003	M28_SpyT0003	tRNA-Asp	
+M28_SpyT0004	M28_SpyT0004	tRNA-Lys	
+M28_SpyT0005	M28_SpyT0005	tRNA-Leu	
+M28_SpyT0006	M28_SpyT0006	tRNA-Thr	
+M28_SpyT0007	M28_SpyT0007	tRNA-Gly	
+M28_SpyT0008	M28_SpyT0008	tRNA-Leu	
+M28_SpyT0009	M28_SpyT0009	tRNA-Arg	
+M28_SpyT0010	M28_SpyT0010	tRNA-Pro	
+M28_SpyR0004	M28_SpyR0004	16S small subunit ribosomal RNA	
+M28_SpyT0011	M28_SpyT0011	tRNA-Ala	
+M28_SpyR0005	M28_SpyR0005	23S large subunit ribosomal RNA	
+M28_SpyR0006	M28_SpyR0006	5S RNA	
+M28_SpyT0012	M28_SpyT0012	tRNA-Val	
+M28_SpyT0013	M28_SpyT0013	tRNA-Asp	
+M28_SpyT0014	M28_SpyT0014	tRNA-Lys	
+M28_SpyT0015	M28_SpyT0015	tRNA-Leu	
+M28_SpyT0016	M28_SpyT0016	tRNA-Thr	
+M28_SpyT0017	M28_SpyT0017	tRNA-Gly	
+M28_SpyT0018	M28_SpyT0018	tRNA-Leu	
+M28_SpyT0019	M28_SpyT0019	tRNA-Arg	
+M28_SpyT0020	M28_SpyT0020	tRNA-Pro	
+M28_SpyT0021	M28_SpyT0021	tRNA-Met	
+M28_SpyT0022	M28_SpyT0022	tRNA-Met	
+M28_SpyT0024	M28_SpyT0024	tRNA-Met	
+M28_SpyT0025	M28_SpyT0025	tRNA-Phe	
+M28_SpyT0026	M28_SpyT0026	tRNA-Gly	
+M28_SpyT0027	M28_SpyT0027	tRNA-Ile	
+M28_SpyT0028	M28_SpyT0028	tRNA-Ser	
+M28_Spy0017	sibA	secreted protein	
+M28_Spy0018	prsA	ribose-phosphate pyrophosphokinase	AAX71131.1
+M28_Spy0019	recO	DNA repair protein	AAX71132.1
+M28_Spy0020	plsX	fatty acid/phospholipid synthesis protein	AAX71133.1
+M28_Spy0021	acpP.1	acyl carrier protein	AAX71134.1
+M28_Spy0022	purC	phosphoribosylaminoimidazole-succinocarboxamide synthase	AAX71135.1
+M28_Spy0023	purL	phosphoribosylformylglycinamidine synthase	AAX71136.1
+M28_Spy0024	purF	amidophosphoribosyltransferase	AAX71137.1
+M28_Spy0025	purM	phosphoribosylformylglycinamidine cyclo-ligase	AAX71138.1
+M28_Spy0026	purN	phosphoribosylglycinamide formyltransferase	AAX71139.1
+M28_Spy0027	purH	phosphoribosylaminoimidazolecarboxamide formyltransferase	AAX71140.1
+M28_Spy0028	M28_Spy0028	IMP cyclohydrolase	AAX71141.1
+M28_Spy0029	purD	autolysin	AAX71142.1
+M28_Spy0030	purE	phosphoribosylamine--glycine ligase	AAX71143.1
+M28_Spy0031	purK	phosphoribosylaminoimidazole carboxylase catalytic subunit	AAX71144.1
+M28_Spy0032	M28_Spy0032	phosphoribosylaminoimidazole carboxylase ATPase subunit	AAX71145.1
+M28_Spy0033	purB	hypothetical protein	AAX71146.1
+M28_Spy0034	M28_Spy0034	adenylosuccinate lyase	AAX71147.1
+M28_Spy0035	ruvB	transcriptional regulator	AAX71148.1
+M28_Spy0036	M28_Spy0036	holliday junction DNA helicase	AAX71149.1
+M28_Spy0037	M28_Spy0037	protein tyrosine phosphatase	AAX71150.1
+M28_Spy0038	M28_Spy0038	hypothetical membrane associated protein	AAX71151.1
+M28_Spy0039	M28_Spy0039	acyltransferase family	AAX71152.1
+M28_Spy0040	adhA	acetaldehyde dehydrogenase [acetylating]	AAX71153.1
+M28_Spy0041	M28_Spy0041	alcohol dehydrogenase	AAX71154.1
+M28_Spy0042	rpsJ	Na+ driven multidrug efflux pump	AAX71155.1
+M28_Spy0043	rplC	SSU ribosomal protein S10P	AAX71156.1
+M28_Spy0044	rplD	LSU ribosomal protein L3P	AAX71157.1
+M28_Spy0045	rplW	LSU ribosomal protein L4P	AAX71158.1
+M28_Spy0046	rplB	LSU ribosomal protein L23P	AAX71159.1
+M28_Spy0047	rpsS	LSU ribosomal protein L2P	AAX71160.1
+M28_Spy0048	rplV	SSU ribosomal protein S19P	AAX71161.1
+M28_Spy0049	rpsC	LSU ribosomal protein L22P	AAX71162.1
+M28_Spy0050	rplP	SSU ribosomal protein S3P	AAX71163.1
+M28_Spy0051	rpmC	LSU ribosomal protein L16P	AAX71164.1
+M28_Spy0052	rpsQ	LSU ribosomal protein L29P	AAX71165.1
+M28_Spy0053	rplN	SSU ribosomal protein S17P	AAX71166.1
+M28_Spy0054	rplX	LSU ribosomal protein L14P	AAX71167.1
+M28_Spy0055	rplE	LSU ribosomal protein L24P	AAX71168.1
+M28_Spy0056	rpsN	LSU ribosomal protein L5P	AAX71169.1
+M28_Spy0057	rpsH	SSU ribosomal protein S14P	AAX71170.1
+M28_Spy0058	rplF	SSU ribosomal protein S8P	AAX71171.1
+M28_Spy0059	rplR	LSU ribosomal protein L6P	AAX71172.1
+M28_Spy0060	rpsE	LSU ribosomal protein L18P	AAX71173.1
+M28_Spy0061	rpmD	SSU ribosomal protein S5P	AAX71174.1
+M28_Spy0062	rplO	LSU ribosomal protein L30P	AAX71175.1
+M28_Spy0063	secY	LSU ribosomal protein L15P	AAX71176.1
+M28_Spy0064	adk	protein translocase subunit	AAX71177.1
+M28_Spy0065	infA	adenylate kinase	AAX71178.1
+M28_Spy0066	rpmJ	bacterial protein translation initiation factor 1 (IF-1)	AAX71179.1
+M28_Spy0067	rpsM	LSU ribosomal protein L36P	AAX71180.1
+M28_Spy0068	rpsK	SSU ribosomal protein S13P	AAX71181.1
+M28_Spy0069	rpoA	SSU ribosomal protein S11P	AAX71182.1
+M28_Spy0070	rplQ	DNA-directed RNA polymerase alpha chain	AAX71183.1
+M28_Spy0071	M28_Spy0071	LSU ribosomal protein L17P	AAX71184.1
+M28_SpyR0007	M28_SpyR0007	hypothetical protein	AAX71185.1
+M28_SpyT0029	M28_SpyT0029	16S small subunit ribosomal RNA	
+M28_SpyR0008	M28_SpyR0008	tRNA-Ala	
+M28_SpyR0009	M28_SpyR0009	23S large subunit ribosomal RNA	
+M28_SpyT0030	M28_SpyT0030	5S RNA	
+M28_SpyT0031	M28_SpyT0031	tRNA-Val	
+M28_SpyT0032	M28_SpyT0032	tRNA-Gly	
+M28_SpyT0033	M28_SpyT0033	tRNA-Ile	
+M28_SpyT0035	M28_SpyT0035	tRNA-Glu	
+M28_SpyT0036	M28_SpyT0036	tRNA-Met	
+M28_SpyT0037	M28_SpyT0037	tRNA-Phe	
+M28_SpyT0038	M28_SpyT0038	tRNA-Tyr	
+M28_SpyT0039	M28_SpyT0039	tRNA-Trp	
+M28_SpyT0040	M28_SpyT0040	tRNA-His	
+M28_SpyT0041	M28_SpyT0041	tRNA-Gln	
+M28_Spy0072	M28_Spy0072	tRNA-Leu	
+M28_Spy0073	M28_Spy0073	hypothetical protein	AAX71186.1
+M28_Spy0074	M28_Spy0074	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase	AAX71187.1
+M28_Spy0075	adcR	4-diphosphocytidyl-2-C-methyl-D-erythritol kinase	AAX71188.1
+M28_Spy0076	adcC	transcriptional regulator, MarR family	AAX71189.1
+M28_Spy0077	adcB	high-affinity zinc uptake system ATP-binding protein	AAX71190.1
+M28_Spy0078	M28_Spy0078	high-affinity zinc uptake system membrane protein	AAX71191.1
+M28_Spy0079	tyrS	bis(5'-nucleosyl)-tetraphosphatase (asymmetrical)	AAX71192.1
+M28_Spy0080	pbp1b	tyrosyl-tRNA synthetase	AAX71193.1
+M28_Spy0081	rpoB	multimodular transpeptidase-transglycosylase PBP 1B	AAX71194.1
+M28_Spy0082	rpoC	DNA-directed RNA polymerase beta chain	AAX71195.1
+M28_Spy0083	M28_Spy0083	DNA-directed RNA polymerase beta' chain	AAX71196.1
+M28_Spy0084	comYA	putative DNA binding protein	AAX71197.1
+M28_Spy0085	comYB	ComG operon protein 1	AAX71198.1
+M28_Spy0086	comYC	ComG operon protein 2	AAX71199.1
+M28_Spy0087	M28_Spy0087	ComG operon protein 3	AAX71200.1
+M28_Spy0088	M28_Spy0088	ComG operon protein 4	AAX71201.1
+M28_Spy0089	comYD	hypothetical protein	AAX71202.1
+M28_Spy0090	M28_Spy0090	ComG operon protein 6	AAX71203.1
+M28_Spy0091	M28_Spy0091	ComG operon protein 6	AAX71204.1
+M28_Spy0092	ackA	adenine-specific methyltransferase	AAX71205.1
+M28_Spy0093	M28_Spy0093	acetate kinase	AAX71206.1
+M28_Spy0094	proC	hypothetical protein	AAX71207.1
+M28_Spy0095	pepA	pyrroline-5-carboxylate reductase	AAX71208.1
+M28_Spy0096	M28_Spy0096	glutamyl aminopeptidase	AAX71209.1
+M28_Spy0097	M28_Spy0097	hypothetical protein	AAX71210.1
+M28_Spy0098	trx.1	hypothetical membrane associated protein	AAX71211.1
+M28_Spy0099	M28_Spy0099	thioredoxin	AAX71212.1
+M28_Spy0100	ssb	tRNA binding domain protein	AAX71213.1
+M28_Spy0101	M28_Spy0101	single-strand DNA binding protein	AAX71214.1
+M28_Spy0102	M28_Spy0102	deoxyguanosine kinase	AAX71215.1
+M28_Spy0103	M28_Spy0103	tRNA-dihydrouridine synthase	AAX71216.1
+M28_Spy0104	rofA	putative HSP33	AAX71217.1
+M28_Spy0105	sfb1	transcriptional regulator	AAX71218.1
+M28_Spy0106	M28_Spy0106	fibronectin binding protein 1	AAX71219.1
+M28_Spy0107	cpa	sortase	AAX71220.1
+M28_Spy0108	M28_Spy0108	collagen-binding protein	AAX71221.1
+M28_Spy0109	M28_Spy0109	signal peptidase I	AAX71222.1
+M28_Spy0110	eftLSL.B	hypothetical protein	AAX71223.1
+M28_Spy0111	M28_Spy0111	hypothetical exported protein	AAX71224.1
+M28_Spy0112	M28_Spy0112	hypothetical protein	AAX71225.1
+M28_Spy0113	prtF2	transcriptional regulator, AraC family	AAX71226.1
+M28_Spy0114	M28_Spy0114	fibronectin binding protein	AAX71227.1
+M28_Spy0115	atoE	hypothetical protein	AAX71228.1
+M28_Spy0116	M28_Spy0116	short-chain fatty acids transporter	AAX71229.1
+M28_Spy0117	M28_Spy0117	transcriptional regulator, LysR family	AAX71230.1
+M28_Spy0118	atoD.2	acetyl-CoA acetyltransferase	AAX71231.1
+M28_Spy0119	M28_Spy0119	acetate CoA-transferase alpha subunit	AAX71232.1
+M28_Spy0120	M28_Spy0120	acetyl-CoA:acetoacetyl-CoA transferase beta subunit	AAX71233.1
+M28_Spy0121	M28_Spy0121	putative DNA-binding protein	AAX71234.1
+M28_Spy0122	sloR	translation initiation inhibitor	AAX71235.1
+M28_Spy0123	M28_Spy0123	transcriptional regulator	AAX71236.1
+M28_Spy0124	ntpI	hypothetical protein	AAX71237.1
+M28_Spy0125	ntpK	V-type sodium ATP synthase subunit I	AAX71238.1
+M28_Spy0126	ntpE	V-type sodium ATP synthase subunit K	AAX71239.1
+M28_Spy0127	ntpC	V-type sodium ATP synthase subunit E	AAX71240.1
+M28_Spy0128	ntpF	V-type ATP synthase subunit C	AAX71241.1
+M28_Spy0129	ntpA	V-type sodium ATP synthase subunit F	AAX71242.1
+M28_Spy0130	ntpB	V-type sodium ATP synthase subunit A	AAX71243.1
+M28_Spy0131	ntpD	V-type sodium ATP synthase subunit B	AAX71244.1
+M28_Spy0132	M28_Spy0132	V-type sodium ATP synthase subunit D	AAX71245.1
+M28_Spy0133	M28_Spy0133	toxic anion resistance protein	AAX71246.1
+M28_Spy0134	purA	hypothetical membrane associated protein	AAX71247.1
+M28_Spy0135	M28_Spy0135	adenylosuccinate synthetase	AAX71248.1
+M28_Spy0136	nusG	nucleoside-binding protein	AAX71249.1
+M28_Spy0137	nga	transcription antitermination protein	AAX71250.1
+M28_Spy0138	M28_Spy0138	NAD glycohydrolase	AAX71251.1
+M28_Spy0139	slo	hypothetical protein	AAX71252.1
+M28_Spy0140	M28_Spy0140	streptolysin O	AAX71253.1
+M28_Spy0141	M28_Spy0141	hypothetical protein	AAX71254.1
+M28_Spy0142	M28_Spy0142	hypothetical protein	AAX71255.1
+M28_Spy0143	M28_Spy0143	hypothetical protein	AAX71256.1
+M28_Spy0144	metB	hypothetical protein	AAX71257.1
+M28_Spy0145	leuS	cystathionine beta-lyase	AAX71258.1
+M28_Spy0146	M28_Spy0146	leucyl-tRNA synthetase	AAX71259.1
+M28_Spy0147	M28_Spy0147	PTS system, 3-keto-L-gulonate specific IIC component	AAX71260.1
+M28_Spy0148	M28_Spy0148	PTS system, 3-keto-L-gulonate specific IIB component	AAX71261.1
+M28_Spy0149	M28_Spy0149	PTS system, 3-keto-L-gulonate specific IIA component	AAX71262.1
+M28_Spy0150	M28_Spy0150	3-keto-L-gulonate-6-phosphate decarboxylase	AAX71263.1
+M28_Spy0151	araD	L-xylulose 5-phosphate 3-epimerase	AAX71264.1
+M28_Spy0152	M28_Spy0152	L-ribulose-5-phosphate 4-epimerase	AAX71265.1
+M28_Spy0153	M28_Spy0153	hypothetical protein	AAX71266.1
+M28_Spy0154	M28_Spy0154	transcription antiterminator, BglG family	AAX71267.1
+M28_Spy0155	opuAA	metal-dependent hydrolase	AAX71268.1
+M28_Spy0156	opuABC	glycine betaine transport ATP-binding protein	AAX71269.1
+M28_Spy0157	polA	glycine betaine transport system permease protein	AAX71270.1
+M28_Spy0158	M28_Spy0158	DNA polymerase I	AAX71271.1
+M28_Spy0159	perR	CoA binding protein	AAX71272.1
+M28_Spy0160	vlg	ferric uptake regulation protein	AAX71273.1
+M28_Spy0161	M28_Spy0161	trans-acting positive regulator	AAX71274.1
+M28_Spy0162	M28_Spy0162	PAPS reductase	AAX71275.1
+M28_Spy0163	M28_Spy0163	ParB-like nuclease	AAX71276.1
+M28_Spy0164	M28_Spy0164	transposase	AAX71277.1
+M28_Spy0165	M28_Spy0165	transposase	AAX71278.1
+M28_Spy0166	M28_Spy0166	transposase	AAX71279.1
+M28_Spy0167	M28_Spy0167	transposase	AAX71280.1
+M28_Spy0168	nadC	putative malonate permease	AAX71281.1
+M28_Spy0169	M28_Spy0169	carboxylating nicotinate-nucleotide pyrophosphorylase	AAX71282.1
+M28_Spy0170	M28_Spy0170	transposase	AAX71283.1
+M28_Spy0171	M28_Spy0171	transposase	AAX71284.1
+M28_Spy0172	M28_Spy0172	integral membrane protein	AAX71285.1
+M28_Spy0173	tgt	hypothetical protein	AAX71286.1
+M28_Spy0174	M28_Spy0174	queuine tRNA-ribosyltransferase	AAX71287.1
+M28_Spy0175	M28_Spy0175	zinc finger protein	AAX71288.1
+M28_Spy0176	M28_Spy0176	BioY	AAX71289.1
+M28_Spy0177	M28_Spy0177	metal-dependent hydrolase	AAX71290.1
+M28_Spy0178	M28_Spy0178	tRNA-specific adenosine deaminase	AAX71291.1
+M28_Spy0179	M28_Spy0179	transglutaminase/protease-like protein	AAX71292.1
+M28_Spy0180	speG	hypothetical cytosolic protein	AAX71293.1
+M28_Spy0181	M28_Spy0181	exotoxin type G precursor	AAX71294.1
+M28_Spy0182	M28_Spy0182	hypothetical membrane associated protein	AAX71295.1
+M28_Spy0183	pgi	hypothetical cytosolic protein	AAX71296.1
+M28_Spy0184	M28_Spy0184	glucose-6-phosphate isomerase	AAX71297.1
+M28_Spy0185	M28_Spy0185	RofA-related transcriptional regulator	AAX71298.1
+M28_Spy0186	M28_Spy0186	hypothetical cytosolic protein	AAX71299.1
+M28_Spy0187	hasC.2	integral membrane protein	AAX71300.1
+M28_Spy0188	gpsA	UTP-glucose-1-phosphate uridylyltransferase	AAX71301.1
+M28_Spy0189	M28_Spy0189	glycerol-3-phosphate dehydrogenase [NAD(P)+]	AAX71302.1
+M28_Spy0190	M28_Spy0190	transcriptional regulator, MarR family	AAX71303.1
+M28_Spy0191	M28_Spy0191	ABC transporter ATP-binding and permease protein	AAX71304.1
+M28_Spy0192	M28_Spy0192	ABC transporter ATP-binding and permease protein	AAX71305.1
+M28_Spy0193	M28_Spy0193	hypothetical cytosolic protein	AAX71306.1
+M28_Spy0194	radA	deoxyuridine 5'-triphosphate nucleotidohydrolase	AAX71307.1
+M28_Spy0195	M28_Spy0195	DNA repair protein	AAX71308.1
+M28_Spy0196	M28_Spy0196	carbonic anhydrase	AAX71309.1
+M28_Spy0197	gltX	hypothetical protein	AAX71310.1
+M28_Spy0198	fasB	glutamyl-tRNA synthetase	AAX71311.1
+M28_Spy0199	fasC	sensory transduction protein kinase	AAX71312.1
+M28_Spy0200	fasA	sensory transduction protein kinase	AAX71313.1
+M28_Spy0201	fasX	response regulator	AAX71314.1
+M28_Spy0202	M28_Spy0202	ribonuclease P protein component	AAX71315.1
+M28_Spy0203	M28_Spy0203	conserved hypothetical protein	AAX71316.1
+M28_Spy0204	M28_Spy0204	Jag protein	AAX71317.1
+M28_Spy0205	rpmH	hypothetical protein	AAX71318.1
+M28_Spy0206	M28_Spy0206	LSU ribosomal protein L34P	AAX71319.1
+M28_Spy0207	M28_Spy0207	N-acetylmannosamine-6-phosphate 2-epimerase	AAX71320.1
+M28_Spy0208	M28_Spy0208	N-acetylneuraminate-binding protein	AAX71321.1
+M28_Spy0209	M28_Spy0209	N-acetylneuraminate transport system permease protein	AAX71322.1
+M28_Spy0210	M28_Spy0210	N-acetylneuraminate transport system permease protein	AAX71323.1
+M28_Spy0211	nanH	hypothetical membrane spanning protein	AAX71324.1
+M28_Spy0212	M28_Spy0212	N-acetylneuraminate lyase	AAX71325.1
+M28_Spy0213	M28_Spy0213	transcriptional regulator	AAX71326.1
+M28_Spy0214	tatD	transcriptional regulator, RpiR family	AAX71327.1
+M28_Spy0215	M28_Spy0215	sec-independent protein translocase protein	AAX71328.1
+M28_Spy0216	ksgA	ribonuclease M5	AAX71329.1
+M28_Spy0217	M28_Spy0217	dimethyladenosine transferase	AAX71330.1
+M28_Spy0218	rpe	GTPase	AAX71331.1
+M28_Spy0219	M28_Spy0219	ribulose-phosphate 3-epimerase	AAX71332.1
+M28_Spy0220	M28_Spy0220	thiamin pyrophosphokinase	AAX71333.1
+M28_Spy0221	cbf	rmuC family protein	AAX71334.1
+M28_Spy0222	purR	CMP-binding factor	AAX71335.1
+M28_Spy0223	prgA	pur operon repressor	AAX71336.1
+M28_Spy0224	rpsL	surface exclusion protein	AAX71337.1
+M28_Spy0225	rpsG	SSU ribosomal protein S12P	AAX71338.1
+M28_Spy0226	fus	SSU ribosomal protein S7P	AAX71339.1
+M28_Spy0227	plr	protein translation elongation factor G	AAX71340.1
+M28_Spy0228	M28_Spy0228	glyceraldehyde 3-phosphate dehydrogenase	AAX71341.1
+M28_Spy0229	M28_Spy0229	hypothetical protein	AAX71342.1
+M28_Spy0230	M28_Spy0230	amino acid transport ATP-binding protein	AAX71343.1
+M28_Spy0231	M28_Spy0231	amino acid ABC transporter permease protein	AAX71344.1
+M28_Spy0232	M28_Spy0232	hypothetical membrane spanning protein	AAX71345.1
+M28_Spy0233	bacA	hypothetical protein	AAX71346.1
+M28_Spy0234	mecA	putative undecaprenol kinase	AAX71347.1
+M28_Spy0235	M28_Spy0235	negative regulator of genetic competence	AAX71348.1
+M28_Spy0236	rgpG	undecaprenyl-phosphate alpha-N-acetylglucosaminephosphotransferase	AAX71349.1
+M28_Spy0237	M28_Spy0237	hypothetical cytosolic protein	AAX71350.1
+M28_Spy0238	M28_Spy0238	ABC transporter ATP-binding protein	AAX71351.1
+M28_Spy0239	nifS3	ABC transporter-associated protein	AAX71352.1
+M28_Spy0240	nifU	selenocysteine lyase	AAX71353.1
+M28_Spy0241	M28_Spy0241	IscU	AAX71354.1
+M28_Spy0242	M28_Spy0242	ABC transporter-associated protein	AAX71355.1
+M28_Spy0243	dacA2	D-alanyl-D-alanine carboxypeptidase	AAX71356.1
+M28_Spy0244	oppA	D-alanyl-D-alanine carboxypeptidase	AAX71357.1
+M28_Spy0245	oppB	oligopeptide-binding protein	AAX71358.1
+M28_Spy0246	oppC	oligopeptide transport system permease protein	AAX71359.1
+M28_Spy0247	oppD	oligopeptide transport system permease protein	AAX71360.1
+M28_Spy0248	oppF	oligopeptide transport ATP-binding protein	AAX71361.1
+M28_Spy0249	M28_Spy0249	oligopeptide transport ATP-binding protein	AAX71362.1
+M28_Spy0250	M28_Spy0250	transposase	AAX71363.1
+M28_SpyR0010	M28_SpyR0010	hypothetical protein	AAX71364.1
+M28_SpyT0042	M28_SpyT0042	16S small subunit ribosomal RNA	
+M28_SpyR0011	M28_SpyR0011	tRNA-Ala	
+M28_SpyR0012	M28_SpyR0012	23S large subunit ribosomal RNA	
+M28_SpyT0043	M28_SpyT0043	5S RNA	
+M28_SpyT0044	M28_SpyT0044	tRNA-Asn	
+M28_Spy0251	comX	tRNA-Arg	
+M28_Spy0252	M28_Spy0252	competence-specific sigma factor ComX	AAX71365.1
+M28_Spy0253	M28_Spy0253	putative lipase	AAX71366.1
+M28_Spy0254	M28_Spy0254	GTP-binding protein	AAX71367.1
+M28_Spy0255	nadD	hypothetical RNA binding protein	AAX71368.1
+M28_Spy0256	M28_Spy0256	nicotinate-nucleotide adenylyltransferase	AAX71369.1
+M28_Spy0257	M28_Spy0257	HAD superfamily	AAX71370.1
+M28_Spy0258	M28_Spy0258	iojap protein family	AAX71371.1
+M28_Spy0259	M28_Spy0259	methyltransferase	AAX71372.1
+M28_Spy0260	M28_Spy0260	hypothetical cytosolic protein	AAX71373.1
+M28_Spy0261	M28_Spy0261	hypothetical protein	AAX71374.1
+M28_Spy0262	M28_Spy0262	hypothetical cytosolic protein	AAX71375.1
+M28_Spy0263	M28_Spy0263	ABC transporter substrate-binding protein	AAX71376.1
+M28_Spy0264	M28_Spy0264	ABC transporter substrate-binding protein	AAX71377.1
+M28_Spy0265	M28_Spy0265	ABC transporter ATP-binding protein	AAX71378.1
+M28_Spy0266	braB	ABC transporter permease protein	AAX71379.1
+M28_Spy0267	M28_Spy0267	branched-chain amino acid transport system carrier protein	AAX71380.1
+M28_Spy0268	M28_Spy0268	serine/threonine sodium symporter	AAX71381.1
+M28_Spy0269	M28_Spy0269	potassium uptake protein KtrA	AAX71382.1
+M28_Spy0270	gidB	potassium uptake protein KtrB	AAX71383.1
+M28_Spy0271	lemA	glucose inhibited division protein B	AAX71384.1
+M28_Spy0272	M28_Spy0272	hypothetical protein	AAX71385.1
+M28_Spy0273	M28_Spy0273	heat shock protein HtpX	AAX71386.1
+M28_Spy0274	covR	hypothetical cytosolic protein	AAX71387.1
+M28_Spy0275	covS	response regulator	AAX71388.1
+M28_Spy0276	M28_Spy0276	transmembrane histidine kinase	AAX71389.1
+M28_Spy0277	dnaB	putative regulatory protein	AAX71390.1
+M28_Spy0278	dnaI	replicative DNA helicase	AAX71391.1
+M28_Spy0279	pgdA	primosomal protein	AAX71392.1
+M28_Spy0280	snf	GTP-binding protein	AAX71393.1
+M28_Spy0281	M28_Spy0281	phage-related DNA helicase	AAX71394.1
+M28_Spy0282	murC	hypothetical cytosolic protein	AAX71395.1
+M28_Spy0283	M28_Spy0283	UDP-N-acetylmuramate--alanine ligase	AAX71396.1
+M28_Spy0284	M28_Spy0284	acetyltransferase GNAT family	AAX71397.1
+M28_Spy0285	greA	aminodeoxychorismate lyase family	AAX71398.1
+M28_Spy0286	M28_Spy0286	transcription elongation factor	AAX71399.1
+M28_Spy0287	M28_Spy0287	inner membrane protein	AAX71400.1
+M28_Spy0288	M28_Spy0288	acylphosphatase	AAX71401.1
+M28_Spy0289	M28_Spy0289	23S rRNA methyltransferase	AAX71402.1
+M28_Spy0290	M28_Spy0290	hydrolase (HAD superfamily)	AAX71403.1
+M28_Spy0291	M28_Spy0291	integral membrane protein	AAX71404.1
+M28_Spy0292	glr	hypothetical exported protein	AAX71405.1
+M28_Spy0293	M28_Spy0293	glutamate racemase	AAX71406.1
+M28_Spy0294	M28_Spy0294	xanthosine triphosphate pyrophosphatase	AAX71407.1
+M28_Spy0295	M28_Spy0295	putative phosphoesterase	AAX71408.1
+M28_Spy0296	M28_Spy0296	CBS domain containing protein	AAX71409.1
+M28_Spy0297	M28_Spy0297	DNA integration/recombination/invertion protein	AAX71410.1
+M28_Spy0298	M28_Spy0298	hypothetical cytosolic protein	AAX71411.1
+M28_Spy0299	M28_Spy0299	hypothetical cytosolic protein	AAX71412.1
+M28_Spy0300	M28_Spy0300	ribosomal large subunit pseudouridine synthase B	AAX71413.1
+M28_Spy0301	M28_Spy0301	hypothetical cytosolic protein	AAX71414.1
+M28_Spy0302	M28_Spy0302	23S rRNA methyltransferase	AAX71415.1
+M28_Spy0303	M28_Spy0303	riboflavin transporter	AAX71416.1
+M28_Spy0304	M28_Spy0304	phosphatidylglycerophosphatase B-like protein	AAX71417.1
+M28_Spy0305	M28_Spy0305	Fe-S oxidoreductase	AAX71418.1
+M28_Spy0306	hlyX	SAM-dependent methyltransferase	AAX71419.1
+M28_Spy0307	pflC	putative hemolysin	AAX71420.1
+M28_Spy0308	ppaC	pyruvate formate-lyase activating enzyme	AAX71421.1
+M28_Spy0309	M28_Spy0309	manganese-dependent inorganic pyrophosphatase	AAX71422.1
+M28_Spy0310	fhuG	hypothetical cytosolic protein	AAX71423.1
+M28_Spy0311	fhuB	ferrichrome transport system permease protein	AAX71424.1
+M28_Spy0312	fhuD	ferrichrome transport system permease protein	AAX71425.1
+M28_Spy0313	fhuA	ferrichrome-binding protein	AAX71426.1
+M28_Spy0314	murE	ferrichrome transport ATP-binding protein	AAX71427.1
+M28_Spy0315	M28_Spy0315	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--lysine ligase	AAX71428.1
+M28_Spy0316	upp	polysaccharides and teichoic acids export protein	AAX71429.1
+M28_Spy0317	clpP	uracil phosphoribosyltransferase	AAX71430.1
+M28_Spy0318	M28_Spy0318	ATP-dependent Clp protease proteolytic subunit	AAX71431.1
+M28_Spy0319	tmk	hypothetical cytosolic protein	AAX71432.1
+M28_Spy0320	dnaX	thymidylate kinase	AAX71433.1
+M28_Spy0321	M28_Spy0321	DNA polymerase III, delta' subunit	AAX71434.1
+M28_Spy0322	M28_Spy0322	signal peptidase-like protein	AAX71435.1
+M28_Spy0323	M28_Spy0323	hypothetical protein	AAX71436.1
+M28_Spy0324	M28_Spy0324	corrin/porphyrin methyltransferase	AAX71437.1
+M28_Spy0325	cutC	hypothetical membrane associated protein	AAX71438.1
+M28_Spy0326	M28_Spy0326	copper homeostasis protein	AAX71439.1
+M28_Spy0327	exoA	arsenate reductase family protein	AAX71440.1
+M28_Spy0328	lctO	exodeoxyribonuclease III	AAX71441.1
+M28_Spy0329	prtS	L-lactate oxidase	AAX71442.1
+M28_Spy0330	M28_Spy0330	lactocepin	AAX71443.1
+M28_Spy0331	M28_Spy0331	hypothetical protein	AAX71444.1
+M28_Spy0332	metS	permease	AAX71445.1
+M28_Spy0333	M28_Spy0333	methionyl-tRNA synthetase	AAX71446.1
+M28_Spy0334	nrdF.1	hypothetical protein	AAX71447.1
+M28_Spy0335	nrdI	ribonucleoside-diphosphate reductase beta chain	AAX71448.1
+M28_Spy0336	nrdE.1	hypothetical protein	AAX71449.1
+M28_Spy0337	spyA	ribonucleoside-diphosphate reductase alpha chain	AAX71450.1
+M28_Spy0338	M28_Spy0338	C3 family ADP-ribosyltransferase	AAX71451.1
+M28_Spy0339	M28_Spy0339	hypothetical protein	AAX71452.1
+M28_Spy0340	M28_Spy0340	transposase	AAX71453.1
+M28_Spy0341	M28_Spy0341	transposase	AAX71454.1
+M28_Spy0342	M28_Spy0342	hypothetical protein	AAX71455.1
+M28_Spy0343	M28_Spy0343	hypothetical membrane spanning protein	AAX71456.1
+M28_Spy0344	M28_Spy0344	hypothetical protein	AAX71457.1
+M28_Spy0345	speJ	hypothetical protein	AAX71458.1
+M28_Spy0346	M28_Spy0346	exotoxin type J precursor	AAX71459.1
+M28_Spy0347	M28_Spy0347	hypothetical protein	AAX71460.1
+M28_Spy0348	M28_Spy0348	hypothetical protein	AAX71461.1
+M28_Spy0349	M28_Spy0349	short chain dehydrogenase	AAX71462.1
+M28_Spy0350	M28_Spy0350	NAD-dependent oxidoreductase	AAX71463.1
+M28_Spy0351	gcaD	phosphoglycerate transporter protein	AAX71464.1
+M28_Spy0352	M28_Spy0352	UDP-N-acetylglucosamine pyrophosphorylase	AAX71465.1
+M28_Spy0353	M28_Spy0353	phosphohydrolase	AAX71466.1
+M28_Spy0354	pfs	hypothetical membrane associated protein	AAX71467.1
+M28_Spy0355	M28_Spy0355	S-adenosylhomocysteine nucleosidase	AAX71468.1
+M28_Spy0356	scaR	hypothetical protein	AAX71469.1
+M28_Spy0357	mtsA	iron-dependent repressor	AAX71470.1
+M28_Spy0358	mtsB	manganese-binding protein	AAX71471.1
+M28_Spy0359	mtsC	manganese transport system ATP-binding protein	AAX71472.1
+M28_Spy0360	M28_Spy0360	manganese transport system membrane protein	AAX71473.1
+M28_Spy0361	ftsK	peptidyl-prolyl cis-trans isomerase	AAX71474.1
+M28_Spy0362	M28_Spy0362	cell division protein	AAX71475.1
+M28_Spy0363	rplK	integral membrane protein	AAX71476.1
+M28_Spy0364	rplA	LSU ribosomal protein L11P	AAX71477.1
+M28_Spy0365	pyrH	LSU ribosomal protein L1P	AAX71478.1
+M28_Spy0366	rrf	uridylate kinase	AAX71479.1
+M28_Spy0367	M28_Spy0367	ribosome recycling factor	AAX71480.1
+M28_Spy0368	msrA.2	s1 RNA binding domain	AAX71481.1
+M28_Spy0369	M28_Spy0369	peptide methionine sulfoxide reductase	AAX71482.1
+M28_Spy0370	M28_Spy0370	D-alanyl-D-alanine carboxypeptidase	AAX71483.1
+M28_Spy0371	M28_Spy0371	surface antigen	AAX71484.1
+M28_Spy0372	phoH	67 kDa myosin-crossreactive streptococcal antigen	AAX71485.1
+M28_Spy0373	M28_Spy0373	PhoH	AAX71486.1
+M28_Spy0374	M28_Spy0374	uracil DNA glycosylase superfamily protein	AAX71487.1
+M28_Spy0375	dgk	hypothetical metal-binding protein	AAX71488.1
+M28_Spy0376	era	diacylglycerol kinase	AAX71489.1
+M28_Spy0377	M28_Spy0377	putative GTP-binding protein	AAX71490.1
+M28_Spy0378	M28_Spy0378	phosphohydrolase	AAX71491.1
+M28_Spy0379	M28_Spy0379	hypothetical protein	AAX71492.1
+M28_Spy0380	M28_Spy0380	hypothetical protein	AAX71493.1
+M28_Spy0381	M28_Spy0381	hypothetical protein	AAX71494.1
+M28_Spy0382	M28_Spy0382	transposase	AAX71495.1
+M28_Spy0383	M28_Spy0383	transposase	AAX71496.1
+M28_Spy0384	M28_Spy0384	bacteriocin	AAX71497.1
+M28_Spy0385	silD	hypothetical membrane associated protein	AAX71498.1
+M28_Spy0386	M28_Spy0386	hypothetical protein	AAX71499.1
+M28_Spy0387	M28_Spy0387	hypothetical protein	AAX71500.1
+M28_Spy0388	M28_Spy0388	hypothetical protein	AAX71501.1
+M28_Spy0389	M28_Spy0389	hypothetical cytosolic protein	AAX71502.1
+M28_Spy0390	M28_Spy0390	hypothetical protein	AAX71503.1
+M28_Spy0391	M28_Spy0391	hypothetical protein	AAX71504.1
+M28_Spy0392	M28_Spy0392	hypothetical protein	AAX71505.1
+M28_Spy0393	M28_Spy0393	hypothetical protein	AAX71506.1
+M28_Spy0394	M28_Spy0394	hypothetical protein	AAX71507.1
+M28_Spy0395	mutR	hypothetical protein	AAX71508.1
+M28_Spy0396	fpg	transcriptional regulator	AAX71509.1
+M28_Spy0397	M28_Spy0397	formamidopyrimidine-DNA glycosylase	AAX71510.1
+M28_Spy0398	M28_Spy0398	dephospho-CoA kinase	AAX71511.1
+M28_Spy0399	M28_Spy0399	ATPase	AAX71512.1
+M28_Spy0400	M28_Spy0400	multidrug resistance protein B	AAX71513.1
+M28_Spy0401	secG	LSU ribosomal protein L33P	AAX71514.1
+M28_Spy0402	M28_Spy0402	protein translocase subunit	AAX71515.1
+M28_Spy0403	M28_Spy0403	exoribonuclease II	AAX71516.1
+M28_Spy0404	M28_Spy0404	ssrA-binding protein	AAX71517.1
+M28_Spy0405	pcp	glutaminyl-peptide cyclotransferase	AAX71518.1
+M28_Spy0406	M28_Spy0406	pyrrolidone-carboxylate peptidase	AAX71519.1
+M28_Spy0407	M28_Spy0407	permease	AAX71520.1
+M28_Spy0408	M28_Spy0408	permease	AAX71521.1
+M28_Spy0409	gloA	glucosyltransferase	AAX71522.1
+M28_Spy0410	M28_Spy0410	lactoylglutathione lyase	AAX71523.1
+M28_Spy0411	pepQ	NAD(P)H-dependent quinone reductase	AAX71524.1
+M28_Spy0412	ccpA	Xaa-Pro dipeptidase	AAX71525.1
+M28_Spy0413	M28_Spy0413	catabolite control protein A	AAX71526.1
+M28_Spy0414	M28_Spy0414	glycosyltransferase	AAX71527.1
+M28_Spy0415	thrS	1,2-diacylglycerol 3-glucosyltransferase	AAX71528.1
+M28_Spy0416	M28_Spy0416	threonyl-tRNA synthetase	AAX71529.1
+M28_Spy0417	M28_Spy0417	putative ABC transporter	AAX71530.1
+M28_Spy0418	M28_Spy0418	putative transmembrane protein	AAX71531.1
+M28_Spy0419	M28_Spy0419	ABC transporter permease protein	AAX71532.1
+M28_Spy0420	M28_Spy0420	dihydroxyacetone kinase	AAX71533.1
+M28_Spy0421	M28_Spy0421	acetyl-CoA acetyltransferase	AAX71534.1
+M28_Spy0422	M28_Spy0422	long-chain-fatty-acid--CoA ligase	AAX71535.1
+M28_Spy0423	vicR	hypothetical cytosolic protein	AAX71536.1
+M28_Spy0424	vicK	two-component response regulator	AAX71537.1
+M28_Spy0425	vicX	two-component sensor histidine kinase	AAX71538.1
+M28_Spy0426	acpA	Zn-dependent hydrolase (beta-lactamase superfamily)	AAX71539.1
+M28_Spy0427	smc	ribonuclease III	AAX71540.1
+M28_Spy0428	M28_Spy0428	chromosome partition protein smc	AAX71541.1
+M28_Spy0429	aroE.2	transcriptional regulator	AAX71542.1
+M28_Spy0430	M28_Spy0430	shikimate 5-dehydrogenase	AAX71543.1
+M28_Spy0431	M28_Spy0431	hypothetical cytosolic protein	AAX71544.1
+M28_Spy0432	M28_Spy0432	hypothetical protein	AAX71545.1
+M28_Spy0433	metK1	hypothetical protein	AAX71546.1
+M28_Spy0434	M28_Spy0434	S-adenosylmethionine synthetase	AAX71547.1
+M28_Spy0435	M28_Spy0435	hypothetical membrane associated protein	AAX71548.1
+M28_Spy0436	M28_Spy0436	glycosyltransferase	AAX71549.1
+M28_Spy0437	M28_Spy0437	hypothetical protein	AAX71550.1
+M28_Spy0438	mefE	UDP-glucose 6-dehydrogenase	AAX71551.1
+M28_Spy0439	M28_Spy0439	macrolide-efflux protein	AAX71552.1
+M28_Spy0440	M28_Spy0440	transcriptional regulator	AAX71553.1
+M28_Spy0441	M28_Spy0441	chromosome segregation ATPases	AAX71554.1
+M28_Spy0442	M28_Spy0442	hypothetical protein	AAX71555.1
+M28_Spy0443	M28_Spy0443	hypothetical protein	AAX71556.1
+M28_Spy0444	M28_Spy0444	hypothetical cytosolic protein	AAX71557.1
+M28_Spy0445	M28_Spy0445	RelB-domain protein	AAX71558.1
+M28_Spy0446	M28_Spy0446	ParE-domain protein	AAX71559.1
+M28_Spy0447	M28_Spy0447	hypothetical cytosolic protein	AAX71560.1
+M28_Spy0448	M28_Spy0448	hypothetical protein	AAX71561.1
+M28_Spy0449	M28_Spy0449	transposase	AAX71562.1
+M28_Spy0450	M28_Spy0450	transposase	AAX71563.1
+M28_Spy0451	M28_Spy0451	hypothetical protein	AAX71564.1
+M28_Spy0452	M28_Spy0452	hydrolase (HAD superfamily)	AAX71565.1
+M28_Spy0453	ftsY	hydrolase (HAD superfamily)	AAX71566.1
+M28_Spy0454	M28_Spy0454	cell division protein	AAX71567.1
+M28_Spy0455	licT	multidrug resistance protein B	AAX71568.1
+M28_Spy0456	M28_Spy0456	transcription antiterminator, BglG family	AAX71569.1
+M28_Spy0457	bglA	PTS system, beta-glucoside-specific IIABC component	AAX71570.1
+M28_Spy0458	M28_Spy0458	6-phospho-beta-glucosidase	AAX71571.1
+M28_Spy0459	M28_Spy0459	hypothetical membrane spanning protein	AAX71572.1
+M28_Spy0460	M28_Spy0460	hypothetical membrane spanning protein	AAX71573.1
+M28_Spy0462	M28_Spy0462	hypothetical membrane spanning protein	AAX71574.1
+M28_Spy0461	M28_Spy0461	hypothetical membrane associated protein	AAX71576.1
+M28_Spy0463	M28_Spy0463	transcription accessory protein	AAX71575.1
+M28_Spy0464	M28_Spy0464	zinc metalloprotease	AAX71577.1
+M28_Spy0465	ptsK	stress-responsive transcriptional regulator PspC	AAX71578.1
+M28_Spy0466	lgt	phosphatase	AAX71579.1
+M28_Spy0467	M28_Spy0467	prolipoprotein diacylglyceryl transferase	AAX71580.1
+M28_Spy0468	M28_Spy0468	hypothetical protein	AAX71581.1
+M28_Spy0469	M28_Spy0469	hypothetical exported protein	AAX71582.1
+M28_Spy0470	M28_Spy0470	hypothetical protein	AAX71583.1
+M28_Spy0471	M28_Spy0471	peptidase family U32	AAX71584.1
+M28_Spy0472	M28_Spy0472	peptidase family U32	AAX71585.1
+M28_Spy0473	M28_Spy0473	hypothetical cytosolic protein	AAX71586.1
+M28_Spy0474	lysS	hypothetical protein	AAX71587.1
+M28_Spy0475	M28_Spy0475	lysyl-tRNA synthetase	AAX71588.1
+M28_Spy0476	M28_Spy0476	hydrolase (HAD superfamily)	AAX71589.1
+M28_Spy0477	M28_Spy0477	phosphoglycerate mutase	AAX71590.1
+M28_Spy0478	M28_Spy0478	transcriptional regulator	AAX71591.1
+M28_Spy0479	M28_Spy0479	thiamine transporter	AAX71592.1
+M28_Spy0480	M28_Spy0480	N-acetylmuramoyl-L-alanine amidase	AAX71593.1
+M28_Spy0481	M28_Spy0481	integral membrane protein	AAX71594.1
+M28_Spy0482	M28_Spy0482	hypothetical exported protein	AAX71595.1
+M28_Spy0483	pepF	glutathione peroxidase	AAX71596.1
+M28_Spy0484	ppc	oligoendopeptidase F	AAX71597.1
+M28_Spy0485	ftsW	phosphoenolpyruvate carboxylase	AAX71598.1
+M28_Spy0486	M28_Spy0486	cell division protein	AAX71599.1
+M28_Spy0487	M28_Spy0487	hypothetical cytosolic protein	AAX71600.1
+M28_Spy0488	tpi	protein translation elongation factor Tu (EF-TU)	AAX71601.1
+M28_Spy0489	M28_Spy0489	triosephosphate isomerase	AAX71602.1
+M28_Spy0490	murM	methicillin resistance expression factor	AAX71603.1
+M28_Spy0491	M28_Spy0491	UDP-N-acetylmuramoylpentapeptide-lysine N(6)-seryltransferase	AAX71604.1
+M28_Spy0492	M28_Spy0492	hydrolase (HAD superfamily)	AAX71605.1
+M28_Spy0493	M28_Spy0493	hypothetical cytosolic protein	AAX71606.1
+M28_Spy0494	M28_Spy0494	dGTP triphosphohydrolase	AAX71607.1
+M28_Spy0495	pacL	hypothetical cytosolic protein	AAX71608.1
+M28_Spy0496	regR	calcium-transporting ATPase	AAX71609.1
+M28_Spy0497	M28_Spy0497	transcriptional regulator, LacI family	AAX71610.1
+M28_Spy0498	agaD	oligohyaluronate lyase	AAX71611.1
+M28_Spy0499	M28_Spy0499	PTS system, N-acetylgalactosamine-specific IID component	AAX71612.1
+M28_Spy0500	agaV	PTS system, N-acetylgalactosamine-specific IIC component	AAX71613.1
+M28_Spy0501	M28_Spy0501	PTS system, N-acetylgalactosamine-specific IIB component	AAX71614.1
+M28_Spy0502	M28_Spy0502	unsaturated glucuronyl hydrolase	AAX71615.1
+M28_Spy0503	idnO	PTS system, N-acetylgalactosamine-specific IIA component	AAX71616.1
+M28_Spy0504	M28_Spy0504	gluconate 5-dehydrogenase	AAX71617.1
+M28_Spy0505	M28_Spy0505	galactose-6-phosphate isomerase LacB subunit	AAX71618.1
+M28_Spy0506	kgdA	2-dehydro-3-deoxygluconokinase	AAX71619.1
+M28_Spy0507	M28_Spy0507	2-dehydro-3-deoxyphosphogluconate aldolase	AAX71620.1
+M28_Spy0508	M28_Spy0508	glucose-1-phosphate phosphodismutase	AAX71621.1
+M28_Spy0509	prfB	iron-sulfur cluster-binding protein	AAX71622.1
+M28_Spy0510	ftsE	bacterial peptide chain release factor 2	AAX71623.1
+M28_Spy0511	ftsX	cell division ATP-binding protein	AAX71624.1
+M28_Spy0512	M28_Spy0512	cell division protein	AAX71625.1
+M28_Spy0513	M28_Spy0513	hydroxyacylglutathione hydrolase	AAX71626.1
+M28_Spy0514	dinG	acetoin dehydrogenase	AAX71627.1
+M28_Spy0515	aspC	ATP-dependent helicase	AAX71628.1
+M28_Spy0516	asnS	aspartate aminotransferase	AAX71629.1
+M28_Spy0517	M28_Spy0517	hypothetical protein	AAX71630.1
+M28_Spy0518	M28_Spy0518	ATP-binding protein	AAX71631.1
+M28_Spy0519	M28_Spy0519	transporter	AAX71632.1
+M28_Spy0520	pepD	hypothetical cytosolic protein	AAX71633.1
+M28_Spy0521	M28_Spy0521	dipeptidase	AAX71634.1
+M28_Spy0522	M28_Spy0522	high-affinity zinc uptake system protein ZnuA precursor	AAX71635.1
+M28_Spy0523	agaS	transcriptional regulator, GntR family	AAX71636.1
+M28_Spy0524	rpmE	galactosamine-6-phosphate deaminase (isomerizing)	AAX71637.1
+M28_Spy0525	M28_Spy0525	LSU ribosomal protein L31P	AAX71638.1
+M28_Spy0526	M28_Spy0526	phosphoesterase, DHH family protein	AAX71639.1
+M28_Spy0527	M28_Spy0527	flavodoxin	AAX71640.1
+M28_Spy0528	M28_Spy0528	chorismate mutase	AAX71641.1
+M28_Spy0529	rplS	chloride channel protein	AAX71642.1
+M28_SpyT0045	M28_SpyT0045	LSU ribosomal protein L19P	AAX71643.1
+M28_Spy0530	M28_Spy0530	tRNA-Arg	
+M28_Spy0531	M28_Spy0531	DNA integration/recombination/invertion protein	AAX71644.1
+M28_Spy0532	gyrB	DNA gyrase related protein	AAX71645.1
+M28_Spy0533	M28_Spy0533	DNA gyrase subunit B	AAX71646.1
+M28_Spy0534	M28_Spy0534	septation ring formation regulator	AAX71647.1
+M28_Spy0535	eno	hypothetical cytosolic protein	AAX71648.1
+M28_Spy0536	M28_Spy0536	enolase	AAX71649.1
+M28_Spy0537	M28_Spy0537	transposase	AAX71650.1
+M28_Spy0538	M28_Spy0538	transposase	AAX71651.1
+M28_Spy0539	epf	transcriptional regulator	AAX71652.1
+M28_Spy0540	sagA	putative extracellular matrix binding protein	AAX71653.1
+M28_Spy0541	sagB	streptolysin S precursor	AAX71654.1
+M28_Spy0542	sagC	streptolysin S biosynthesis protein	AAX71655.1
+M28_Spy0543	sagD	streptolysin S biosynthesis protein	AAX71656.1
+M28_Spy0544	sagE	streptolysin S biosynthesis protein	AAX71657.1
+M28_Spy0545	sagF	streptolysin S putative self-immunity protein	AAX71658.1
+M28_Spy0546	sagG	streptolysin S biosynthesis protein	AAX71659.1
+M28_Spy0547	sagH	streptolysin S export ATP-binding protein	AAX71660.1
+M28_Spy0548	sagI	streptolysin S export transmembrane protein	AAX71661.1
+M28_Spy0549	M28_Spy0549	streptolysin S export transmembrane protein	AAX71662.1
+M28_Spy0550	M28_Spy0550	endonuclease/exonuclease/phosphatase family protein	AAX71663.1
+M28_Spy0551	lig	hypothetical membrane spanning protein	AAX71664.1
+M28_Spy0552	M28_Spy0552	NAD-dependent DNA ligase	AAX71665.1
+M28_Spy0553	atpE	diacylglycerol kinase family	AAX71666.1
+M28_Spy0554	atpB	ATP synthase C chain	AAX71667.1
+M28_Spy0555	atpF	ATP synthase A chain	AAX71668.1
+M28_Spy0556	atpH	ATP synthase B chain	AAX71669.1
+M28_Spy0557	atpA	ATP synthase delta chain	AAX71670.1
+M28_Spy0558	atpG	ATP synthase alpha chain	AAX71671.1
+M28_Spy0559	atpD	ATP synthase gamma chain	AAX71672.1
+M28_Spy0560	atpC	ATPase, beta subunit	AAX71673.1
+M28_Spy0561	M28_Spy0561	ATP synthase epsilon chain	AAX71674.1
+M28_Spy0562	murA	hypothetical membrane associated protein	AAX71675.1
+M28_Spy0563	epuA	UDP-N-acetylglucosamine 1-carboxyvinyltransferase	AAX71676.1
+M28_Spy0564	M28_Spy0564	EpuA	AAX71677.1
+M28_Spy0565	endA	DNA-entry nuclease	AAX71678.1
+M28_Spy0566	pheS	DNA-entry nuclease	AAX71679.1
+M28_Spy0567	pheT	phenylalanyl-tRNA synthetase alpha chain	AAX71680.1
+M28_Spy0568	M28_Spy0568	phenylalanyl-tRNA synthetase beta chain	AAX71681.1
+M28_Spy0569	M28_Spy0569	salt-stress induced protein	AAX71682.1
+M28_Spy0570	M28_Spy0570	hypothetical protein	AAX71683.1
+M28_Spy0571	M28_Spy0571	ABC transporter permease protein	AAX71684.1
+M28_Spy0572	M28_Spy0572	ABC transporter ATP-binding protein	AAX71685.1
+M28_Spy0573	rexB	neutral zinc metallopeptidase family	AAX71686.1
+M28_Spy0574	rexA	ATP-dependent nuclease subunit B	AAX71687.1
+M28_Spy0575	M28_Spy0575	ATP-dependent nuclease subunit A	AAX71688.1
+M28_Spy0576	M28_Spy0576	arginine-binding protein	AAX71689.1
+M28_Spy0577	mscL	SSU ribosomal protein S21P	AAX71690.1
+M28_Spy0578	dnaG	large-conductance mechanosensitive channel	AAX71691.1
+M28_Spy0579	rpoD	DNA primase	AAX71692.1
+M28_Spy0580	M28_Spy0580	RNA polymerase sigma factor	AAX71693.1
+M28_Spy0581	rmlD	hypothetical cytosolic protein	AAX71694.1
+M28_Spy0582	rgpAc	dTDP-4-dehydrorhamnose reductase	AAX71695.1
+M28_Spy0583	rgpBc	alpha-(1,2)-rhamnosyltransferase	AAX71696.1
+M28_Spy0584	rgpCc	alpha-L-Rha alpha-1,3-L-rhamnosyltransferase	AAX71697.1
+M28_Spy0585	rgpDc	polysaccharide export ABC transporter permease protein	AAX71698.1
+M28_Spy0586	rgpEc	polysaccharide export ATP-binding protein	AAX71699.1
+M28_Spy0587	rgpFc	glycosyltransferase	AAX71700.1
+M28_Spy0588	M28_Spy0588	alpha-L-Rha alpha-1,3-L-rhamnosyltransferase	AAX71701.1
+M28_Spy0589	M28_Spy0589	phosphoglycerol transferase	AAX71702.1
+M28_Spy0590	M28_Spy0590	glycosyltransferase involved in cell wall biogenesis	AAX71703.1
+M28_Spy0591	amrA	hypothetical protein	AAX71704.1
+M28_Spy0592	M28_Spy0592	transcriptional activator	AAX71705.1
+M28_Spy0593	pepT	hypothetical membrane spanning protein	AAX71706.1
+M28_Spy0594	ebsA	peptidase T	AAX71707.1
+M28_Spy0595	M28_Spy0595	pore forming protein	AAX71708.1
+M28_Spy0596	M28_Spy0596	ferredoxin	AAX71709.1
+M28_Spy0597	cmk	hypothetical membrane associated protein	AAX71710.1
+M28_Spy0598	infC	cytidylate kinase	AAX71711.1
+M28_Spy0599	rpl36	bacterial protein translation initiation factor 3 (IF-3)	AAX71712.1
+M28_Spy0600	rplT	LSU ribosomal protein L35P	AAX71713.1
+M28_Spy0601	M28_Spy0601	LSU ribosomal protein L20P	AAX71714.1
+M28_Spy0602	M28_Spy0602	phosphoglycerol transferase	AAX71715.1
+M28_Spy0603	aroD	methyltransferase	AAX71716.1
+M28_Spy0604	aroF	3-dehydroquinate dehydratase	AAX71717.1
+M28_Spy0605	M28_Spy0605	chorismate synthase	AAX71718.1
+M28_Spy0606	M28_Spy0606	hypothetical cytosolic protein	AAX71719.1
+M28_Spy0607	gor	hypothetical protein	AAX71720.1
+M28_Spy0608	folC.2	glutathione reductase	AAX71721.1
+M28_Spy0609	M28_Spy0609	dihydrofolate synthase	AAX71722.1
+M28_Spy0610	nifS1	hypothetical protein	AAX71723.1
+M28_Spy0611	thiI	selenocysteine lyase	AAX71724.1
+M28_Spy0612	capA	thiamine biosynthesis protein	AAX71725.1
+M28_Spy0613	rplU	capsule biosynthesis protein	AAX71726.1
+M28_Spy0614	M28_Spy0614	LSU ribosomal protein L21P	AAX71727.1
+M28_Spy0615	rpmA	hypothetical ribosome-associated protein	AAX71728.1
+M28_Spy0616	M28_Spy0616	LSU ribosomal protein L27P	AAX71729.1
+M28_Spy0617	lsp	transcriptional regulator, LysR family	AAX71730.1
+M28_Spy0618	M28_Spy0618	lipoprotein signal peptidase	AAX71731.1
+M28_Spy0619	pyrR	ribosomal large subunit pseudouridine synthase D	AAX71732.1
+M28_Spy0620	pyrP	PyrR	AAX71733.1
+M28_Spy0621	pyrB	uracil permease	AAX71734.1
+M28_Spy0622	carA	aspartate carbamoyltransferase	AAX71735.1
+M28_Spy0623	M28_Spy0623	carbamoyl-phosphate synthase small chain	AAX71736.1
+M28_Spy0624	carB	hypothetical protein	AAX71737.1
+M28_Spy0625	M28_Spy0625	carbamoyl-phosphate synthase large chain	AAX71738.1
+M28_Spy0626	M28_Spy0626	periplasmic component of efflux system	AAX71739.1
+M28_Spy0627	M28_Spy0627	ABC transporter ATP-binding protein	AAX71740.1
+M28_Spy0628	M28_Spy0628	ABC transporter permease protein	AAX71741.1
+M28_Spy0629	rpsP	glycerophosphoryl diester phosphodiesterase	AAX71742.1
+M28_Spy0630	M28_Spy0630	SSU ribosomal protein S16P	AAX71743.1
+M28_Spy0631	M28_Spy0631	RNA binding protein	AAX71744.1
+M28_Spy0632	M28_Spy0632	hypothetical protein	AAX71745.1
+M28_Spy0633	M28_Spy0633	cell surface protein	AAX71746.1
+M28_Spy0634	czcD	hypothetical cytosolic protein	AAX71747.1
+M28_Spy0635	M28_Spy0635	cobalt-zinc-cadmium resistance protein	AAX71748.1
+M28_Spy0636	rimM	transcriptional regulator, TetR family	AAX71749.1
+M28_Spy0637	trmD	16S rRNA processing protein	AAX71750.1
+M28_Spy0638	trxB	tRNA (guanine-N(1)-)-methyltransferase	AAX71751.1
+M28_Spy0639	M28_Spy0639	thioredoxin reductase	AAX71752.1
+M28_Spy0640	apbA	regulatory protein	AAX71753.1
+M28_Spy0641	fruR	2-dehydropantoate 2-reductase	AAX71754.1
+M28_Spy0642	fruB	fructose repressor	AAX71755.1
+M28_Spy0643	fruA	1-phosphofructokinase	AAX71756.1
+M28_Spy0644	mur1.1	PTS system, fructose-specific IIABC component	AAX71757.1
+M28_Spy0645	mur1.2	autolysin	AAX71758.1
+M28_Spy0647	M28_Spy0647	autolysin	AAX71759.1
+M28_Spy0648	M28_Spy0648	hypothetical protein	AAX71760.1
+M28_Spy0649	mac	exotoxin type J fragment	AAX71761.1
+M28_Spy0650	M28_Spy0650	IgG-degrading protease	AAX71762.1
+M28_Spy0651	M28_Spy0651	nucleoside diphosphate kinase	AAX71763.1
+M28_Spy0652	M28_Spy0652	transposase	AAX71764.1
+M28_Spy0653	papS	degV family protein	AAX71765.1
+M28_Spy0654	M28_Spy0654	tRNA nucleotidyltransferase	AAX71766.1
+M28_Spy0655	M28_Spy0655	ABC transporter ATP-binding protein uup	AAX71767.1
+M28_Spy0656	M28_Spy0656	hypothetical protein	AAX71768.1
+M28_Spy0657	fms	hypothetical protein	AAX71769.1
+M28_Spy0658	M28_Spy0658	peptide deformylase	AAX71770.1
+M28_Spy0659	M28_Spy0659	5'-nucleotidase	AAX71771.1
+M28_Spy0660	M28_Spy0660	GTP pyrophosphokinase	AAX71772.1
+M28_Spy0661	M28_Spy0661	two-component response regulator	AAX71773.1
+M28_Spy0662	mvaK1	two component system histidine kinase	AAX71774.1
+M28_Spy0663	mvaD	mevalonate kinase	AAX71775.1
+M28_Spy0664	mvaK2	diphosphomevalonate decarboxylase	AAX71776.1
+M28_Spy0665	M28_Spy0665	phosphomevalonate kinase	AAX71777.1
+M28_Spy0666	M28_Spy0666	isopentenyl-diphosphate delta-isomerase	AAX71778.1
+M28_Spy0667	mvaS.1	3-hydroxy-3-methylglutaryl-coenzyme A reductase	AAX71779.1
+M28_Spy0668	thyA	hydroxymethylglutaryl-CoA synthase	AAX71780.1
+M28_Spy0669	dyr	thymidylate synthase	AAX71781.1
+M28_Spy0670	M28_Spy0670	dihydrofolate reductase	AAX71782.1
+M28_Spy0671	clpX	hypothetical membrane associated protein	AAX71783.1
+M28_Spy0672	M28_Spy0672	ATP-dependent Clp protease ATP-binding subunit	AAX71784.1
+M28_Spy0673	M28_Spy0673	GTP-binding protein	AAX71785.1
+M28_Spy0674	clpL	hypothetical protein	AAX71786.1
+M28_Spy0675	rpiA	ATP-dependent protease ATP-binding subunit	AAX71787.1
+M28_Spy0676	deoB	ribose 5-phosphate isomerase	AAX71788.1
+M28_Spy0677	arsC	phosphopentomutase	AAX71789.1
+M28_Spy0678	punA	arsenate reductase family protein	AAX71790.1
+M28_Spy0679	deoD2	purine nucleoside phosphorylase	AAX71791.1
+M28_Spy0680	cpsX	purine nucleoside phosphorylase	AAX71792.1
+M28_Spy0681	cpsY	attenuator of transcription, LytR family regulator	AAX71793.1
+M28_Spy0682	M28_Spy0682	transcriptional regulator, LysR family	AAX71794.1
+M28_Spy0683	pyrF	hypothetical protein	AAX71795.1
+M28_Spy0684	pyrE	orotidine 5'-phosphate decarboxylase	AAX71796.1
+M28_Spy0685	amiC	orotate phosphoribosyltransferase	AAX71797.1
+M28_Spy0686	M28_Spy0686	amidase family protein	AAX71798.1
+M28_Spy0687	M28_Spy0687	cystine-binding protein	AAX71799.1
+M28_Spy0688	ung	cystine transport system permease protein	AAX71800.1
+M28_Spy0689	pyrC	uracil-DNA glycosylase	AAX71801.1
+M28_Spy0690	M28_Spy0690	dihydroorotase	AAX71802.1
+M28_Spy0691	parE	hypothetical membrane spanning protein	AAX71803.1
+M28_Spy0692	parC	topoisomerase IV subunit B	AAX71804.1
+M28_Spy0693	bcaT	topoisomerase IV subunit A	AAX71805.1
+M28_Spy0694	M28_Spy0694	branched-chain amino acid aminotransferase	AAX71806.1
+M28_SpyT0046	M28_SpyT0046	hypothetical cytosolic protein	AAX71807.1
+M28_SpyT0047	M28_SpyT0047	tRNA-Tyr	
+M28_Spy0695	M28_Spy0695	tRNA-Gln	
+M28_SpyT0048	M28_SpyT0048	SSU ribosomal protein S1P	AAX71808.1
+M28_Spy0696	M28_Spy0696	tRNA-Arg	
+M28_Spy0697	M28_Spy0697	hypothetical protein	AAX71809.1
+M28_Spy0698	M28_Spy0698	rhodanese-related sulfurtransferases	AAX71810.1
+M28_Spy0699	M28_Spy0699	hypothetical protein	AAX71811.1
+M28_Spy0700	M28_Spy0700	glutathione S-transferase	AAX71812.1
+M28_Spy0701	M28_Spy0701	putative exfoliative toxin	AAX71813.1
+M28_Spy0702	miaA	hypothetical protein	AAX71814.1
+M28_Spy0703	hflX	tRNA delta(2)-isopentenylpyrophosphate transferase	AAX71815.1
+M28_Spy0704	M28_Spy0704	GTP-binding protein	AAX71816.1
+M28_Spy0705	elaC	cystathionine gamma-lyase	AAX71817.1
+M28_Spy0706	M28_Spy0706	metal-dependent hydrolase	AAX71818.1
+M28_Spy0707	recJ	short chain dehydrogenase	AAX71819.1
+M28_Spy0708	apt	single-stranded-DNA-specific exonuclease	AAX71820.1
+M28_Spy0709	dnaD	adenine phosphoribosyltransferase	AAX71821.1
+M28_Spy0710	nth	phage protein	AAX71822.1
+M28_Spy0711	M28_Spy0711	endonuclease III	AAX71823.1
+M28_Spy0712	M28_Spy0712	anthranilate synthase component I	AAX71824.1
+M28_Spy0713	M28_Spy0713	NIF3-related protein	AAX71825.1
+M28_Spy0714	cpsFO	glycine/D-amino acid oxidases family	AAX71826.1
+M28_Spy0715	cpsFP	glucose-1-phosphate thymidylyltransferase	AAX71827.1
+M28_Spy0716	cpsFQ	dTDP-4-dehydrorhamnose 3,5-epimerase	AAX71828.1
+M28_Spy0717	M28_Spy0717	dTDP-glucose 4,6-dehydratase	AAX71829.1
+M28_Spy0718	M28_Spy0718	mutator protein T	AAX71830.1
+M28_Spy0719	M28_Spy0719	hypothetical membrane spanning protein	AAX71831.1
+M28_Spy0720	fbp	tetratricopeptide repeat family protein	AAX71832.1
+M28_Spy0721	M28_Spy0721	fibrinogen-binding protein	AAX71833.1
+M28_Spy0722	M28_Spy0722	hypothetical protein	AAX71834.1
+M28_Spy0723	M28_Spy0723	ABC transporter substrate-binding protein	AAX71835.1
+M28_Spy0724	M28_Spy0724	hypothetical protein	AAX71836.1
+M28_Spy0725	M28_Spy0725	ABC transporter permease protein	AAX71837.1
+M28_Spy0726	M28_Spy0726	ABC transporter ATP-binding protein	AAX71838.1
+M28_Spy0727	estA	Zn-dependent hydrolase	AAX71839.1
+M28_Spy0728	M28_Spy0728	acetyl esterase	AAX71840.1
+M28_Spy0729	M28_Spy0729	hypothetical protein	AAX71841.1
+M28_Spy0730	acoA	ABC transporter ATP-binding protein	AAX71842.1
+M28_Spy0731	acoB	pyruvate dehydrogenase E1 component alpha subunit	AAX71843.1
+M28_Spy0732	acoC	pyruvate dehydrogenase E1 component beta subunit	AAX71844.1
+M28_Spy0733	M28_Spy0733	dihydrolipoamide acetyltransferase component of pyruvate dehydrogenase complex	AAX71845.1
+M28_Spy0734	acoL	hypothetical protein	AAX71846.1
+M28_Spy0735	M28_Spy0735	dihydrolipoamide dehydrogenase	AAX71847.1
+M28_Spy0736	hylA	hypothetical protein	AAX71848.1
+M28_Spy0737	lplB	hyaluronate lyase precursor	AAX71849.1
+M28_Spy0738	M28_Spy0738	lipoate-protein ligase A	AAX71850.1
+M28_Spy0739	M28_Spy0739	hypothetical membrane associated protein	AAX71851.1
+M28_Spy0740	M28_Spy0740	UDP-N-acetylmuramoylalanyl-D-glutamate--2,6-diaminopimelate ligase	AAX71852.1
+M28_Spy0741	M28_Spy0741	hypothetical membrane spanning protein	AAX71853.1
+M28_Spy0742	femD	hypothetical membrane associated protein	AAX71854.1
+M28_Spy0743	M28_Spy0743	phosphoglucosamine mutase	AAX71855.1
+M28_Spy0744	hemN	hypothetical protein	AAX71856.1
+M28_Spy0745	M28_Spy0745	coproporphyrinogen oxidase	AAX71857.1
+M28_Spy0746	M28_Spy0746	acyl-acyl carrier protein thioesterase	AAX71858.1
+M28_Spy0747	M28_Spy0747	4-nitrophenylphosphatase	AAX71859.1
+M28_Spy0748	M28_Spy0748	hypothetical membrane spanning protein	AAX71860.1
+M28_Spy0749	M28_Spy0749	hypothetical cytosolic protein	AAX71861.1
+M28_Spy0750	M28_Spy0750	hypothetical cytosolic protein	AAX71862.1
+M28_Spy0751	M28_Spy0751	hypothetical cytosolic protein	AAX71863.1
+M28_Spy0752	M28_Spy0752	hypothetical protein	AAX71864.1
+M28_Spy0753	lepA	transposase	AAX71865.1
+M28_Spy0754	M28_Spy0754	GTP-binding protein	AAX71866.1
+M28_Spy0755	msrB	collagen-like surface protein	AAX71867.1
+M28_Spy0756	M28_Spy0756	peptide methionine sulfoxide reductase	AAX71868.1
+M28_Spy0757	M28_Spy0757	hypothetical membrane spanning protein	AAX71869.1
+M28_Spy0758	ptsB	PTS system, mannose/fructose family IIA component	AAX71870.1
+M28_Spy0759	ptsC	PTS system, mannose/fructose family IIB component	AAX71871.1
+M28_Spy0760	ptsD	PTS system, mannose/fructose family IIC component	AAX71872.1
+M28_Spy0761	M28_Spy0761	PTS system, mannose/fructose family IID component	AAX71873.1
+M28_Spy0762	M28_Spy0762	two-component sensor kinase	AAX71874.1
+M28_Spy0763	M28_Spy0763	two-component response regulator	AAX71875.1
+M28_Spy0764	gabD	iron(III)-binding protein	AAX71876.1
+M28_Spy0765	uvrC	succinate-semialdehyde dehydrogenase [NADP+]	AAX71877.1
+M28_Spy0766	M28_Spy0766	excinuclease ABC subunit C	AAX71878.1
+M28_Spy0767	M28_Spy0767	NAD(P)H-dependent quinone reductase	AAX71879.1
+M28_Spy0768	thdF	Xaa-His dipeptidase	AAX71880.1
+M28_Spy0769	rplJ	tRNA (5-carboxymethylaminomethyl-2-thiouridylate) synthase	AAX71881.1
+M28_Spy0770	rplL	LSU ribosomal protein L10P	AAX71882.1
+M28_Spy0771	M28_Spy0771	LSU ribosomal protein L7/L12P	AAX71883.1
+M28_Spy0772	M28_Spy0772	hypothetical protein	AAX71884.1
+M28_Spy0773	M28_Spy0773	IFN-response binding factor 1	AAX71885.1
+M28_Spy0774	M28_Spy0774	hypothetical protein	AAX71886.1
+M28_Spy0775	M28_Spy0775	DNA-cytosine methyltransferase	AAX71887.1
+M28_Spy0776	M28_Spy0776	relaxase	AAX71888.1
+M28_Spy0777	M28_Spy0777	relaxase	AAX71889.1
+M28_Spy0778	srtI	relaxase	AAX71890.1
+M28_Spy0779	srtR	SrtI	AAX71891.1
+M28_Spy0780	srtK	two-component response regulator	AAX71892.1
+M28_Spy0781	srtA	sensor protein	AAX71893.1
+M28_Spy0782	srtT	lantibiotic	AAX71894.1
+M28_Spy0783	M28_Spy0783	ABC transporter (ATP binding)-lantibiotic associated	AAX71895.1
+M28_Spy0784	M28_Spy0784	lanthionine synthetase	AAX71896.1
+M28_Spy0785	srtF	serine (threonine) dehydratase	AAX71897.1
+M28_Spy0786	srtE	lantibiotic transport ATP-binding protein	AAX71898.1
+M28_Spy0787	srtG	lantibiotic transport permease protein	AAX71899.1
+M28_Spy0788	M28_Spy0788	lantibiotic transport permease protein	AAX71900.1
+M28_Spy0789	M28_Spy0789	phage associated transcriptional regulator	AAX71901.1
+M28_Spy0790	M28_Spy0790	hypothetical protein	AAX71902.1
+M28_Spy0791	M28_Spy0791	integrase pseudogene	AAX71903.1
+M28_Spy0792	M28_Spy0792	integrase pseudogene	AAX71904.1
+M28_Spy0793	M28_Spy0793	integrase pseudogene	AAX71905.1
+M28_Spy0794	dacA1	integrase pseudogene	AAX71906.1
+M28_Spy0795	M28_Spy0795	D-alanyl-D-alanine carboxypeptidase	AAX71907.1
+M28_Spy0796	M28_Spy0796	polysaccharide deacetylase	AAX71908.1
+M28_Spy0797	folC.1	hypothetical protein	AAX71909.1
+M28_Spy0798	folE	dihydrofolate synthase	AAX71910.1
+M28_Spy0799	folP	GTP cyclohydrolase I	AAX71911.1
+M28_Spy0800	folQ	dihydropteroate synthase	AAX71912.1
+M28_Spy0801	folK	dihydroneopterin aldolase	AAX71913.1
+M28_Spy0802	murB	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase	AAX71914.1
+M28_Spy0803	potA	UDP-N-acetylenolpyruvoylglucosamine reductase	AAX71915.1
+M28_Spy0804	potB	spermidine/putrescine transport ATP-binding protein	AAX71916.1
+M28_Spy0805	potC	spermidine/putrescine transport system permease protein	AAX71917.1
+M28_Spy0806	M28_Spy0806	spermidine/putrescine transport system permease protein	AAX71918.1
+M28_Spy0807	dpiA	spermidine/putrescine-binding protein	AAX71919.1
+M28_Spy0808	dpiB	transcriptional regulatory protein	AAX71920.1
+M28_Spy0809	malP	sensor kinase	AAX71921.1
+M28_Spy0810	M28_Spy0810	malate-sodium symport	AAX71922.1
+M28_Spy0811	M28_Spy0811	NAD-dependent malic enzyme	AAX71923.1
+M28_Spy0812	M28_Spy0812	Zn-dependent alcohol dehydrogenases and related dehydrogenases	AAX71924.1
+M28_Spy0813	M28_Spy0813	class B acid phosphatase	AAX71925.1
+M28_Spy0814	M28_Spy0814	chloride channel protein	AAX71926.1
+M28_Spy0815	M28_Spy0815	lipase/acylhydrolase family protein	AAX71927.1
+M28_Spy0816	radC	hypothetical membrane spanning protein	AAX71928.1
+M28_Spy0817	M28_Spy0817	DNA repair protein	AAX71929.1
+M28_Spy0818	M28_Spy0818	glutamine amidotransferase, class I	AAX71930.1
+M28_Spy0819	M28_Spy0819	redox-sensitive transcriptional regulator Rex	AAX71931.1
+M28_Spy0820	nifS2	hypothetical cytosolic protein	AAX71932.1
+M28_Spy0821	M28_Spy0821	selenocysteine lyase	AAX71933.1
+M28_Spy0822	M28_Spy0822	ribose-phosphate pyrophosphokinase	AAX71934.1
+M28_Spy0823	M28_Spy0823	putative adenylate cyclase family	AAX71935.1
+M28_Spy0824	M28_Spy0824	GTP pyrophosphokinase	AAX71936.1
+M28_Spy0825	M28_Spy0825	ATP-NAD kinase	AAX71937.1
+M28_Spy0826	pta	ribosomal large subunit pseudouridine synthase D	AAX71938.1
+M28_Spy0827	M28_Spy0827	putative phosphotransacetylase	AAX71939.1
+M28_Spy0828	M28_Spy0828	short chain dehydrogenase	AAX71940.1
+M28_Spy0829	proV	Na+ driven multidrug efflux pump	AAX71941.1
+M28_Spy0830	M28_Spy0830	glycine betaine transport ATP-binding protein	AAX71942.1
+M28_Spy0831	guaC	glycine betaine-binding protein	AAX71943.1
+M28_Spy0832	xpt	GMP reductase	AAX71944.1
+M28_Spy0833	M28_Spy0833	xanthine phosphoribosyltransferase	AAX71945.1
+M28_Spy0834	apbE	xanthine permease	AAX71946.1
+M28_Spy0835	M28_Spy0835	thiamine biosynthesis lipoprotein	AAX71947.1
+M28_Spy0836	tdk2	4-oxalocrotonate tautomerase	AAX71948.1
+M28_Spy0837	prfA	thymidine kinase	AAX71949.1
+M28_Spy0838	hemK	bacterial peptide chain release factor 1	AAX71950.1
+M28_Spy0839	M28_Spy0839	peptide release factor-glutamine N5-methyltransferase	AAX71951.1
+M28_Spy0840	M28_Spy0840	SUA5 protein	AAX71952.1
+M28_Spy0841	glyA	phosphinothricin N-acetyltransferase	AAX71953.1
+M28_Spy0842	M28_Spy0842	serine hydroxymethyltransferase	AAX71954.1
+M28_Spy0843	M28_Spy0843	hypothetical protein	AAX71955.1
+M28_Spy0844	M28_Spy0844	antigen	AAX71956.1
+M28_Spy0845	M28_Spy0845	multidrug resistance ABC transporter ATP-binding and permease protein	AAX71957.1
+M28_Spy0846	nox	multidrug resistance ABC transporter ATP-binding and permease protein	AAX71958.1
+M28_Spy0847	ldh	NADH oxidase H2O-forming	AAX71959.1
+M28_Spy0848	gyrA	L-lactate dehydrogenase	AAX71960.1
+M28_Spy0849	M28_Spy0849	DNA gyrase subunit A	AAX71961.1
+M28_Spy0850	M28_Spy0850	sortase	AAX71962.1
+M28_Spy0851	M28_Spy0851	lactoylglutathione lyase	AAX71963.1
+M28_Spy0852	M28_Spy0852	hypothetical protein	AAX71964.1
+M28_Spy0853	M28_Spy0853	hypothetical protein	AAX71965.1
+M28_Spy0854	M28_Spy0854	hypothetical protein	AAX71966.1
+M28_Spy0855	M28_Spy0855	conserved membrane protein	AAX71967.1
+M28_Spy0856	M28_Spy0856	hypothetical cytosolic protein	AAX71968.1
+M28_Spy0857	M28_Spy0857	GTP-binding protein	AAX71969.1
+M28_Spy0858	smf	ribonuclease HII	AAX71970.1
+M28_Spy0859	M28_Spy0859	hypothetical protein	AAX71971.1
+M28_Spy0860	M28_Spy0860	DNA topoisomerase I	AAX71972.1
+M28_Spy0861	M28_Spy0861	transcriptional regulator, LysR family	AAX71973.1
+M28_Spy0862	M28_Spy0862	transcriptional regulator, LysR family	AAX71974.1
+M28_Spy0863	ddh	regulatory protein	AAX71975.1
+M28_Spy0864	satD	D-lactate dehydrogenase	AAX71976.1
+M28_Spy0865	satE	hypothetical protein	AAX71977.1
+M28_Spy0866	gid	hypothetical protein	AAX71978.1
+M28_Spy0867	oadA2	glucose inhibited division protein A	AAX71979.1
+M28_Spy0868	M28_Spy0868	oxaloacetate decarboxylase alpha chain	AAX71980.1
+M28_Spy0869	M28_Spy0869	hypothetical membrane associated protein	AAX71981.1
+M28_Spy0870	M28_Spy0870	biotin carboxyl carrier protein of oxaloacetate decarboxylase	AAX71982.1
+M28_Spy0871	M28_Spy0871	oxaloacetate decarboxylase beta chain	AAX71983.1
+M28_Spy0872	citG	2-(5''-triphosphoribosyl)-3'-dephosphocoenzyme-A synthase	AAX71984.1
+M28_Spy0873	M28_Spy0873	transcriptional regulator, GntR family	AAX71985.1
+M28_Spy0874	M28_Spy0874	Mg2+/citrate complex secondary transporter	AAX71986.1
+M28_Spy0875	M28_Spy0875	hypothetical protein	AAX71987.1
+M28_Spy0876	oadB	biotin carboxyl carrier protein of oxaloacetate decarboxylase	AAX71988.1
+M28_Spy0877	M28_Spy0877	oxaloacetate decarboxylase beta chain	AAX71989.1
+M28_Spy0878	citD	hypothetical protein	AAX71990.1
+M28_Spy0879	citE	citrate lyase acyl carrier protein	AAX71991.1
+M28_Spy0880	citF	citryl-CoA lyase subunit	AAX71992.1
+M28_Spy0881	citX	citrate CoA-transferase	AAX71993.1
+M28_Spy0882	oadA1	apo-citrate lyase phosphoribosyl-dephospho-CoA transferase	AAX71994.1
+M28_Spy0883	citC	oxaloacetate decarboxylase alpha chain	AAX71995.1
+M28_Spy0884	M28_Spy0884	[citrate [pro-3S]-lyase] ligase	AAX71996.1
+M28_Spy0885	xerD	hypothetical protein	AAX71997.1
+M28_Spy0886	M28_Spy0886	recombinase	AAX71998.1
+M28_Spy0887	ffh	phage transcriptional repressor	AAX71999.1
+M28_Spy0888	ylxM	signal recognition particle, subunit FFH/SRP54	AAX72000.1
+M28_Spy0889	M28_Spy0889	signal recognition particle associated protein	AAX72001.1
+M28_Spy0890	M28_Spy0890	transcriptional regulator, GntR family	AAX72002.1
+M28_Spy0891	guaA	hypothetical protein	AAX72003.1
+M28_Spy0892	M28_Spy0892	glutamine-hydrolyzing GMP synthase	AAX72004.1
+M28_Spy0893	M28_Spy0893	UDP-N-acetylmuramoylpentapeptide-lysine N(6)-seryltransferase	AAX72005.1
+M28_Spy0894	pdxK	ABC transporter ATP-binding protein	AAX72006.1
+M28_Spy0895	M28_Spy0895	hypothetical membrane spanning protein	AAX72007.1
+M28_Spy0896	M28_Spy0896	pyridoxine kinase	AAX72008.1
+M28_Spy0897	rnhB	aminotransferase class-I	AAX72009.1
+M28_Spy0898	M28_Spy0898	anaerobic ribonucleoside-triphosphate reductase	AAX72010.1
+M28_Spy0899	fhs.1	cardiolipin synthetase	AAX72011.1
+M28_Spy0900	lplA	formate--tetrahydrofolate ligase	AAX72012.1
+M28_Spy0901	M28_Spy0901	lipoate-protein ligase A	AAX72013.1
+M28_Spy0902	M28_Spy0902	SIR2 family protein	AAX72014.1
+M28_Spy0903	M28_Spy0903	ATPase associated with chromosome architecture/replication	AAX72015.1
+M28_Spy0904	M28_Spy0904	glycine cleavage system H protein	AAX72016.1
+M28_Spy0905	M28_Spy0905	luciferase-like monooxygenase	AAX72017.1
+M28_Spy0906	M28_Spy0906	probable NADH-dependent flavin oxidoreductase yqiG	AAX72018.1
+M28_Spy0907	dpfB	lipoate-protein ligase A	AAX72019.1
+M28_Spy0908	dfp	phosphopantothenate--cysteine ligase	AAX72020.1
+M28_Spy0909	M28_Spy0909	phosphopantothenoylcysteine decarboxylase	AAX72021.1
+M28_Spy0910	pgmA	transporter	AAX72022.1
+M28_Spy0911	M28_Spy0911	phosphomannomutase	AAX72023.1
+M28_Spy0912	M28_Spy0912	nucleoside transport system permease protein	AAX72024.1
+M28_Spy0913	M28_Spy0913	nucleoside transport system permease protein	AAX72025.1
+M28_Spy0914	M28_Spy0914	nucleoside transport ATP-binding protein	AAX72026.1
+M28_Spy0915	cdd	nucleoside-binding protein	AAX72027.1
+M28_Spy0916	M28_Spy0916	cytidine deaminase	AAX72028.1
+M28_Spy0917	coaA	16S rRNA m(2)G 1207 methyltransferase	AAX72029.1
+M28_Spy0918	rpsT	pantothenate kinase	AAX72030.1
+M28_Spy0919	ciaH	SSU ribosomal protein S20P	AAX72031.1
+M28_Spy0920	ciaR	sensor protein	AAX72032.1
+M28_Spy0921	pepN	transcriptional regulatory protein	AAX72033.1
+M28_Spy0922	M28_Spy0922	alanine aminopeptidase	AAX72034.1
+M28_Spy0923	phoU	hypothetical protein	AAX72035.1
+M28_Spy0924	pstB	phosphate transport system protein	AAX72036.1
+M28_Spy0925	pstB2	phosphate transport ATP-binding protein	AAX72037.1
+M28_Spy0926	pstA	phosphate transport ATP-binding protein	AAX72038.1
+M28_Spy0927	pstC	phosphate transport system permease protein	AAX72039.1
+M28_Spy0928	pstS	phosphate transport system permease protein	AAX72040.1
+M28_Spy0929	M28_Spy0929	phosphate-binding protein	AAX72041.1
+M28_Spy0930	M28_Spy0930	16S rRNA m(5)C 967 methyltransferase	AAX72042.1
+M28_Spy0931	M28_Spy0931	myo-inositol-1(or 4)-monophosphatase	AAX72043.1
+M28_Spy0932	M28_Spy0932	hypothetical cytosolic protein	AAX72044.1
+M28_Spy0933	mreA	arsenate reductase family protein	AAX72045.1
+M28_Spy0934	truB	FMN adenylyltransferase	AAX72046.1
+M28_Spy0935	M28_Spy0935	tRNA pseudouridine synthase B	AAX72047.1
+M28_Spy0936	M28_Spy0936	hypothetical protein	AAX72048.1
+M28_Spy0937	M28_Spy0937	integral membrane protein	AAX72049.1
+M28_Spy0938	M28_Spy0938	type I restriction-modification system specificity subunit	AAX72050.1
+M28_Spy0939	M28_Spy0939	ABC transporter permease protein	AAX72051.1
+M28_Spy0940	M28_Spy0940	ABC transporter ATP-binding protein	AAX72052.1
+M28_Spy0941	M28_Spy0941	transcriptional regulator, TetR family	AAX72053.1
+M28_Spy0942	M28_Spy0942	hypothetical protein	AAX72054.1
+M28_Spy0943	M28_Spy0943	transcriptional regulator, GntR family	AAX72055.1
+M28_Spy0944	M28_Spy0944	general stress protein, Gls24 family	AAX72056.1
+M28_Spy0945	M28_Spy0945	hypothetical protein	AAX72057.1
+M28_Spy0946	M28_Spy0946	general stress protein, Gls24 family	AAX72058.1
+M28_Spy0947	M28_Spy0947	hypothetical protein	AAX72059.1
+M28_Spy0948	M28_Spy0948	hypothetical protein	AAX72060.1
+M28_Spy0949	pcrA	integral membrane protein	AAX72061.1
+M28_Spy0951	M28_Spy0951	DNA helicase II	AAX72062.1
+M28_Spy0950	M28_Spy0950	hypothetical protein	AAX72064.1
+M28_Spy0952	M28_Spy0952	Na(+)-linked D-alanine glycine permease	AAX72063.1
+M28_Spy0953	cfa	cobalt-zinc-cadmium resistance protein czcD	AAX72065.1
+M28_Spy0954	M28_Spy0954	cAMP factor	AAX72066.1
+M28_Spy0955	M28_Spy0955	histidine-binding protein	AAX72067.1
+M28_Spy0956	M28_Spy0956	histidine transport ATP-binding protein P	AAX72068.1
+M28_Spy0957	M28_Spy0957	histidine transport system permease protein M	AAX72069.1
+M28_Spy0958	glmS	PhnA	AAX72070.1
+M28_Spy0959	sipC	isomerizing glucosamine--fructose-6-phosphate aminotransferase	AAX72071.1
+M28_Spy0960	pyk	signal peptidase I	AAX72072.1
+M28_Spy0961	pfk	pyruvate kinase	AAX72073.1
+M28_Spy0962	dnaE	non-allosteric 6-phosphofructokinase	AAX72074.1
+M28_Spy0963	M28_Spy0963	DNA polymerase III alpha subunit	AAX72075.1
+M28_Spy0964	M28_Spy0964	transcriptional regulator, GntR family	AAX72076.1
+M28_Spy0965	M28_Spy0965	ABC transporter ATP-binding protein	AAX72077.1
+M28_Spy0966	M28_Spy0966	ABC transporter permease protein	AAX72078.1
+M28_Spy0967	M28_Spy0967	putative membrane-associated alkaline phosphatase	AAX72079.1
+M28_Spy0968	spd1	phage protein	AAX72080.1
+M28_Spy0969	speC	streptococcal phage DNase1	AAX72081.1
+M28_Spy0970	M28_Spy0970	exotoxin type C precursor	AAX72082.1
+M28_Spy0971	M28_Spy0971	phage-associated lysin	AAX72083.1
+M28_Spy0972	M28_Spy0972	phage protein	AAX72084.1
+M28_Spy0973	M28_Spy0973	phage protein	AAX72085.1
+M28_Spy0974	M28_Spy0974	phage protein	AAX72086.1
+M28_Spy0975	M28_Spy0975	phage protein	AAX72087.1
+M28_Spy0976	M28_Spy0976	phage protein	AAX72088.1
+M28_Spy0977	M28_Spy0977	phage protein	AAX72089.1
+M28_Spy0978	M28_Spy0978	phage protein	AAX72090.1
+M28_Spy0979	M28_Spy0979	phage protein	AAX72091.1
+M28_Spy0980	M28_Spy0980	phage protein	AAX72092.1
+M28_Spy0981	M28_Spy0981	phage protein	AAX72093.1
+M28_Spy0982	M28_Spy0982	phage protein	AAX72094.1
+M28_Spy0983	M28_Spy0983	phage protein	AAX72095.1
+M28_Spy0984	M28_Spy0984	phage protein	AAX72096.1
+M28_Spy0985	M28_Spy0985	phage protein	AAX72097.1
+M28_Spy0986	M28_Spy0986	phage protein	AAX72098.1
+M28_Spy0987	M28_Spy0987	phage protein	AAX72099.1
+M28_Spy0988	M28_Spy0988	phage protein	AAX72100.1
+M28_Spy0989	M28_Spy0989	phage protein	AAX72101.1
+M28_Spy0990	M28_Spy0990	phage protein	AAX72102.1
+M28_Spy0991	M28_Spy0991	phage protein	AAX72103.1
+M28_Spy0992	M28_Spy0992	phage protein	AAX72104.1
+M28_Spy0993	M28_Spy0993	phage protein	AAX72105.1
+M28_Spy0994	M28_Spy0994	phage protein	AAX72106.1
+M28_Spy0995	M28_Spy0995	phage protein	AAX72107.1
+M28_Spy0996	M28_Spy0996	phage protein	AAX72108.1
+M28_Spy0997	M28_Spy0997	portal protein	AAX72109.1
+M28_Spy0998	M28_Spy0998	terminase large subunit	AAX72110.1
+M28_Spy0999	M28_Spy0999	phage terminase small subunit	AAX72111.1
+M28_Spy1000	M28_Spy1000	phage protein	AAX72112.1
+M28_Spy1001	M28_Spy1001	phage protein	AAX72113.1
+M28_Spy1002	M28_Spy1002	phage protein	AAX72114.1
+M28_Spy1003	M28_Spy1003	phage encoded transcriptional regulator, ArpU family	AAX72115.1
+M28_Spy1004	M28_Spy1004	phage protein	AAX72116.1
+M28_Spy1005	M28_Spy1005	phage protein	AAX72117.1
+M28_Spy1006	M28_Spy1006	phage protein	AAX72118.1
+M28_Spy1007	M28_Spy1007	phage protein	AAX72119.1
+M28_Spy1008	M28_Spy1008	phage protein	AAX72120.1
+M28_Spy1009	M28_Spy1009	phage protein	AAX72121.1
+M28_Spy1010	M28_Spy1010	phage protein	AAX72122.1
+M28_Spy1011	M28_Spy1011	phage protein	AAX72123.1
+M28_Spy1012	M28_Spy1012	phage protein	AAX72124.1
+M28_Spy1013	M28_Spy1013	phage protein	AAX72125.1
+M28_Spy1014	M28_Spy1014	phage protein	AAX72126.1
+M28_Spy1015	M28_Spy1015	phage DNA/RNA helicase	AAX72127.1
+M28_Spy1016	M28_Spy1016	phage protein	AAX72128.1
+M28_Spy1017	M28_Spy1017	phage protein	AAX72129.1
+M28_Spy1018	M28_Spy1018	phage protein	AAX72130.1
+M28_Spy1019	M28_Spy1019	phage protein	AAX72131.1
+M28_Spy1020	M28_Spy1020	phage protein	AAX72132.1
+M28_Spy1021	M28_Spy1021	phage protein	AAX72133.1
+M28_Spy1022	M28_Spy1022	phage protein	AAX72134.1
+M28_Spy1023	M28_Spy1023	phage protein	AAX72135.1
+M28_Spy1024	M28_Spy1024	phage protein	AAX72136.1
+M28_Spy1026	M28_Spy1026	phage protein	AAX72137.1
+M28_Spy1025	M28_Spy1025	phage protein	AAX72139.1
+M28_Spy1027	M28_Spy1027	phage protein	AAX72138.1
+M28_Spy1028	M28_Spy1028	phage protein	AAX72140.1
+M28_Spy1029	M28_Spy1029	phage protein	AAX72141.1
+M28_Spy1030	M28_Spy1030	phage protein	AAX72142.1
+M28_Spy1031	M28_Spy1031	phage transcriptional repressor	AAX72143.1
+M28_Spy1032	M28_Spy1032	phage protein	AAX72144.1
+M28_Spy1033	M28_Spy1033	phage protein	AAX72145.1
+M28_Spy1034	M28_Spy1034	DNA integration/recombination/invertion protein	AAX72146.1
+M28_Spy1035	M28_Spy1035	hypothetical protein	AAX72147.1
+M28_Spy1036	glgP	hypothetical protein	AAX72148.1
+M28_Spy1037	malM	glycogen phosphorylase	AAX72149.1
+M28_Spy1038	malR	4-alpha-glucanotransferase	AAX72150.1
+M28_Spy1039	malE	transcriptional regulator, LacI family	AAX72151.1
+M28_Spy1040	malF	maltose/maltodextrin-binding protein	AAX72152.1
+M28_Spy1041	malG	maltose transport system permease protein	AAX72153.1
+M28_Spy1042	M28_Spy1042	maltose transport system permease protein	AAX72154.1
+M28_Spy1043	malA	transcriptional regulator, LacI family	AAX72155.1
+M28_Spy1044	malD	maltodextrose utilization protein	AAX72156.1
+M28_Spy1045	malC	maltodextrin transport system permease protein	AAX72157.1
+M28_Spy1046	amyA	maltose transport system permease protein	AAX72158.1
+M28_Spy1047	amyB	alpha-amylase	AAX72159.1
+M28_Spy1048	malX	maltogenic alpha-amylase	AAX72160.1
+M28_Spy1049	M28_Spy1049	maltose/maltodextrin-binding protein	AAX72161.1
+M28_Spy1050	M28_Spy1050	transposase	AAX72162.1
+M28_Spy1051	dltD	esterase	AAX72163.1
+M28_Spy1052	M28_Spy1052	protein precursor	AAX72164.1
+M28_Spy1053	M28_Spy1053	D-alanyl carrier protein	AAX72165.1
+M28_Spy1054	dltA	DltB	AAX72166.1
+M28_Spy1055	M28_Spy1055	D-alanine-activating enzyme	AAX72167.1
+M28_Spy1056	uvrB	hypothetical protein	AAX72168.1
+M28_Spy1057	glnH	excinuclease ABC subunit B	AAX72169.1
+M28_Spy1058	glnQ.2	transporter	AAX72170.1
+M28_Spy1059	M28_Spy1059	glutamine transport ATP-binding protein	AAX72171.1
+M28_Spy1060	M28_Spy1060	hypothetical protein	AAX72172.1
+M28_Spy1061	M28_Spy1061	PTS system, cellobiose-specific IIC component	AAX72173.1
+M28_Spy1062	M28_Spy1062	hypothetical protein	AAX72174.1
+M28_Spy1063	M28_Spy1063	PTS system, cellobiose-specific IIA component	AAX72175.1
+M28_Spy1064	M28_Spy1064	PTS system, cellobiose-specific IIB component	AAX72176.1
+M28_Spy1065	M28_Spy1065	PTS system, mannitol (cryptic)-specific IIA component	AAX72177.1
+M28_Spy1066	bglA.2	outer surface protein	AAX72178.1
+M28_Spy1067	M28_Spy1067	beta-glucosidase	AAX72179.1
+M28_Spy1068	M28_Spy1068	nicotinamide mononucleotide transporter	AAX72180.1
+M28_Spy1069	obg	hypothetical cytosolic protein	AAX72181.1
+M28_Spy1070	M28_Spy1070	GTP-binding protein OBG family	AAX72182.1
+M28_Spy1071	M28_Spy1071	hypothetical protein	AAX72183.1
+M28_Spy1072	M28_Spy1072	transposase	AAX72184.1
+M28_Spy1073	rsuA	transposase	AAX72185.1
+M28_Spy1074	M28_Spy1074	ribosomal small subunit pseudouridine synthase A	AAX72186.1
+M28_Spy1075	M28_Spy1075	hypothetical protein	AAX72187.1
+M28_Spy1076	M28_Spy1076	transporter, MFS superfamily	AAX72188.1
+M28_Spy1077	M28_Spy1077	hypothetical cytosolic protein	AAX72189.1
+M28_Spy1078	M28_Spy1078	thioesterase superfamily protein	AAX72190.1
+M28_Spy1079	M28_Spy1079	phosphorylase, Pnp/Udp family	AAX72191.1
+M28_Spy1080	M28_Spy1080	site-specific recombinase	AAX72192.1
+M28_Spy1081	M28_Spy1081	hypothetical protein	AAX72193.1
+M28_Spy1082	M28_Spy1082	putative phage-associated protein	AAX72194.1
+M28_Spy1083	M28_Spy1083	hypothetical protein	AAX72195.1
+M28_Spy1084	M28_Spy1084	nickase	AAX72196.1
+M28_Spy1085	M28_Spy1085	hypothetical protein	AAX72197.1
+M28_Spy1086	M28_Spy1086	transcriptional regulator, MarR family	AAX72198.1
+M28_Spy1087	M28_Spy1087	hypothetical protein	AAX72199.1
+M28_Spy1088	M28_Spy1088	hypothetical cytosolic protein	AAX72200.1
+M28_Spy1089	M28_Spy1089	hypothetical protein	AAX72201.1
+M28_Spy1090	M28_Spy1090	hypothetical cytosolic protein	AAX72202.1
+M28_Spy1091	M28_Spy1091	tRNA (uracil-5-)-methyltransferase	AAX72203.1
+M28_Spy1092	aroK	transcriptional regulator, LytR family	AAX72204.1
+M28_Spy1093	M28_Spy1093	shikimate kinase	AAX72205.1
+M28_Spy1094	M28_Spy1094	3-phosphoshikimate 1-carboxyvinyltransferase	AAX72206.1
+M28_Spy1095	map	ribonuclease BN	AAX72207.1
+M28_Spy1096	M28_Spy1096	methionine aminopeptidase	AAX72208.1
+M28_Spy1097	M28_Spy1097	cytosolic protein containing multiple CBS domains	AAX72209.1
+M28_Spy1098	grab	ribosomal-protein-alanine acetyltransferase	AAX72210.1
+M28_Spy1099	murZ	protein G-related alpha 2M-binding protein	AAX72211.1
+M28_Spy1100	metK2	UDP-N-acetylglucosamine 1-carboxyvinyltransferase	AAX72212.1
+M28_Spy1101	inlA	S-adenosylmethionine synthetase	AAX72213.1
+M28_Spy1102	birA	internalin protein	AAX72214.1
+M28_Spy1103	M28_Spy1103	biotin--[acetyl-CoA-carboxylase] synthetase	AAX72215.1
+M28_Spy1104	M28_Spy1104	hypothetical protein	AAX72216.1
+M28_Spy1105	M28_Spy1105	transposase	AAX72217.1
+M28_Spy1106	M28_Spy1106	DNA polymerase III subunit gamma/tau	AAX72218.1
+M28_Spy1107	M28_Spy1107	GAF domain-containing proteins	AAX72219.1
+M28_Spy1108	M28_Spy1108	hypothetical membrane spanning protein	AAX72220.1
+M28_Spy1109	udk	hypothetical membrane spanning protein	AAX72221.1
+M28_Spy1110	deaD2	uridine kinase	AAX72222.1
+M28_Spy1111	M28_Spy1111	ATP-dependent RNA helicase	AAX72223.1
+M28_Spy1112	gapN	peptidoglycan N-acetylglucosamine deacetylase	AAX72224.1
+M28_Spy1113	pstI	NADP-dependent glyceraldehyde-3-phosphate dehydrogenase	AAX72225.1
+M28_Spy1114	ptsH	phosphoenolpyruvate-protein phosphotransferase	AAX72226.1
+M28_Spy1115	nrdH	phosphocarrier protein HPr	AAX72227.1
+M28_Spy1116	nrdE.2	glutaredoxin	AAX72228.1
+M28_Spy1117	M28_Spy1117	ribonucleoside-diphosphate reductase alpha chain	AAX72229.1
+M28_Spy1118	nrdF.2	hypothetical protein	AAX72230.1
+M28_Spy1119	M28_Spy1119	ribonucleoside-diphosphate reductase beta chain	AAX72231.1
+M28_Spy1123	M28_Spy1123	chloride channel protein	AAX72232.1
+M28_Spy1124	M28_Spy1124	CaaX amino terminal protease family	AAX72233.1
+M28_Spy1125	M28_Spy1125	hypothetical membrane spanning protein	AAX72234.1
+M28_Spy1126	alaS	transcriptional regulator, Cro/CI family	AAX72235.1
+M28_Spy1127	surA	alanyl-tRNA synthetase	AAX72236.1
+M28_Spy1128	M28_Spy1128	peptidyl-prolyl cis-trans isomerase	AAX72237.1
+M28_Spy1129	M28_Spy1129	O-methyltransferase	AAX72238.1
+M28_Spy1130	pepB	oxalate/formate antiporter	AAX72239.1
+M28_Spy1131	M28_Spy1131	oligoendopeptidase F	AAX72240.1
+M28_Spy1132	M28_Spy1132	putative competence protein/transcription factor	AAX72241.1
+M28_Spy1133	nagB	ribosomal small subunit pseudouridine synthase A	AAX72242.1
+M28_Spy1134	queA	glucosamine-6-phosphate isomerase	AAX72243.1
+M28_Spy1135	M28_Spy1135	S-adenosylmethionine:tRNA ribosyltransferase-isomerase	AAX72244.1
+M28_Spy1136	M28_Spy1136	hypothetical cytosolic protein	AAX72245.1
+M28_Spy1137	M28_Spy1137	hypothetical protein	AAX72246.1
+M28_Spy1138	M28_Spy1138	hypothetical protein	AAX72247.1
+M28_Spy1139	sodA	hypothetical protein	AAX72248.1
+M28_Spy1140	M28_Spy1140	superoxide dismutase	AAX72249.1
+M28_Spy1141	comEC.1	DNA polymerase III, delta subunit	AAX72250.1
+M28_Spy1142	comEC.2	ComE operon protein 3	AAX72251.1
+M28_Spy1143	comEA	ComE operon protein 3	AAX72252.1
+M28_Spy1145	M28_Spy1145	ComE operon protein 1	AAX72253.1
+M28_Spy1144	M28_Spy1144	1-acyl-sn-glycerol-3-phosphate acyltransferase	AAX72255.1
+M28_Spy1146	M28_Spy1146	methyltransferase	AAX72254.1
+M28_Spy1147	M28_Spy1147	hypothetical protein with endo/excinuclease domain	AAX72256.1
+M28_Spy1148	deaD	kup system potassium uptake protein	AAX72257.1
+M28_Spy1149	prfC	ATP-dependent RNA helicase	AAX72258.1
+M28_Spy1150	M28_Spy1150	bacterial peptide chain release factor 3	AAX72259.1
+M28_Spy1151	murF	hypothetical membrane spanning protein	AAX72260.1
+M28_Spy1152	ddlA	UDP-N-acetylmuramoylalanine-D-glutamyl-lysine--D-alanyl-D-alanine ligase	AAX72261.1
+M28_Spy1153	recR	D-alanine--D-alanine ligase	AAX72262.1
+M28_Spy1154	M28_Spy1154	recombination protein	AAX72263.1
+M28_Spy1155	M28_Spy1155	penicillin-binding protein	AAX72264.1
+M28_Spy1156	M28_Spy1156	formate transporter	AAX72265.1
+M28_Spy1157	M28_Spy1157	hypothetical protein	AAX72266.1
+M28_Spy1158	gpmA	transcriptional regulator, biotin repressor family	AAX72267.1
+M28_Spy1159	pyrD	phosphoglycerate mutase	AAX72268.1
+M28_Spy1160	M28_Spy1160	dihydroorotate dehydrogenase	AAX72269.1
+M28_Spy1161	M28_Spy1161	hypothetical protein	AAX72270.1
+M28_Spy1162	M28_Spy1162	lead, cadmium, zinc and mercury transporting ATPase	AAX72271.1
+M28_Spy1163	M28_Spy1163	DNA-binding protein HU	AAX72272.1
+M28_Spy1164	M28_Spy1164	hypothetical membrane associated protein	AAX72273.1
+M28_Spy1165	M28_Spy1165	lipase/acylhydrolase with GDSL-like motif	AAX72274.1
+M28_Spy1166	M28_Spy1166	DegV family protein	AAX72275.1
+M28_Spy1167	recN	hypothetical protein	AAX72276.1
+M28_Spy1168	argR1	DNA repair protein	AAX72277.1
+M28_Spy1169	M28_Spy1169	arginine repressor	AAX72278.1
+M28_Spy1170	fps	hemolysin	AAX72279.1
+M28_Spy1171	xseB	geranyltranstransferase	AAX72280.1
+M28_Spy1172	M28_Spy1172	exodeoxyribonuclease VII small subunit	AAX72281.1
+M28_Spy1173	folD	exodeoxyribonuclease VII large subunit	AAX72282.1
+M28_Spy1174	M28_Spy1174	methenyltetrahydrofolate cyclohydrolase	AAX72283.1
+M28_Spy1175	phr	phosphomannomutase	AAX72284.1
+M28_Spy1176	artP	deoxyribodipyrimidine photolyase	AAX72285.1
+M28_Spy1177	artQ	arginine transport ATP-binding protein	AAX72286.1
+M28_Spy1178	M28_Spy1178	arginine transport system permease protein	AAX72287.1
+M28_Spy1179	clpE	hypothetical cytosolic protein	AAX72288.1
+M28_Spy1180	mutT	ATP-dependent Clp protease ATP-binding subunit	AAX72289.1
+M28_Spy1181	M28_Spy1181	mutator protein (7,8-dihydro-8-oxoguanine-triphosphatase)	AAX72290.1
+M28_Spy1182	ileS	hypothetical cytosolic protein	AAX72291.1
+M28_Spy1183	divIVAS	isoleucyl-tRNA synthetase	AAX72292.1
+M28_Spy1184	M28_Spy1184	cell division initiation protein DivIVA	AAX72293.1
+M28_Spy1185	M28_Spy1185	RNA binding protein	AAX72294.1
+M28_Spy1186	M28_Spy1186	integral membrane protein	AAX72295.1
+M28_Spy1187	M28_Spy1187	hypothetical cytosolic protein	AAX72296.1
+M28_Spy1188	ftsZ	pyridoxal-5'-phosphate family protein	AAX72297.1
+M28_Spy1189	ftsA	cell division protein	AAX72298.1
+M28_Spy1190	divIB	cell division protein	AAX72299.1
+M28_Spy1191	murG	cell division protein	AAX72300.1
+M28_Spy1192	murD	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase	AAX72301.1
+M28_Spy1193	M28_Spy1193	UDP-N-acetylmuramoylalanine--D-glutamate ligase	AAX72302.1
+M28_Spy1194	typA	hypothetical membrane spanning protein	AAX72303.1
+M28_Spy1195	M28_Spy1195	GTP-binding protein TypA/BipA	AAX72304.1
+M28_Spy1196	glcK	rhodanese-related sulfurtransferases	AAX72305.1
+M28_Spy1197	M28_Spy1197	xylose repressor	AAX72306.1
+M28_Spy1198	dpr	hypothetical cytosolic protein	AAX72307.1
+M28_Spy1199	M28_Spy1199	ferroxidase	AAX72308.1
+M28_Spy1200	M28_Spy1200	prepilin peptidase family	AAX72309.1
+M28_Spy1201	M28_Spy1201	radical SAM family enzyme	AAX72310.1
+M28_Spy1202	M28_Spy1202	transcriptional regulator	AAX72311.1
+M28_Spy1203	M28_Spy1203	hypothetical protein	AAX72312.1
+M28_Spy1204	M28_Spy1204	ribose operon repressor	AAX72313.1
+M28_Spy1205	M28_Spy1205	ATP-dependent protease La	AAX72314.1
+M28_Spy1206	M28_Spy1206	phosphopantetheine adenylyltransferase	AAX72315.1
+M28_Spy1207	asnA	methyltransferase	AAX72316.1
+M28_Spy1208	arcC	aspartate--ammonia ligase	AAX72317.1
+M28_Spy1209	M28_Spy1209	carbamate kinase	AAX72318.1
+M28_Spy1210	M28_Spy1210	Xaa-His dipeptidase	AAX72319.1
+M28_Spy1211	arcB	arginine/ornithine antiporter	AAX72320.1
+M28_Spy1212	M28_Spy1212	ornithine carbamoyltransferase	AAX72321.1
+M28_Spy1213	arcA	acetyltransferase	AAX72322.1
+M28_Spy1214	M28_Spy1214	arginine deiminase	AAX72323.1
+M28_Spy1215	ahrC.2	transcription regulator, crp family	AAX72324.1
+M28_Spy1216	M28_Spy1216	arginine repressor	AAX72325.1
+M28_Spy1217	M28_Spy1217	hypothetical protein	AAX72326.1
+M28_Spy1218	M28_Spy1218	hypothetical cytosolic protein	AAX72327.1
+M28_Spy1219	M28_Spy1219	two-component sensor kinase	AAX72328.1
+M28_Spy1220	M28_Spy1220	two-component response regulator	AAX72329.1
+M28_Spy1221	M28_Spy1221	phage protein	AAX72330.1
+M28_Spy1222	slaA	hypothetical protein	AAX72331.1
+M28_Spy1223	speK	streptococcal phospholipase A2	AAX72332.1
+M28_Spy1224	M28_Spy1224	exotoxin type K precursor	AAX72333.1
+M28_Spy1225	M28_Spy1225	phage protein	AAX72334.1
+M28_Spy1226	M28_Spy1226	phage protein	AAX72335.1
+M28_Spy1227	M28_Spy1227	phage-associated cell wall hydrolase	AAX72336.1
+M28_Spy1228	M28_Spy1228	phage protein	AAX72337.1
+M28_Spy1229	M28_Spy1229	phage protein	AAX72338.1
+M28_Spy1230	M28_Spy1230	phage protein	AAX72339.1
+M28_Spy1231	M28_Spy1231	phage protein	AAX72340.1
+M28_Spy1232	M28_Spy1232	phage protein	AAX72341.1
+M28_Spy1233	M28_Spy1233	phage protein	AAX72342.1
+M28_Spy1234	M28_Spy1234	hyaluronoglucosaminidase	AAX72343.1
+M28_Spy1235	M28_Spy1235	phage endopeptidase	AAX72344.1
+M28_Spy1236	M28_Spy1236	phage protein	AAX72345.1
+M28_Spy1237	M28_Spy1237	phage protein	AAX72346.1
+M28_Spy1238	M28_Spy1238	phage protein	AAX72347.1
+M28_Spy1239	M28_Spy1239	phage protein	AAX72348.1
+M28_Spy1240	M28_Spy1240	major tail shaft protein	AAX72349.1
+M28_Spy1241	M28_Spy1241	minor capsid protein	AAX72350.1
+M28_Spy1242	M28_Spy1242	minor capsid protein	AAX72351.1
+M28_Spy1243	M28_Spy1243	minor capsid protein	AAX72352.1
+M28_Spy1244	M28_Spy1244	phage protein	AAX72353.1
+M28_Spy1245	M28_Spy1245	major head protein	AAX72354.1
+M28_Spy1246	M28_Spy1246	phage protein	AAX72355.1
+M28_Spy1247	M28_Spy1247	phage protein	AAX72356.1
+M28_Spy1248	M28_Spy1248	phage protein	AAX72357.1
+M28_Spy1249	M28_Spy1249	minor capsid protein	AAX72358.1
+M28_Spy1250	M28_Spy1250	minor capsid protein	AAX72359.1
+M28_Spy1251	M28_Spy1251	terminase large subunit	AAX72360.1
+M28_Spy1252	M28_Spy1252	phage protein	AAX72361.1
+M28_Spy1253	M28_Spy1253	phage transcriptional regulator	AAX72362.1
+M28_Spy1254	M28_Spy1254	phage protein	AAX72363.1
+M28_Spy1255	M28_Spy1255	hypothetical ABC transporter ATP-binding protein	AAX72364.1
+M28_Spy1256	M28_Spy1256	ParB-like protein	AAX72365.1
+M28_Spy1257	M28_Spy1257	phage protein	AAX72366.1
+M28_Spy1258	M28_Spy1258	phage protein	AAX72367.1
+M28_Spy1259	M28_Spy1259	phage protein	AAX72368.1
+M28_Spy1260	M28_Spy1260	phage protein	AAX72369.1
+M28_Spy1261	M28_Spy1261	phage protein	AAX72370.1
+M28_Spy1262	M28_Spy1262	phage protein	AAX72371.1
+M28_Spy1263	M28_Spy1263	phage protein	AAX72372.1
+M28_Spy1264	M28_Spy1264	phage protein	AAX72373.1
+M28_Spy1265	M28_Spy1265	phage protein	AAX72374.1
+M28_Spy1266	M28_Spy1266	phage protein	AAX72375.1
+M28_Spy1267	M28_Spy1267	phage protein	AAX72376.1
+M28_Spy1268	ssb2.1	phage protein	AAX72377.1
+M28_Spy1269	ssb1	phage single-strand DNA binding protein	AAX72378.1
+M28_Spy1270	M28_Spy1270	phage single-strand DNA binding protein	AAX72379.1
+M28_Spy1271	M28_Spy1271	phage protein	AAX72380.1
+M28_Spy1272	M28_Spy1272	phage protein	AAX72381.1
+M28_Spy1273	M28_Spy1273	phage protein	AAX72382.1
+M28_Spy1274	M28_Spy1274	phage protein	AAX72383.1
+M28_Spy1275	M28_Spy1275	DnaD-like protein	AAX72384.1
+M28_Spy1276	M28_Spy1276	phage replication protein	AAX72385.1
+M28_Spy1277	M28_Spy1277	phage protein	AAX72386.1
+M28_Spy1278	M28_Spy1278	phage protein	AAX72387.1
+M28_Spy1279	M28_Spy1279	phage protein	AAX72388.1
+M28_Spy1280	M28_Spy1280	phage protein	AAX72389.1
+M28_Spy1281	M28_Spy1281	phage antirepressor protein	AAX72390.1
+M28_Spy1282	M28_Spy1282	phage protein	AAX72391.1
+M28_Spy1283	M28_Spy1283	phage transcriptional regulator, Cro/CI family	AAX72392.1
+M28_Spy1284	M28_Spy1284	phage protein	AAX72393.1
+M28_Spy1285	M28_Spy1285	phage protein	AAX72394.1
+M28_Spy1286	msrA	DNA integration/recombination/invertion protein	AAX72395.1
+M28_Spy1287	tlpA	peptide methionine sulfoxide reductase	AAX72396.1
+M28_Spy1288	ccdA	thiol:disulfide interchange protein	AAX72397.1
+M28_Spy1289	M28_Spy1289	cytochrome c-type biogenesis protein	AAX72398.1
+M28_Spy1290	M28_Spy1290	hypothetical cytosolic protein	AAX72399.1
+M28_Spy1291	M28_Spy1291	hypothetical protein	AAX72400.1
+M28_Spy1292	M28_Spy1292	hypothetical protein	AAX72401.1
+M28_Spy1293	M28_Spy1293	hypothetical cytosolic protein	AAX72402.1
+M28_Spy1294	M28_Spy1294	hypothetical protein	AAX72403.1
+M28_Spy1295	M28_Spy1295	hypothetical protein	AAX72404.1
+M28_Spy1296	valS	ATP-dependent RNA helicase	AAX72405.1
+M28_Spy1297	M28_Spy1297	valyl-tRNA synthetase	AAX72406.1
+M28_Spy1298	M28_Spy1298	hypothetical protein	AAX72407.1
+M28_Spy1299	M28_Spy1299	ribosomal-protein-serine acetyltransferase	AAX72408.1
+M28_Spy1300	M28_Spy1300	hypothetical cytosolic protein	AAX72409.1
+M28_Spy1301	M28_Spy1301	hypothetical protein	AAX72410.1
+M28_Spy1302	M28_Spy1302	hypothetical protein	AAX72411.1
+M28_SpyT0049	M28_SpyT0049	transposase	AAX72412.1
+M28_Spy1303	M28_Spy1303	tRNA-Thr	
+M28_Spy1304	M28_Spy1304	DNA integration/recombination/invertion protein	AAX72413.1
+M28_Spy1305	M28_Spy1305	hypothetical protein	AAX72414.1
+M28_Spy1306	M28_Spy1306	hypothetical protein	AAX72415.1
+M28_Spy1307	M28_Spy1307	putative cell surface protein	AAX72416.1
+M28_Spy1308	M28_Spy1308	hypothetical exported protein	AAX72417.1
+M28_Spy1309	M28_Spy1309	hypothetical exported protein	AAX72418.1
+M28_Spy1310	M28_Spy1310	hypothetical protein	AAX72419.1
+M28_Spy1311	M28_Spy1311	membrane protein	AAX72420.1
+M28_Spy1312	M28_Spy1312	DNA segregation ATPase related protein	AAX72421.1
+M28_Spy1313	M28_Spy1313	hypothetical protein	AAX72422.1
+M28_Spy1314	M28_Spy1314	hypothetical protein	AAX72423.1
+M28_Spy1315	M28_Spy1315	hypothetical protein	AAX72424.1
+M28_Spy1316	M28_Spy1316	hypothetical protein	AAX72425.1
+M28_Spy1317	M28_Spy1317	hypothetical protein	AAX72426.1
+M28_Spy1318	M28_Spy1318	hypothetical protein	AAX72427.1
+M28_Spy1319	M28_Spy1319	hypothetical protein	AAX72428.1
+M28_Spy1320	M28_Spy1320	transcriptional regulator, Cro/CI family	AAX72429.1
+M28_Spy1321	M28_Spy1321	hypothetical protein	AAX72430.1
+M28_Spy1322	M28_Spy1322	transcriptional regulator, Cro/CI family	AAX72431.1
+M28_Spy1323	M28_Spy1323	FtsK/SpoIIIE family	AAX72432.1
+M28_Spy1324	M28_Spy1324	hypothetical protein	AAX72433.1
+M28_Spy1325	M28_Spy1325	hypothetical protein	AAX72434.1
+M28_Spy1326	M28_Spy1326	putative cell surface protein	AAX72435.1
+M28_Spy1327	M28_Spy1327	putative cell surface protein	AAX72436.1
+M28_Spy1328	M28_Spy1328	hypothetical protein	AAX72437.1
+M28_Spy1329	M28_Spy1329	hypothetical protein	AAX72438.1
+M28_Spy1330	M28_Spy1330	transcriptional regulator, Cro/CI family	AAX72439.1
+M28_Spy1331	M28_Spy1331	transcriptional regulator, Cro/CI family	AAX72440.1
+M28_Spy1332	M28_Spy1332	hypothetical protein	AAX72441.1
+M28_Spy1333	M28_Spy1333	hypothetical exported protein	AAX72442.1
+M28_Spy1334	M28_Spy1334	hypothetical protein	AAX72443.1
+M28_Spy1335	M28_Spy1335	hypothetical protein	AAX72444.1
+M28_Spy1336	M28_Spy1336	transposase	AAX72445.1
+M28_Spy1337	M28_Spy1337	R28 protein	AAX72446.1
+M28_Spy1338	M28_Spy1338	transcriptional regulator, AraC family	AAX72447.1
+M28_Spy1339	aroB	phospho-2-dehydro-3-deoxyheptonate aldolase	AAX72448.1
+M28_Spy1340	M28_Spy1340	3-dehydroquinate synthase	AAX72449.1
+M28_Spy1341	M28_Spy1341	hypothetical protein	AAX72450.1
+M28_Spy1342	M28_Spy1342	hypothetical cytosolic protein	AAX72451.1
+M28_Spy1343	M28_Spy1343	hypothetical cytosolic protein	AAX72452.1
+M28_Spy1344	aroE	SAM-dependent methyltransferase	AAX72453.1
+M28_Spy1345	lacZ	shikimate 5-dehydrogenase	AAX72454.1
+M28_Spy1346	M28_Spy1346	beta-galactosidase	AAX72455.1
+M28_Spy1347	M28_Spy1347	two-component response regulator	AAX72456.1
+M28_Spy1348	M28_Spy1348	two-component sensor kinase	AAX72457.1
+M28_Spy1349	M28_Spy1349	hypothetical membrane spanning protein	AAX72458.1
+M28_Spy1350	M28_Spy1350	sugar-binding protein	AAX72459.1
+M28_Spy1351	M28_Spy1351	sugar transport system permease protein	AAX72460.1
+M28_Spy1352	M28_Spy1352	sugar transport system permease protein	AAX72461.1
+M28_Spy1353	M28_Spy1353	transcription regulator	AAX72462.1
+M28_Spy1354	M28_Spy1354	hypothetical protein	AAX72463.1
+M28_Spy1355	hyl	beta-glucosidase	AAX72464.1
+M28_Spy1356	M28_Spy1356	hyaluronoglucosaminidase	AAX72465.1
+M28_Spy1357	M28_Spy1357	transcriptional regulator, LacI family	AAX72466.1
+M28_Spy1358	M28_Spy1358	hypothetical protein	AAX72467.1
+M28_Spy1359	rocA	alpha-mannosidase	AAX72468.1
+M28_Spy1360	M28_Spy1360	sensory transduction protein kinase	AAX72469.1
+M28_Spy1361	recX	tRNA (uracil-5-)-methyltransferase	AAX72470.1
+M28_Spy1362	M28_Spy1362	regulatory protein	AAX72471.1
+M28_Spy1363	M28_Spy1363	hypothetical cytosolic protein	AAX72472.1
+M28_Spy1364	M28_Spy1364	hypothetical protein	AAX72473.1
+M28_SpyT0050	M28_SpyT0050	transposase	AAX72474.1
+M28_SpyT0051	M28_SpyT0051	tRNA-Glu	
+M28_SpyT0052	M28_SpyT0052	tRNA-Ile	
+M28_SpyT0053	M28_SpyT0053	tRNA-Thr	
+M28_SpyT0054	M28_SpyT0054	tRNA-Leu	
+M28_SpyT0055	M28_SpyT0055	tRNA-Lys	
+M28_SpyT0056	M28_SpyT0056	tRNA-Asp	
+M28_SpyR0013	M28_SpyR0013	tRNA-Val	
+M28_SpyR0014	M28_SpyR0014	5S RNA	
+M28_SpyT0057	M28_SpyT0057	23S large subunit ribosomal RNA	
+M28_SpyR0015	M28_SpyR0015	tRNA-Ala	
+M28_Spy1365	M28_Spy1365	16S small subunit ribosomal RNA	
+M28_Spy1366	M28_Spy1366	hypothetical protein	AAX72475.1
+M28_Spy1367	comFC	ribosome-associated factor Y	AAX72476.1
+M28_Spy1368	comFA	ComF operon protein 3	AAX72477.1
+M28_Spy1369	M28_Spy1369	ComF operon protein 1	AAX72478.1
+M28_Spy1370	cysM	Xaa-Pro dipeptidase	AAX72479.1
+M28_Spy1371	M28_Spy1371	cysteine synthase	AAX72480.1
+M28_Spy1372	M28_Spy1372	s1-type RNA-binding domain	AAX72481.1
+M28_Spy1373	yvqC	peptidyl-prolyl cis-trans isomerase	AAX72482.1
+M28_Spy1374	yvqE	two-component response regulator	AAX72483.1
+M28_Spy1375	yvqF	two-component sensor protein	AAX72484.1
+M28_Spy1376	M28_Spy1376	transporter	AAX72485.1
+M28_Spy1377	pppL	serine/threonine protein kinase	AAX72486.1
+M28_Spy1378	sunL	protein phosphatase 2C	AAX72487.1
+M28_Spy1379	M28_Spy1379	16S rRNA m(5)C 967 methyltransferase	AAX72488.1
+M28_Spy1380	priA	methionyl-tRNA formyltransferase	AAX72489.1
+M28_Spy1381	M28_Spy1381	primosomal protein N'	AAX72490.1
+M28_Spy1382	gmk	DNA-directed RNA polymerase omega chain	AAX72491.1
+M28_Spy1383	M28_Spy1383	guanylate kinase	AAX72492.1
+M28_Spy1384	M28_Spy1384	hydrolase (HAD superfamily)	AAX72493.1
+M28_Spy1385	atoB	transcriptional regulator, LysR family	AAX72494.1
+M28_Spy1386	atoD.1	acetyl-CoA acetyltransferase	AAX72495.1
+M28_Spy1387	atoA	acetate CoA-transferase alpha subunit	AAX72496.1
+M28_Spy1388	M28_Spy1388	acetate CoA-transferase beta subunit	AAX72497.1
+M28_Spy1389	M28_Spy1389	D-beta-hydroxybutyrate dehydrogenase	AAX72498.1
+M28_Spy1390	luxS	D-beta-hydroxybutyrate permease	AAX72499.1
+M28_Spy1391	M28_Spy1391	autoinducer-2 production protein	AAX72500.1
+M28_Spy1392	M28_Spy1392	hypothetical protein	AAX72501.1
+M28_Spy1393	M28_Spy1393	methyltransferase	AAX72502.1
+M28_Spy1394	M28_Spy1394	cell division initiation protein DivIVA	AAX72503.1
+M28_Spy1395	recU	hypothetical cytosolic protein	AAX72504.1
+M28_Spy1396	pbp1A	recombination protein	AAX72505.1
+M28_Spy1397	pepC	multimodular transpeptidase-transglycosylase	AAX72506.1
+M28_Spy1398	M28_Spy1398	aminopeptidase C	AAX72507.1
+M28_Spy1399	nadE	NH(3)-dependent NAD(+) synthetase	AAX72508.1
+M28_Spy1400	M28_Spy1400	nicotinate phosphoribosyltransferase	AAX72509.1
+M28_Spy1401	M28_Spy1401	amino acid permease	AAX72510.1
+M28_Spy1402	aapA	thioredoxin reductase	AAX72511.1
+M28_Spy1403	M28_Spy1403	hypothetical membrane associated protein	AAX72512.1
+M28_Spy1404	M28_Spy1404	transporter	AAX72513.1
+M28_Spy1406	M28_Spy1406	amino acid ABC transporter permease protein	AAX72514.1
+M28_Spy1405	M28_Spy1405	ATP-dependent RNA helicase	AAX72516.1
+M28_Spy1407	M28_Spy1407	hypothetical protein	AAX72515.1
+M28_Spy1408	M28_Spy1408	phospho-N-acetylmuramoyl-pentapeptide-transferase	AAX72517.1
+M28_Spy1409	ftsL	cell division protein ftsI	AAX72518.1
+M28_Spy1410	mraW	cell division protein	AAX72519.1
+M28_Spy1411	M28_Spy1411	S-adenosyl-methyltransferase	AAX72520.1
+M28_Spy1412	M28_Spy1412	hypothetical protein	AAX72521.1
+M28_Spy1413	proA	hypothetical protein	AAX72522.1
+M28_Spy1414	M28_Spy1414	gamma-glutamyl phosphate reductase	AAX72523.1
+M28_Spy1415	proB	glutamate 5-kinase	AAX72524.1
+M28_Spy1416	M28_Spy1416	ABC transporter permease protein	AAX72525.1
+M28_Spy1417	M28_Spy1417	ABC transporter ATP-binding protein	AAX72526.1
+M28_Spy1418	tkt	hypothetical protein	AAX72527.1
+M28_Spy1419	M28_Spy1419	transketolase	AAX72528.1
+M28_Spy1420	M28_Spy1420	transaldolase	AAX72529.1
+M28_Spy1421	M28_Spy1421	trans-acting positive regulator	AAX72530.1
+M28_Spy1422	glpF	NADH peroxidase	AAX72531.1
+M28_Spy1423	glpO	glycerol uptake facilitator protein	AAX72532.1
+M28_Spy1424	glpK	alpha-glycerophosphate oxidase	AAX72533.1
+M28_Spy1425	M28_Spy1425	glycerol kinase	AAX72534.1
+M28_Spy1426	M28_Spy1426	hypothetical membrane associated protein	AAX72535.1
+M28_Spy1427	glyS	hypothetical cytosolic protein	AAX72536.1
+M28_Spy1428	glyQ	glycyl-tRNA synthetase beta chain	AAX72537.1
+M28_Spy1429	M28_Spy1429	glycyl-tRNA synthetase alpha chain	AAX72538.1
+M28_Spy1430	M28_Spy1430	hypothetical membrane spanning protein	AAX72539.1
+M28_Spy1431	nagA	aldo/keto reductase family	AAX72540.1
+M28_Spy1432	M28_Spy1432	N-acetylglucosamine-6-phosphate deacetylase	AAX72541.1
+M28_Spy1433	M28_Spy1433	sodium-dependent phosphate transporter	AAX72542.1
+M28_Spy1434	M28_Spy1434	hypothetical protein	AAX72543.1
+M28_Spy1435	M28_Spy1435	degV family protein	AAX72544.1
+M28_Spy1436	M28_Spy1436	transcriptional regulator, TetR family	AAX72545.1
+M28_Spy1437	M28_Spy1437	hydrolase (HAD superfamily)	AAX72546.1
+M28_Spy1438	lacD.1	hypothetical membrane spanning protein	AAX72547.1
+M28_Spy1439	M28_Spy1439	tagatose-bisphosphate aldolase	AAX72548.1
+M28_Spy1440	lacB.1	tagatose-6-phosphate kinase	AAX72549.1
+M28_Spy1441	lacA.1	galactose-6-phosphate isomerase LacB subunit	AAX72550.1
+M28_Spy1442	M28_Spy1442	galactose-6-phosphate isomerase LacA subunit	AAX72551.1
+M28_Spy1443	M28_Spy1443	PTS system, galactose-specific IIC component	AAX72552.1
+M28_Spy1444	M28_Spy1444	PTS system, galactose-specific IIB component	AAX72553.1
+M28_Spy1445	lacR.1	PTS system, galactose-specific IIA component	AAX72554.1
+M28_Spy1446	M28_Spy1446	lactose phosphotransferase system repressor	AAX72555.1
+M28_Spy1447	copZ	copper chaperone	AAX72556.1
+M28_Spy1448	copA	copper chaperone	AAX72557.1
+M28_Spy1449	copY	copper-exporting ATPase	AAX72558.1
+M28_Spy1450	M28_Spy1450	copAB ATPases metal-fist type repressor	AAX72559.1
+M28_Spy1451	rbfA	esterase	AAX72560.1
+M28_Spy1452	infB	ribosome-binding factor A	AAX72561.1
+M28_Spy1453	M28_Spy1453	bacterial protein translation initiation factor 2 (IF-2)	AAX72562.1
+M28_Spy1454	M28_Spy1454	LSU ribosomal protein L7AE	AAX72563.1
+M28_Spy1455	nusA	hypothetical cytosolic protein	AAX72564.1
+M28_Spy1456	M28_Spy1456	N utilization substance protein A	AAX72565.1
+M28_SpyT0058	M28_SpyT0058	hypothetical cytosolic protein	AAX72566.1
+M28_Spy1457	M28_Spy1457	tRNA-Ser	
+M28_Spy1458	M28_Spy1458	tRNA (m(7)G46) methyltransferase	AAX72567.1
+M28_Spy1459	M28_Spy1459	phosphotransferase enzyme family	AAX72568.1
+M28_Spy1460	M28_Spy1460	EcsB	AAX72569.1
+M28_Spy1461	hit	ABC-type transporter ATP-binding protein ecsA	AAX72570.1
+M28_Spy1462	M28_Spy1462	bis(5'-nucleosyl)-tetraphosphatase (asymmetrical)	AAX72571.1
+M28_Spy1463	lytR	hypothetical protein	AAX72572.1
+M28_Spy1464	M28_Spy1464	transcriptional regulator, LytR family	AAX72573.1
+M28_Spy1465	M28_Spy1465	acetyltransferase	AAX72574.1
+M28_Spy1466	M28_Spy1466	ATP/GTP hydrolase	AAX72575.1
+M28_Spy1467	M28_Spy1467	guanine-hypoxanthine permease	AAX72576.1
+M28_Spy1468	manL	hydrolase (HAD superfamily)	AAX72577.1
+M28_Spy1469	manM	PTS system, mannose-specific IIAB component	AAX72578.1
+M28_Spy1470	manN	PTS system, mannose-specific IIC component	AAX72579.1
+M28_Spy1471	manO	PTS system, mannose-specific IID component	AAX72580.1
+M28_Spy1472	serS	hypothetical cytosolic protein	AAX72581.1
+M28_Spy1473	accD	seryl-tRNA synthetase	AAX72582.1
+M28_Spy1474	accA	acetyl-coenzyme A carboxylase carboxyl transferase subunit alpha	AAX72583.1
+M28_Spy1475	accC	acetyl-coenzyme A carboxylase carboxyl transferase subunit beta	AAX72584.1
+M28_Spy1476	fabZ	biotin carboxylase	AAX72585.1
+M28_Spy1477	accB	(3R)-hydroxymyristoyl-[acyl carrier protein] dehydratase	AAX72586.1
+M28_Spy1478	fabF	biotin carboxyl carrier protein of acetyl-CoA carboxylase	AAX72587.1
+M28_Spy1479	M28_Spy1479	3-oxoacyl-[acyl-carrier-protein] synthase	AAX72588.1
+M28_Spy1480	fabD	3-oxoacyl-[acyl-carrier protein] reductase	AAX72589.1
+M28_Spy1481	fabK	malonyl-CoA-[acyl-carrier-protein] transacylase	AAX72590.1
+M28_Spy1482	acpP.2	enoyl-[acyl-carrier protein] reductase (NADH)	AAX72591.1
+M28_Spy1483	fabH	acyl carrier protein	AAX72592.1
+M28_Spy1484	M28_Spy1484	3-oxoacyl-[acyl-carrier-protein] synthase III	AAX72593.1
+M28_Spy1485	phaB	transcriptional regulator, MarR family	AAX72594.1
+M28_Spy1486	dnaJ	enoyl-CoA hydratase	AAX72595.1
+M28_Spy1487	dnaK	chaperone protein	AAX72596.1
+M28_Spy1488	grpE	chaperone protein	AAX72597.1
+M28_Spy1489	hrcA	hypothetical protein	AAX72598.1
+M28_Spy1490	M28_Spy1490	heat-inducible transcription repressor	AAX72599.1
+M28_Spy1491	M28_Spy1491	N-acetylmuramoyl-L-alanine amidase	AAX72600.1
+M28_Spy1492	M28_Spy1492	D-alanyl-D-alanine carboxypeptidase	AAX72601.1
+M28_Spy1493	M28_Spy1493	phosphoglycerate mutase	AAX72602.1
+M28_Spy1494	M28_Spy1494	hypothetical membrane spanning protein	AAX72603.1
+M28_Spy1495	gatB	hypothetical protein	AAX72604.1
+M28_Spy1496	gatA	aspartyl/glutamyl-tRNA amidotransferase subunit B	AAX72605.1
+M28_Spy1497	gatC	aspartyl/glutamyl-tRNA amidotransferase subunit A	AAX72606.1
+M28_Spy1498	M28_Spy1498	glutamyl-tRNA(Gln) amidotransferase subunit C	AAX72607.1
+M28_Spy1499	M28_Spy1499	pyruvate, phosphate dikinase	AAX72608.1
+M28_Spy1500	M28_Spy1500	pyruvate, phosphate dikinase	AAX72609.1
+M28_Spy1501	codY	nicotinamidase	AAX72610.1
+M28_Spy1502	M28_Spy1502	transcription pleiotropic repressor	AAX72611.1
+M28_Spy1503	M28_Spy1503	aspartate aminotransferase	AAX72612.1
+M28_Spy1504	M28_Spy1504	universal stress protein family	AAX72613.1
+M28_Spy1505	asnB	hydrolase (HAD superfamily)	AAX72614.1
+M28_Spy1506	M28_Spy1506	L-asparaginase	AAX72615.1
+M28_Spy1507	M28_Spy1507	hypothetical protein	AAX72616.1
+M28_Spy1508	M28_Spy1508	putative ATP transporter	AAX72617.1
+M28_Spy1509	recG	putative ATP transporter	AAX72618.1
+M28_Spy1510	M28_Spy1510	ATP-dependent DNA helicase	AAX72619.1
+M28_Spy1511	M28_Spy1511	hypothetical protein	AAX72620.1
+M28_Spy1512	M28_Spy1512	cobalt transport ATP-binding protein cbiO	AAX72621.1
+M28_Spy1513	M28_Spy1513	cobalt transport protein cbiQ	AAX72622.1
+M28_Spy1514	M28_Spy1514	permease	AAX72623.1
+M28_Spy1515	M28_Spy1515	ABC transporter ATP-binding protein	AAX72624.1
+M28_Spy1516	fhuC	ABC transporter ATP-binding protein	AAX72625.1
+M28_Spy1517	M28_Spy1517	ferrichrome transport ATP-binding protein	AAX72626.1
+M28_Spy1518	M28_Spy1518	ferrichrome transport system permease protein fhuB	AAX72627.1
+M28_Spy1519	shp	ferrichrome-binding protein	AAX72628.1
+M28_Spy1520	M28_Spy1520	putative heme binding protein	AAX72629.1
+M28_Spy1521	isp2	putative Fe3+-siderophore transport protein	AAX72630.1
+M28_Spy1522	acpS	immunogenic secreted protein	AAX72631.1
+M28_Spy1523	alr	alanine racemase	AAX72632.1
+M28_Spy1524	secA	holo-[acyl-carrier protein] synthase	AAX72633.1
+M28_Spy1525	pmi	protein translocase subunit	AAX72634.1
+M28_Spy1526	scrK	mannose-6-phosphate isomerase	AAX72635.1
+M28_Spy1527	endoS	fructokinase	AAX72636.1
+M28_Spy1528	M28_Spy1528	endo-beta-N-acetylglucosaminidase F2 precursor	AAX72637.1
+M28_Spy1529	scrA	hypothetical protein	AAX72638.1
+M28_Spy1530	scrB	PTS system, sucrose-specific IIABC component	AAX72639.1
+M28_Spy1531	scrR	sucrose-6-phosphate hydrolase	AAX72640.1
+M28_Spy1532	nusB	sucrose operon repressor	AAX72641.1
+M28_Spy1533	M28_Spy1533	N utilization substance protein B	AAX72642.1
+M28_Spy1534	efp	general stress protein, Gls24 family	AAX72643.1
+M28_Spy1535	comEB	protein translation elongation factor P	AAX72644.1
+M28_Spy1536	M28_Spy1536	ComE operon protein 2	AAX72645.1
+M28_Spy1537	uvrA	Xaa-Pro dipeptidase	AAX72646.1
+M28_Spy1538	corA	excinuclease ABC subunit A	AAX72647.1
+M28_Spy1539	M28_Spy1539	magnesium and cobalt transport protein	AAX72648.1
+M28_Spy1540	rpsR	hypothetical membrane spanning protein	AAX72649.1
+M28_Spy1541	ssb2.2	SSU ribosomal protein S18P	AAX72650.1
+M28_Spy1542	rpsF	phage single-strand DNA binding protein	AAX72651.1
+M28_Spy1543	M28_Spy1543	SSU ribosomal protein S6P	AAX72652.1
+M28_Spy1544	mutY	hypothetical protein	AAX72653.1
+M28_Spy1545	M28_Spy1545	A/G-specific adenine DNA glycosylase	AAX72654.1
+M28_Spy1546	M28_Spy1546	transcriptional regulator	AAX72655.1
+M28_Spy1547	trx.2	transcriptional regulator	AAX72656.1
+M28_Spy1548	M28_Spy1548	thioredoxin	AAX72657.1
+M28_Spy1549	mutS2	phosphatidylglycerophosphatase B	AAX72658.1
+M28_Spy1550	M28_Spy1550	DNA mismatch repair protein	AAX72659.1
+M28_Spy1551	M28_Spy1551	colicin V production protein	AAX72660.1
+M28_Spy1552	M28_Spy1552	hypothetical cytosolic protein	AAX72661.1
+M28_Spy1553	spi	ribonuclease HIII	AAX72662.1
+M28_Spy1554	recD	signal peptidase I	AAX72663.1
+M28_Spy1555	M28_Spy1555	exodeoxyribonuclease V alpha chain	AAX72664.1
+M28_Spy1556	dinP	hypothetical protein	AAX72665.1
+M28_Spy1557	pfl	DNA polymerase IV	AAX72666.1
+M28_Spy1558	M28_Spy1558	formate acetyltransferase	AAX72667.1
+M28_Spy1559	M28_Spy1559	penicillin-binding protein	AAX72668.1
+M28_Spy1560	M28_Spy1560	C3-degrading proteinase	AAX72669.1
+M28_Spy1561	glpF.2	hypothetical membrane spanning protein	AAX72670.1
+M28_Spy1562	M28_Spy1562	glycerol uptake facilitator protein	AAX72671.1
+M28_Spy1563	norA	universal stress protein family	AAX72672.1
+M28_Spy1564	srv	quinolone resistance norA protein	AAX72673.1
+M28_Spy1565	pepXP	transcription regulator, crp family	AAX72674.1
+M28_Spy1566	M28_Spy1566	Xaa-Pro dipeptidyl-peptidase	AAX72675.1
+M28_Spy1567	M28_Spy1567	transcriptional regulator, Cro/CI family	AAX72676.1
+M28_Spy1568	M28_Spy1568	transcriptional regulator	AAX72677.1
+M28_Spy1569	M28_Spy1569	hypothetical cytosolic protein	AAX72678.1
+M28_Spy1570	dnaQ	transcriptional regulator, MerR family	AAX72679.1
+M28_Spy1571	M28_Spy1571	DNA polymerase III, epsilon chain	AAX72680.1
+M28_Spy1572	M28_Spy1572	hypothetical cytosolic protein	AAX72681.1
+M28_Spy1573	M28_Spy1573	hypothetical protein	AAX72682.1
+M28_Spy1574	M28_Spy1574	ABC transporter ATP-binding protein	AAX72683.1
+M28_Spy1575	M28_Spy1575	ABC transporter ATP-binding protein	AAX72684.1
+M28_Spy1576	M28_Spy1576	hypothetical ABC transporter permease protein	AAX72685.1
+M28_Spy1577	M28_Spy1577	hypothetical exported protein	AAX72686.1
+M28_Spy1578	deoC	NAD(FAD)-utilizing dehydrogenases	AAX72687.1
+M28_Spy1579	nupC	deoxyribose-phosphate aldolase	AAX72688.1
+M28_Spy1580	udp	nucleoside permease	AAX72689.1
+M28_Spy1581	crgR	uridine phosphorylase	AAX72690.1
+M28_Spy1582	rpsN2	transcriptional regulator, GntR family	AAX72691.1
+M28_Spy1583	M28_Spy1583	SSU ribosomal protein S14P	AAX72692.1
+M28_Spy1584	M28_Spy1584	O-sialoglycoprotein endopeptidase	AAX72693.1
+M28_Spy1585	M28_Spy1585	ribosomal-protein-alanine acetyltransferase	AAX72694.1
+M28_Spy1586	M28_Spy1586	glycoprotease protein family	AAX72695.1
+M28_Spy1587	M28_Spy1587	putative transcriptional regulator	AAX72696.1
+M28_Spy1588	glnA	Zn-dependent hydrolase	AAX72697.1
+M28_Spy1589	M28_Spy1589	glutamine synthetase	AAX72698.1
+M28_Spy1590	M28_Spy1590	transcriptional regulator, MerR family	AAX72699.1
+M28_Spy1591	pgk	hypothetical protein	AAX72700.1
+M28_Spy1592	lppC	phosphoglycerate kinase	AAX72701.1
+M28_Spy1593	M28_Spy1593	acid phosphatase	AAX72702.1
+M28_Spy1594	M28_Spy1594	membrane protease protein family	AAX72703.1
+M28_Spy1595	asp	predicted kinase	AAX72704.1
+M28_Spy1596	rpmB	putative alkaline-shock protein	AAX72705.1
+M28_Spy1597	fba	LSU ribosomal protein L28P	AAX72706.1
+M28_SpyT0059	M28_SpyT0059	fructose-bisphosphate aldolase	AAX72707.1
+M28_Spy1598	M28_Spy1598	tRNA-Leu	
+M28_Spy1599	pyrG	alpha/beta hydrolase	AAX72708.1
+M28_Spy1600	rpoE	CTP synthase	AAX72709.1
+M28_Spy1601	ropA	DNA-directed RNA polymerase delta chain	AAX72710.1
+M28_Spy1602	M28_Spy1602	trigger factor, ppiase	AAX72711.1
+M28_Spy1603	M28_Spy1603	mechanosensitive ion channel	AAX72712.1
+M28_Spy1604	M28_Spy1604	hypothetical protein	AAX72713.1
+M28_Spy1605	thiD	hypothetical membrane spanning protein	AAX72714.1
+M28_Spy1606	M28_Spy1606	hydroxymethylpyrimidine kinase	AAX72715.1
+M28_Spy1607	comX.2	tRNA pseudouridine synthase A	AAX72716.1
+M28_SpyT0060	M28_SpyT0060	competence-specific sigma factor	AAX72717.1
+M28_SpyT0061	M28_SpyT0061	tRNA-Arg	
+M28_SpyR0016	M28_SpyR0016	tRNA-Asn	
+M28_SpyR0017	M28_SpyR0017	5S RNA	
+M28_SpyT0062	M28_SpyT0062	23S large subunit ribosomal RNA	
+M28_SpyR0018	M28_SpyR0018	tRNA-Ala	
+M28_Spy1608	M28_Spy1608	16S small subunit ribosomal RNA	
+M28_Spy1609	M28_Spy1609	hypothetical protein	AAX72718.1
+M28_Spy1610	hsdR	glycerate kinase	AAX72719.1
+M28_Spy1611	hsdS	type I restriction-modification system restriction subunit	AAX72720.1
+M28_Spy1612	hsdM	type I restriction-modification system specificity subunit	AAX72721.1
+M28_Spy1614	M28_Spy1614	type I restriction-modification system methylation subunit	AAX72722.1
+M28_Spy1613	M28_Spy1613	hypothetical protein	AAX72724.1
+M28_Spy1615	salR	hypothetical protein	AAX72723.1
+M28_Spy1616	M28_Spy1616	transcriptional regulatory protein	AAX72725.1
+M28_Spy1617	salY	sensory transduction protein kinase	AAX72726.1
+M28_Spy1618	M28_Spy1618	ABC transporter permease protein	AAX72727.1
+M28_Spy1619	salX	ABC transporter ATP-binding protein	AAX72728.1
+M28_Spy1620	salB	lantibiotic transport ATP-binding protein	AAX72729.1
+M28_Spy1621	salA	serine (threonine) dehydratase	AAX72730.1
+M28_Spy1622	lacG	lantibiotic salivaricin A	AAX72731.1
+M28_Spy1623	lacE	6-phospho-beta-galactosidase	AAX72732.1
+M28_Spy1624	lacF	PTS system, lactose-specific IIBC component	AAX72733.1
+M28_Spy1625	lacD.2	PTS system, lactose-specific IIA component	AAX72734.1
+M28_Spy1626	lacC.2	tagatose-bisphosphate aldolase	AAX72735.1
+M28_Spy1627	lacB.2	tagatose-6-phosphate kinase	AAX72736.1
+M28_Spy1628	lacA.2	galactose-6-phosphate isomerase LacB subunit	AAX72737.1
+M28_Spy1629	lacR.2	galactose-6-phosphate isomerase LacA subunit	AAX72738.1
+M28_Spy1630	M28_Spy1630	lactose phosphotransferase system repressor	AAX72739.1
+M28_Spy1631	M28_Spy1631	DNA-damage-inducible protein J	AAX72740.1
+M28_Spy1632	M28_Spy1632	hypothetical cytosolic protein	AAX72741.1
+M28_Spy1633	M28_Spy1633	DNA integration/recombination/invertion protein	AAX72742.1
+M28_Spy1634	rpsI	DNA integration/recombination/invertion protein	AAX72743.1
+M28_Spy1635	rplM	SSU ribosomal protein S9P	AAX72744.1
+M28_Spy1636	M28_Spy1636	LSU ribosomal protein L13P	AAX72745.1
+M28_Spy1637	M28_Spy1637	transcriptional regulator, Cro/CI family	AAX72746.1
+M28_Spy1638	M28_Spy1638	hypothetical membrane spanning protein	AAX72747.1
+M28_Spy1639	M28_Spy1639	DegV family protein	AAX72748.1
+M28_Spy1640	M28_Spy1640	hypothetical cytosolic protein	AAX72749.1
+M28_Spy1641	M28_Spy1641	23S rRNA methyltransferase	AAX72750.1
+M28_Spy1642	M28_Spy1642	hypothetical membrane associated protein	AAX72751.1
+M28_Spy1643	cysS	hypothetical protein	AAX72752.1
+M28_Spy1644	M28_Spy1644	cysteinyl-tRNA synthetase	AAX72753.1
+M28_Spy1645	M28_Spy1645	hypothetical protein	AAX72754.1
+M28_Spy1646	cysE	hypothetical cytosolic protein	AAX72755.1
+M28_Spy1647	M28_Spy1647	serine acetyltransferase	AAX72756.1
+M28_Spy1648	M28_Spy1648	hypothetical protein	AAX72757.1
+M28_Spy1649	M28_Spy1649	polyribonucleotide nucleotidyltransferase	AAX72758.1
+M28_Spy1650	M28_Spy1650	transaldolase	AAX72759.1
+M28_Spy1651	M28_Spy1651	putative transport protein sgaT	AAX72760.1
+M28_Spy1652	M28_Spy1652	PTS system, IIB component	AAX72761.1
+M28_Spy1653	M28_Spy1653	PTS system, mannitol (cryptic)-specific IIA component	AAX72762.1
+M28_Spy1654	M28_Spy1654	hypothetical protein	AAX72763.1
+M28_Spy1655	M28_Spy1655	SSU ribosomal protein S15P	AAX72764.1
+M28_Spy1656	M28_Spy1656	hypothetical protein	AAX72765.1
+M28_Spy1657	def	putative transcriptional regulator	AAX72766.1
+M28_Spy1658	M28_Spy1658	peptide deformylase	AAX72767.1
+M28_Spy1659	M28_Spy1659	oxidoreductase	AAX72768.1
+M28_Spy1660	polC	transcriptional regulator, MarR family	AAX72769.1
+M28_Spy1661	proS	DNA polymerase III alpha subunit	AAX72770.1
+M28_Spy1662	M28_Spy1662	prolyl-tRNA synthetase	AAX72771.1
+M28_Spy1663	cdsA	pheromone-processing membrane metalloprotease	AAX72772.1
+M28_Spy1664	uppS	phosphatidate cytidylyltransferase	AAX72773.1
+M28_Spy1665	yajC	undecaprenyl pyrophosphate synthetase	AAX72774.1
+M28_Spy1666	M28_Spy1666	protein translocase subunit	AAX72775.1
+M28_Spy1668	pulA	thioredoxin	AAX72776.1
+M28_Spy1667	M28_Spy1667	pullulanase	AAX72778.1
+M28_Spy1669	dexB	hypothetical protein	AAX72777.1
+M28_Spy1670	msmK	glucan 1,6-alpha-glucosidase	AAX72779.1
+M28_Spy1671	lrp	multiple sugar transport ATP-binding protein	AAX72780.1
+M28_Spy1672	ska	leucine rich protein	AAX72781.1
+M28_Spy1673	M28_Spy1673	streptokinase	AAX72782.1
+M28_Spy1674	relA	D-tyrosyl-tRNA(Tyr) deacylase	AAX72783.1
+M28_Spy1675	sclA	guanosine-3',5'-bis (diphosphate) 3'-pyrophosphohydrolase	AAX72784.1
+M28_Spy1676	M28_Spy1676	collagen-like surface protein A	AAX72785.1
+M28_Spy1677	M28_Spy1677	NrdI.1	AAX72786.1
+M28_Spy1678	M28_Spy1678	exodeoxyribonuclease III	AAX72787.1
+M28_Spy1679	M28_Spy1679	PTS system, glucose-specific IIABC component	AAX72788.1
+M28_Spy1680	M28_Spy1680	hypothetical cytosolic protein	AAX72789.1
+M28_Spy1681	M28_Spy1681	ribosomal protein L11 methyltransferase	AAX72790.1
+M28_Spy1682	M28_Spy1682	hypothetical protein	AAX72791.1
+M28_Spy1683	trpG	4-amino-4-deoxychorismate lyase	AAX72792.1
+M28_Spy1684	M28_Spy1684	para-aminobenzoate synthase glutamine amidotransferase component II	AAX72793.1
+M28_SpyT0063	M28_SpyT0063	ATPase, AAA family	AAX72794.1
+M28_Spy1685	M28_Spy1685	tRNA-Lys	
+M28_Spy1686	flaR	acetyltransferase	AAX72795.1
+M28_Spy1687	smeZ	DNA topology modulation protein flar-related protein	AAX72796.1
+M28_Spy1688	M28_Spy1688	mitogenic exotoxin Z	AAX72797.1
+M28_Spy1689	dppA	hypothetical cytosolic protein	AAX72798.1
+M28_Spy1690	dppB	dipeptide-binding protein	AAX72799.1
+M28_Spy1691	dppC	dipeptide transport system permease protein	AAX72800.1
+M28_Spy1692	dppD	dipeptide transport system permease protein	AAX72801.1
+M28_Spy1693	dppE	dipeptide transport ATP-binding protein	AAX72802.1
+M28_Spy1694	M28_Spy1694	dipeptide transport ATP-binding protein	AAX72803.1
+M28_Spy1695	M28_Spy1695	hypothetical protein	AAX72804.1
+M28_Spy1696	lmb	streptococcal histidine triad protein	AAX72805.1
+M28_Spy1697	M28_Spy1697	laminin binding protein	AAX72806.1
+M28_Spy1698	M28_Spy1698	hypothetical protein	AAX72807.1
+M28_Spy1699	M28_Spy1699	transposase	AAX72808.1
+M28_Spy1700	scpA	cell surface protein	AAX72809.1
+M28_Spy1701	M28_Spy1701	C5A peptidase precursor	AAX72810.1
+M28_Spy1702	M28_Spy1702	enn protein	AAX72811.1
+M28_Spy1703	M28_Spy1703	emm28 protein	AAX72812.1
+M28_Spy1704	mga	emm-like protein	AAX72813.1
+M28_Spy1705	M28_Spy1705	M protein trans-acting positive regulator (Mga)	AAX72814.1
+M28_Spy1706	M28_Spy1706	hypothetical protein	AAX72815.1
+M28_Spy1707	isp	hypothetical protein	AAX72816.1
+M28_Spy1708	ihk	immunogenic secreted protein	AAX72817.1
+M28_Spy1709	irr	two component system histidine kinase	AAX72818.1
+M28_Spy1710	M28_Spy1710	two-component response regulator	AAX72819.1
+M28_Spy1711	M28_Spy1711	ABC transporter permease protein	AAX72820.1
+M28_Spy1712	M28_Spy1712	ABC transporter ATP-binding protein	AAX72821.1
+M28_Spy1713	M28_Spy1713	periplasmic component of efflux system	AAX72822.1
+M28_Spy1714	M28_Spy1714	hypothetical protein	AAX72823.1
+M28_Spy1715	sfbX	hypothetical protein	AAX72824.1
+M28_Spy1716	sof	fibronectin-binding protein	AAX72825.1
+M28_Spy1717	M28_Spy1717	serum opacity factor	AAX72826.1
+M28_Spy1718	M28_Spy1718	hypothetical cytosolic protein	AAX72827.1
+M28_Spy1719	M28_Spy1719	protein export protein prsA precursor	AAX72828.1
+M28_Spy1720	M28_Spy1720	hypothetical protein	AAX72829.1
+M28_Spy1721	speB	streptopain fragment	AAX72830.1
+M28_Spy1722	M28_Spy1722	streptococcal pyrogenic exotoxin B	AAX72831.1
+M28_Spy1723	M28_Spy1723	hypothetical protein	AAX72832.1
+M28_Spy1724	rgg	hypothetical protein	AAX72833.1
+M28_Spy1725	mf	transcriptional regulator	AAX72834.1
+M28_Spy1726	M28_Spy1726	mitogenic factor	AAX72835.1
+M28_Spy1727	M28_Spy1727	hypothetical protein	AAX72836.1
+M28_Spy1728	gldA	low temperature requirement C protein	AAX72837.1
+M28_Spy1729	mipB	glycerol dehydrogenase	AAX72838.1
+M28_Spy1730	pflD	transaldolase	AAX72839.1
+M28_Spy1731	M28_Spy1731	formate acetyltransferase	AAX72840.1
+M28_Spy1732	M28_Spy1732	PTS system, cellobiose-specific IIC component	AAX72841.1
+M28_Spy1733	M28_Spy1733	PTS system, cellobiose-specific IIB component	AAX72842.1
+M28_Spy1734	M28_Spy1734	PTS system, cellobiose-specific IIA component	AAX72843.1
+M28_Spy1735	M28_Spy1735	sorbitol operon regulator	AAX72844.1
+M28_Spy1736	M28_Spy1736	transcriptional regulator, DeoR family	AAX72845.1
+M28_Spy1737	secE	pyruvate formate-lyase activating enzyme	AAX72846.1
+M28_Spy1738	M28_Spy1738	protein translocase subunit	AAX72847.1
+M28_Spy1739	pbp2A	LSU ribosomal protein L33P	AAX72848.1
+M28_Spy1740	M28_Spy1740	multimodular transpeptidase-transglycosylase	AAX72849.1
+M28_Spy1741	M28_Spy1741	translation initiation inhibitor	AAX72850.1
+M28_Spy1742	M28_Spy1742	hypothetical cytosolic protein	AAX72851.1
+M28_Spy1743	M28_Spy1743	ribosomal large subunit pseudouridine synthase D	AAX72852.1
+M28_Spy1744	M28_Spy1744	hypothetical protein	AAX72853.1
+M28_Spy1745	M28_Spy1745	probable dipeptidase B	AAX72854.1
+M28_Spy1746	M28_Spy1746	transcriptional regulator, MutR family	AAX72855.1
+M28_Spy1747	groEL	transcriptional regulator, MutR family	AAX72856.1
+M28_Spy1748	groES	60 kDa chaperonin	AAX72857.1
+M28_Spy1749	clpC	10 kDa chaperonin	AAX72858.1
+M28_Spy1750	ctsR	negative regulator of genetic competence	AAX72859.1
+M28_Spy1751	csp	transcriptional regulator	AAX72860.1
+M28_SpyT0064	M28_SpyT0064	cold shock protein	AAX72861.1
+M28_Spy1752	ahpC	tRNA-Cys	
+M28_Spy1753	ahpF	peroxiredoxin reductase (NAD(P)H)	AAX72862.1
+M28_Spy1754	hutI	peroxiredoxin reductase (NAD(P)H)	AAX72863.1
+M28_Spy1755	hutU	imidazolonepropionase	AAX72864.1
+M28_Spy1756	M28_Spy1756	urocanate hydratase	AAX72865.1
+M28_Spy1757	M28_Spy1757	glutamate formiminotransferase	AAX72866.1
+M28_Spy1758	fhs.2	formiminotetrahydrofolate cyclodeaminase	AAX72867.1
+M28_Spy1759	M28_Spy1759	formate--tetrahydrofolate ligase	AAX72868.1
+M28_Spy1760	M28_Spy1760	hypothetical cytosolic protein	AAX72869.1
+M28_Spy1761	hutH	amino acid permease	AAX72870.1
+M28_Spy1762	hutG	histidine ammonia-lyase	AAX72871.1
+M28_Spy1763	M28_Spy1763	formiminoglutamase	AAX72872.1
+M28_Spy1764	rpsB	transcriptional regulator, LuxR family	AAX72873.1
+M28_Spy1765	M28_Spy1765	SSU ribosomal protein S2P	AAX72874.1
+M28_Spy1766	pepO	protein translation elongation factor Ts (EF-Ts)	AAX72875.1
+M28_Spy1767	dexS	neutral endopeptidase	AAX72876.1
+M28_Spy1768	M28_Spy1768	trehalose-6-phosphate hydrolase	AAX72877.1
+M28_Spy1769	M28_Spy1769	PTS system, trehalose-specific IIBC component	AAX72878.1
+M28_Spy1770	M28_Spy1770	trehalose operon transcriptional repressor	AAX72879.1
+M28_Spy1771	M28_Spy1771	transcriptional regulator, MarR family	AAX72880.1
+M28_Spy1772	yaaA	glyoxalase family protein	AAX72881.1
+M28_Spy1773	nrdG	YaaA	AAX72882.1
+M28_Spy1774	M28_Spy1774	anaerobic ribonucleoside-triphosphate reductase activating protein	AAX72883.1
+M28_Spy1775	M28_Spy1775	acetyltransferase	AAX72884.1
+M28_Spy1776	M28_Spy1776	putative oxidoreductase	AAX72885.1
+M28_Spy1777	nrdD	hypothetical protein	AAX72886.1
+M28_Spy1778	M28_Spy1778	anaerobic ribonucleoside-triphosphate reductase	AAX72887.1
+M28_Spy1779	M28_Spy1779	hypothetical membrane spanning protein	AAX72888.1
+M28_Spy1780	M28_Spy1780	hypothetical cytosolic protein	AAX72889.1
+M28_Spy1781	M28_Spy1781	hypothetical protein	AAX72890.1
+M28_Spy1782	M28_Spy1782	hypothetical cytosolic protein	AAX72891.1
+M28_Spy1783	recA	arsenate reductase family protein	AAX72892.1
+M28_Spy1784	cinA	RecA	AAX72893.1
+M28_Spy1785	tag	colligrin	AAX72894.1
+M28_Spy1786	ruvA	DNA-3-methyladenine glycosylase	AAX72895.1
+M28_Spy1787	lmrP	holliday junction DNA helicase	AAX72896.1
+M28_Spy1788	mutL	multidrug resistance protein B	AAX72897.1
+M28_Spy1789	M28_Spy1789	DNA mismatch repair protein	AAX72898.1
+M28_Spy1790	M28_Spy1790	DNA integration/recombination/invertion protein	AAX72899.1
+M28_Spy1791	M28_Spy1791	hypothetical protein	AAX72900.1
+M28_Spy1792	M28_Spy1792	phage transcriptional repressor	AAX72901.1
+M28_Spy1793	M28_Spy1793	phage transcriptional regulator, Cro/CI family	AAX72902.1
+M28_Spy1794	M28_Spy1794	phage transcriptional repressor	AAX72903.1
+M28_Spy1795	M28_Spy1795	phage protein	AAX72904.1
+M28_Spy1796	M28_Spy1796	phage protein	AAX72905.1
+M28_Spy1797	M28_Spy1797	phage protein	AAX72906.1
+M28_Spy1798	M28_Spy1798	phage protein	AAX72907.1
+M28_Spy1799	M28_Spy1799	phage protein	AAX72908.1
+M28_Spy1800	M28_Spy1800	phage protein	AAX72909.1
+M28_Spy1801	M28_Spy1801	phage protein	AAX72910.1
+M28_Spy1802	M28_Spy1802	phage protein	AAX72911.1
+M28_Spy1803	M28_Spy1803	phage protein	AAX72912.1
+M28_Spy1804	M28_Spy1804	phage protein	AAX72913.1
+M28_Spy1805	M28_Spy1805	phage protein	AAX72914.1
+M28_Spy1806	M28_Spy1806	phage protein	AAX72915.1
+M28_Spy1807	M28_Spy1807	phage protein	AAX72916.1
+M28_Spy1808	M28_Spy1808	phage protein	AAX72917.1
+M28_Spy1809	M28_Spy1809	phage protein	AAX72918.1
+M28_Spy1810	M28_Spy1810	phage protein	AAX72919.1
+M28_Spy1811	M28_Spy1811	phage protein	AAX72920.1
+M28_Spy1812	M28_Spy1812	phage protein	AAX72921.1
+M28_Spy1813	M28_Spy1813	phage protein	AAX72922.1
+M28_Spy1814	mutS	phage protein	AAX72923.1
+M28_Spy1815	M28_Spy1815	DNA mismatch repair protein	AAX72924.1
+M28_Spy1816	argR2	hypothetical cytosolic protein	AAX72925.1
+M28_Spy1817	argS	arginine repressor	AAX72926.1
+M28_Spy1818	uviB	arginyl-tRNA synthetase	AAX72927.1
+M28_Spy1819	M28_Spy1819	bacteriocin	AAX72928.1
+M28_Spy1820	M28_Spy1820	hypothetical membrane spanning protein	AAX72929.1
+M28_Spy1821	M28_Spy1821	hypothetical membrane spanning protein	AAX72930.1
+M28_Spy1822	aspS	hypothetical membrane spanning protein	AAX72931.1
+M28_Spy1823	hisS	aspartyl-tRNA synthetase	AAX72932.1
+M28_Spy1824	rpmF	histidyl-tRNA synthetase	AAX72933.1
+M28_Spy1825	rpmG	LSU ribosomal protein L32P	AAX72934.1
+M28_Spy1826	cadD	LSU ribosomal protein L33P	AAX72935.1
+M28_Spy1827	cadC	cadmium resistance protein	AAX72936.1
+M28_Spy1828	M28_Spy1828	cadmium efflux system accessory protein	AAX72937.1
+M28_Spy1829	M28_Spy1829	hypothetical protein	AAX72938.1
+M28_Spy1830	M28_Spy1830	FtsK/SpoIIIE family	AAX72939.1
+M28_Spy1831	M28_Spy1831	hypothetical protein	AAX72940.1
+M28_Spy1832	M28_Spy1832	transcriptional regulator	AAX72941.1
+M28_Spy1833	M28_Spy1833	integral membrane protein	AAX72942.1
+M28_Spy1834	M28_Spy1834	phosphohydrolase	AAX72943.1
+M28_Spy1835	M28_Spy1835	hypothetical protein	AAX72944.1
+M28_Spy1836	M28_Spy1836	transcriptional regulator, PadR family	AAX72945.1
+M28_Spy1837	M28_Spy1837	hypothetical membrane associated protein	AAX72946.1
+M28_Spy1838	M28_Spy1838	hypothetical membrane associated protein	AAX72947.1
+M28_Spy1839	M28_Spy1839	phage protein	AAX72948.1
+M28_Spy1840	M28_Spy1840	transcriptional regulator, TetR family	AAX72949.1
+M28_Spy1841	M28_Spy1841	RelE-domain protein	AAX72950.1
+M28_Spy1842	M28_Spy1842	hypothetical protein	AAX72951.1
+M28_Spy1843	M28_Spy1843	phage protein	AAX72952.1
+M28_Spy1844	M28_Spy1844	phage protein	AAX72953.1
+M28_Spy1845	M28_Spy1845	phage protein	AAX72954.1
+M28_Spy1846	M28_Spy1846	phage protein	AAX72955.1
+M28_Spy1847	M28_Spy1847	phage protein	AAX72956.1
+M28_Spy1848	M28_Spy1848	phage protein	AAX72957.1
+M28_Spy1849	M28_Spy1849	phage protein	AAX72958.1
+M28_Spy1850	M28_Spy1850	phage protein	AAX72959.1
+M28_Spy1851	M28_Spy1851	phage protein	AAX72960.1
+M28_Spy1852	M28_Spy1852	phage protein	AAX72961.1
+M28_Spy1853	M28_Spy1853	phage protein	AAX72962.1
+M28_Spy1854	M28_Spy1854	phage protein	AAX72963.1
+M28_Spy1855	M28_Spy1855	phage protein	AAX72964.1
+M28_Spy1856	M28_Spy1856	phage protein	AAX72965.1
+M28_Spy1857	M28_Spy1857	phage protein	AAX72966.1
+M28_Spy1858	M28_Spy1858	phage protein	AAX72967.1
+M28_Spy1859	M28_Spy1859	phage protein	AAX72968.1
+M28_Spy1860	M28_Spy1860	phage protein	AAX72969.1
+M28_Spy1861	M28_Spy1861	phage protein	AAX72970.1
+M28_Spy1862	M28_Spy1862	phage protein	AAX72971.1
+M28_Spy1863	M28_Spy1863	phage protein	AAX72972.1
+M28_Spy1864	M28_Spy1864	phage protein	AAX72973.1
+M28_Spy1865	rpsD	DNA integration/recombination/invertion protein	AAX72974.1
+M28_Spy1866	M28_Spy1866	SSU ribosomal protein S4P	AAX72975.1
+M28_Spy1867	holB	hypothetical protein	AAX72976.1
+M28_Spy1868	rplI	replicative DNA helicase	AAX72977.1
+M28_Spy1869	M28_Spy1869	LSU ribosomal protein L9P	AAX72978.1
+M28_Spy1870	gidA	phosphoesterase, DHH family protein	AAX72979.1
+M28_Spy1871	M28_Spy1871	glucose inhibited division protein A	AAX72980.1
+M28_Spy1872	trmU	phosphohydrolase	AAX72981.1
+M28_Spy1873	sdhB	tRNA (5-methylaminomethyl-2-thiouridylate)-methyltransferase	AAX72982.1
+M28_Spy1874	sdhA	L-serine dehydratase	AAX72983.1
+M28_Spy1875	M28_Spy1875	L-serine dehydratase	AAX72984.1
+M28_Spy1876	cbiQ	transglycosylase SLT domain family protein	AAX72985.1
+M28_Spy1877	cbiO2	cobalt transport protein	AAX72986.1
+M28_Spy1878	cbiO1	cobalt transport ATP-binding protein	AAX72987.1
+M28_Spy1879	M28_Spy1879	cobalt transport ATP-binding protein	AAX72988.1
+M28_Spy1880	M28_Spy1880	CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase	AAX72989.1
+M28_Spy1881	M28_Spy1881	hypothetical membrane associated protein	AAX72990.1
+M28_Spy1882	M28_Spy1882	metalloprotease	AAX72991.1
+M28_Spy1883	M28_Spy1883	metalloprotease	AAX72992.1
+M28_Spy1884	hasA	hyaluronan synthase	AAX72993.1
+M28_Spy1885	hasB	hyaluronan synthase	AAX72994.1
+M28_Spy1886	hasC	UDP-glucose 6-dehydrogenase	AAX72995.1
+M28_Spy1887	M28_Spy1887	UTP-glucose-1-phosphate uridylyltransferase	AAX72996.1
+M28_Spy1888	recF	hypothetical cytosolic protein	AAX72997.1
+M28_Spy1889	M28_Spy1889	DNA replication and repair protein recF	AAX72998.1
+M28_Spy1890	guaB	glucose uptake protein homolog	AAX72999.1
+M28_Spy1891	trsA	inosine-5'-monophosphate dehydrogenase	AAX73000.1
+M28_Spy1892	M28_Spy1892	tryptophanyl-tRNA synthetase	AAX73001.1
+M28_Spy1893	M28_Spy1893	hypothetical protein	AAX73002.1
+M28_Spy1894	M28_Spy1894	hypothetical membrane spanning protein	AAX73003.1
+M28_Spy1895	M28_Spy1895	ABC transporter ATP-binding protein	AAX73004.1
+M28_SpyT0065	M28_SpyT0065	ABC transporter, permease protein	AAX73005.1
+M28_SpyT0066	M28_SpyT0066	tRNA-Asn	
+M28_Spy1896	M28_Spy1896	tRNA-Glu	
+M28_SpyT0067	M28_SpyT0067	transposase	AAX73006.1
+M28_Spy1897	M28_Spy1897	tRNA-Arg	
+M28_Spy1898	htrA	hypothetical cytosolic protein	AAX73007.1
+M28_Spy1899	parB	protease Do	AAX73008.1

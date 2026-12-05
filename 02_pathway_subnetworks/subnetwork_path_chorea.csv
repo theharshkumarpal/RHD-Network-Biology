@@ -1,0 +1,3 @@
+Edge_ID,Source_ID,Target_ID,Relationship,Evidence_Type,Evidence_Codes,Study_ID,Source_Paper,Evidence_Strength,Quantitative_Detail,Experimental_Model,Evidence_Score,Pathology_Axis
+NE089,GAS_CARB,HUM_D2R,antibody_cross_reactivity,Review: anti-GlcNAc/D2R chorea mimicry,"Ab-XR, FUNC",S002e,Cunningham 2019 review,Indirect,Dopamine receptor D2 signaling and CaMKII activation,Human chorea mAb 24.3.1,0.7,Chorea_Neuronal
+NE090,HUM_D2R,DIS_SC,disease_manifestation,Autoantibody receptor activation,FUNC,S002e,Cunningham 2019 review,Indirect,Excess basal ganglia dopamine release causing chorea,Transgenic mouse model,0.75,Chorea_Neuronal

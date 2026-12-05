@@ -1,0 +1,124 @@
+{
+  "Total_Nodes": 82,
+  "Total_Edges": 130,
+  "Network_Density": 0.0391,
+  "Is_Fully_Connected": true,
+  "Number_of_Connected_Components": 1,
+  "Average_Clustering_Coefficient": 0.169,
+  "Top_Hub_Nodes_by_Degree": [
+    {
+      "Node_ID": "GAS_M5",
+      "Node_Name": "GAS M5 Protein",
+      "Degree": 35
+    },
+    {
+      "Node_ID": "HUM_MYH",
+      "Node_Name": "Cardiac Myosin (MYH7)",
+      "Degree": 14
+    },
+    {
+      "Node_ID": "HUM_VALVE_EXTRACT",
+      "Node_Name": "Rheumatic Valve Extract",
+      "Degree": 9
+    },
+    {
+      "Node_ID": "GAS_CARB",
+      "Node_Name": "GAS Group A Carbohydrate (GlcNAc)",
+      "Degree": 8
+    },
+    {
+      "Node_ID": "PEP_M5_163_177",
+      "Node_Name": "M5(163-177)",
+      "Degree": 7
+    },
+    {
+      "Node_ID": "DIS_RHD",
+      "Node_Name": "Rheumatic Heart Disease (RHD)",
+      "Degree": 6
+    },
+    {
+      "Node_ID": "HUM_MYH_LMM",
+      "Node_Name": "Cardiac Myosin LMM",
+      "Degree": 6
+    },
+    {
+      "Node_ID": "PEP_M5_B2",
+      "Node_Name": "M5 B2",
+      "Degree": 6
+    }
+  ],
+  "Top_Bottleneck_Nodes_by_Betweenness": [
+    {
+      "Node_ID": "GAS_M5",
+      "Node_Name": "GAS M5 Protein",
+      "Betweenness_Centrality": 0.6879
+    },
+    {
+      "Node_ID": "GAS_CARB",
+      "Node_Name": "GAS Group A Carbohydrate (GlcNAc)",
+      "Betweenness_Centrality": 0.1542
+    },
+    {
+      "Node_ID": "HUM_VIM",
+      "Node_Name": "Vimentin (VIM)",
+      "Betweenness_Centrality": 0.1303
+    },
+    {
+      "Node_ID": "DIS_RHD",
+      "Node_Name": "Rheumatic Heart Disease (RHD)",
+      "Betweenness_Centrality": 0.1175
+    },
+    {
+      "Node_ID": "HUM_MYH",
+      "Node_Name": "Cardiac Myosin (MYH7)",
+      "Betweenness_Centrality": 0.1029
+    },
+    {
+      "Node_ID": "HUM_VIC",
+      "Node_Name": "Valvular Interstitial Cells (VICs)",
+      "Betweenness_Centrality": 0.0899
+    },
+    {
+      "Node_ID": "DIS_ARF",
+      "Node_Name": "Acute Rheumatic Fever (ARF)",
+      "Betweenness_Centrality": 0.0797
+    },
+    {
+      "Node_ID": "HUM_VALVE_EXTRACT",
+      "Node_Name": "Rheumatic Valve Extract",
+      "Betweenness_Centrality": 0.0711
+    }
+  ],
+  "Sample_Shortest_Paths_GAS_to_RHD": [
+    [
+      "GAS_M5",
+      "PEP_M5_NT6",
+      "DIS_MYOCARDITIS",
+      "DIS_RHD"
+    ],
+    [
+      "GAS_M5",
+      "PEP_M5_B1A",
+      "DIS_MYOCARDITIS",
+      "DIS_RHD"
+    ],
+    [
+      "GAS_M5",
+      "PEP_M5_B3B",
+      "DIS_MYOCARDITIS",
+      "DIS_RHD"
+    ],
+    [
+      "GAS_M5",
+      "HUM_MYH",
+      "GAS_CARB",
+      "DIS_RHD"
+    ],
+    [
+      "GAS_M5",
+      "HUM_LAM",
+      "GAS_CARB",
+      "DIS_RHD"
+    ]
+  ]
+}

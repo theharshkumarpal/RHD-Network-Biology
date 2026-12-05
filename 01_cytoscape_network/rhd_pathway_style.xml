@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<vizmap id="RHD_Pathway_WikiPathways_Style" documentVersion="3.0">
+  <visualStyle name="WikiPathways RHD Style">
+    <network>
+      <visualProperty name="NETWORK_BACKGROUND_PAINT" default="#FFFFFF"/>
+    </network>
+
+    <node>
+      <!-- Base Pathway Box Geometry -->
+      <visualProperty name="NODE_SHAPE"           default="RECTANGLE"/>
+      <visualProperty name="NODE_FILL_COLOR"      default="#FFFFFF"/>
+      <visualProperty name="NODE_TRANSPARENCY"    default="255"/>
+      <visualProperty name="NODE_WIDTH"           default="110"/>
+      <visualProperty name="NODE_HEIGHT"          default="36"/>
+      <visualProperty name="NODE_BORDER_WIDTH"    default="1.8"/>
+      <visualProperty name="NODE_BORDER_PAINT"    default="#2D3436"/>
+      <visualProperty name="NODE_BORDER_TRANSPARENCY" default="255"/>
+
+      <!-- Typography -->
+      <visualProperty name="NODE_LABEL"           default=""/>
+      <visualProperty name="NODE_LABEL_FONT_FACE" default="Arial,plain,11"/>
+      <visualProperty name="NODE_LABEL_FONT_SIZE" default="11"/>
+      <visualProperty name="NODE_LABEL_COLOR"     default="#2D3436"/>
+
+      <!-- Passthrough Label using Node_Name -->
+      <visualProperty name="NODE_LABEL">
+        <passthroughMapping attributeName="Node_Name" attributeType="string"/>
+      </visualProperty>
+
+      <!-- Pathway Shapes by Node_Type -->
+      <visualProperty name="NODE_SHAPE">
+        <discreteMapping attributeName="Node_Type" attributeType="string">
+          <discreteMappingEntry attributeValue="GAS_protein"      value="RECTANGLE"/>
+          <discreteMappingEntry attributeValue="GAS_peptide"      value="ROUND_RECTANGLE"/>
+          <discreteMappingEntry attributeValue="GAS_carbohydrate" value="RECTANGLE"/>
+          <discreteMappingEntry attributeValue="Human_protein"    value="RECTANGLE"/>
+          <discreteMappingEntry attributeValue="Human_tissue"     value="ROUND_RECTANGLE"/>
+          <discreteMappingEntry attributeValue="HLA_molecule"     value="RECTANGLE"/>
+          <discreteMappingEntry attributeValue="Immune_mediator"  value="ROUND_RECTANGLE"/>
+          <discreteMappingEntry attributeValue="Disease_outcome"  value="ROUND_RECTANGLE"/>
+        </discreteMapping>
+      </visualProperty>
+
+      <!-- Colored Box Borders (WikiPathways Aesthetic) -->
+      <visualProperty name="NODE_BORDER_PAINT">
+        <discreteMapping attributeName="Node_Type" attributeType="string">
+          <discreteMappingEntry attributeValue="GAS_protein"      value="#D63031"/> <!-- Red for bacterial pathogens -->
+          <discreteMappingEntry attributeValue="GAS_peptide"      value="#E17055"/> <!-- Salmon red -->
+          <discreteMappingEntry attributeValue="GAS_carbohydrate" value="#C0392B"/> <!-- Dark red -->
+          <discreteMappingEntry attributeValue="Human_protein"    value="#0984E3"/> <!-- Blue for human proteins/enzymes -->
+          <discreteMappingEntry attributeValue="Human_tissue"     value="#00CEC9"/> <!-- Teal for tissues -->
+          <discreteMappingEntry attributeValue="HLA_molecule"     value="#6C5CE7"/> <!-- Purple for HLA genetics -->
+          <discreteMappingEntry attributeValue="Immune_mediator"  value="#E67E22"/> <!-- Orange for signaling -->
+          <discreteMappingEntry attributeValue="Disease_outcome"  value="#00B894"/> <!-- Green for pathways/outcomes -->
+        </discreteMapping>
+      </visualProperty>
+
+      <!-- Label Text Colors Matching Border -->
+      <visualProperty name="NODE_LABEL_COLOR">
+        <discreteMapping attributeName="Node_Type" attributeType="string">
+          <discreteMappingEntry attributeValue="GAS_protein"      value="#C0392B"/>
+          <discreteMappingEntry attributeValue="GAS_peptide"      value="#D63031"/>
+          <discreteMappingEntry attributeValue="GAS_carbohydrate" value="#8F1D1D"/>
+          <discreteMappingEntry attributeValue="Human_protein"    value="#0984E3"/>
+          <discreteMappingEntry attributeValue="Human_tissue"     value="#00A896"/>
+          <discreteMappingEntry attributeValue="HLA_molecule"     value="#574B90"/>
+          <discreteMappingEntry attributeValue="Immune_mediator"  value="#D35400"/>
+          <discreteMappingEntry attributeValue="Disease_outcome"  value="#008B6B"/>
+        </discreteMapping>
+      </visualProperty>
+
+      <!-- Dimension Variations -->
+      <visualProperty name="NODE_WIDTH">
+        <discreteMapping attributeName="Node_Type" attributeType="string">
+          <discreteMappingEntry attributeValue="GAS_protein"      value="130"/>
+          <discreteMappingEntry attributeValue="GAS_peptide"      value="115"/>
+          <discreteMappingEntry attributeValue="GAS_carbohydrate" value="130"/>
+          <discreteMappingEntry attributeValue="Human_protein"    value="125"/>
+          <discreteMappingEntry attributeValue="Human_tissue"     value="120"/>
+          <discreteMappingEntry attributeValue="HLA_molecule"     value="110"/>
+          <discreteMappingEntry attributeValue="Immune_mediator"  value="115"/>
+          <discreteMappingEntry attributeValue="Disease_outcome"  value="140"/>
+        </discreteMapping>
+      </visualProperty>
+
+      <visualProperty name="NODE_HEIGHT">
+        <discreteMapping attributeName="Node_Type" attributeType="string">
+          <discreteMappingEntry attributeValue="GAS_protein"      value="40"/>
+          <discreteMappingEntry attributeValue="GAS_peptide"      value="32"/>
+          <discreteMappingEntry attributeValue="GAS_carbohydrate" value="38"/>
+          <discreteMappingEntry attributeValue="Human_protein"    value="36"/>
+          <discreteMappingEntry attributeValue="Human_tissue"     value="34"/>
+          <discreteMappingEntry attributeValue="HLA_molecule"     value="34"/>
+          <discreteMappingEntry attributeValue="Immune_mediator"  value="32"/>
+          <discreteMappingEntry attributeValue="Disease_outcome"  value="42"/>
+        </discreteMapping>
+      </visualProperty>
+    </node>
+
+    <edge>
+      <!-- Clean Pathway Arrows -->
+      <visualProperty name="EDGE_WIDTH"                   default="1.4"/>
+      <visualProperty name="EDGE_STROKE_UNSELECTED_PAINT" default="#2D3436"/>
+      <visualProperty name="EDGE_TARGET_ARROW_SHAPE"      default="DELTA"/>
+      <visualProperty name="EDGE_TARGET_ARROW_UNSELECTED_PAINT" default="#2D3436"/>
+      <visualProperty name="EDGE_TRANSPARENCY"            default="230"/>
+      <visualProperty name="EDGE_LABEL"                   default=""/>
+      <visualProperty name="EDGE_LABEL_FONT_SIZE"         default="9"/>
+      <visualProperty name="EDGE_LABEL_COLOR"             default="#636E72"/>
+
+      <!-- Clean line styling for evidence strength -->
+      <visualProperty name="EDGE_LINE_TYPE">
+        <discreteMapping attributeName="Evidence_Strength" attributeType="string">
+          <discreteMappingEntry attributeValue="Direct"      value="SOLID"/>
+          <discreteMappingEntry attributeValue="Indirect"    value="LONG_DASH"/>
+          <discreteMappingEntry attributeValue="Inferred"    value="DOT"/>
+          <discreteMappingEntry attributeValue="Established" value="SOLID"/>
+        </discreteMapping>
+      </visualProperty>
+
+      <!-- Colored edges for key cross-reactivity mimicry bridges -->
+      <visualProperty name="EDGE_STROKE_UNSELECTED_PAINT">
+        <discreteMapping attributeName="Relationship" attributeType="string">
+          <discreteMappingEntry attributeValue="T_cell_cross_reactivity"  value="#E17055"/>
+          <discreteMappingEntry attributeValue="antibody_cross_reactivity" value="#0984E3"/>
+          <discreteMappingEntry attributeValue="peptide_HLA_binding"      value="#6C5CE7"/>
+          <discreteMappingEntry attributeValue="sequence_similarity"      value="#00B894"/>
+          <discreteMappingEntry attributeValue="pathway_activation"       value="#E67E22"/>
+          <discreteMappingEntry attributeValue="pathology_induction"      value="#D63031"/>
+          <discreteMappingEntry attributeValue="peptide_of"              value="#B2BEC3"/>
+          <discreteMappingEntry attributeValue="domain_of"               value="#DFE6E9"/>
+          <discreteMappingEntry attributeValue="disease_progression"     value="#2D3436"/>
+        </discreteMapping>
+      </visualProperty>
+    </edge>
+  </visualStyle>
+</vizmap>

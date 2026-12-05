@@ -1,0 +1,1780 @@
+locus_tag	gene_symbol	product	protein_id
+SPY49_RS00005	dnaA	chromosomal replication initiator protein DnaA	WP_012560357.1
+SPY49_RS00010	dnaN	DNA polymerase III subunit beta	WP_002987661.1
+SPY49_RS00015	SPY49_RS00015	DUF951 domain-containing protein	WP_002981933.1
+SPY49_RS00020	ychF	redox-regulated ATPase YchF	WP_009880334.1
+SPY49_RS00025	pth	aminoacyl-tRNA hydrolase	WP_002981924.1
+SPY49_RS00030	mfd	transcription-repair coupling factor	WP_009880332.1
+SPY49_RS00035	SPY49_RS00035	RNA-binding S4 domain-containing protein	WP_002987671.1
+SPY49_RS00040	SPY49_RS00040	FtsB family cell division protein	WP_002981918.1
+SPY49_RS09800	SPY49_RS09800	SP_0009 family protein	WP_002987677.1
+SPY49_RS00045	SPY49_RS00045	serine hydrolase	WP_012560359.1
+SPY49_RS00050	tilS	tRNA lysidine(34) synthetase TilS	WP_012560360.1
+SPY49_RS00055	hpt	hypoxanthine phosphoribosyltransferase	WP_002981912.1
+SPY49_RS00060	ftsH	ATP-dependent zinc metalloprotease FtsH	WP_002981901.1
+SPY49_RS00065	SPY49_RS00065	APC family permease	WP_044555168.1
+SPY49_RS00070	SPY49_RS00070	hypothetical protein	
+SPY49_RS00075	SPY49_RS00075	hypothetical protein	
+SPY49_RS00080	SPY49_RS00080	hypothetical protein	
+SPY49_RS00085	rrf	hypothetical protein	
+SPY49_RS00090	SPY49_RS00090	hypothetical protein	
+SPY49_RS00095	SPY49_RS00095	hypothetical protein	
+SPY49_RS00100	SPY49_RS00100	hypothetical protein	
+SPY49_RS00105	SPY49_RS00105	hypothetical protein	
+SPY49_RS00110	SPY49_RS00110	hypothetical protein	
+SPY49_RS00115	SPY49_RS00115	hypothetical protein	
+SPY49_RS00120	SPY49_RS00120	hypothetical protein	
+SPY49_RS00125	SPY49_RS00125	hypothetical protein	
+SPY49_RS00130	SPY49_RS00130	hypothetical protein	
+SPY49_RS00135	SPY49_RS00135	hypothetical protein	
+SPY49_RS00140	SPY49_RS00140	hypothetical protein	
+SPY49_RS00145	SPY49_RS00145	hypothetical protein	
+SPY49_RS00150	rrf	hypothetical protein	
+SPY49_RS00155	SPY49_RS00155	hypothetical protein	
+SPY49_RS00160	SPY49_RS00160	hypothetical protein	
+SPY49_RS00165	SPY49_RS00165	hypothetical protein	
+SPY49_RS00170	SPY49_RS00170	hypothetical protein	
+SPY49_RS00175	SPY49_RS00175	hypothetical protein	
+SPY49_RS00180	SPY49_RS00180	hypothetical protein	
+SPY49_RS00185	SPY49_RS00185	hypothetical protein	
+SPY49_RS00190	SPY49_RS00190	hypothetical protein	
+SPY49_RS00195	SPY49_RS00195	hypothetical protein	
+SPY49_RS00200	SPY49_RS00200	hypothetical protein	
+SPY49_RS00205	SPY49_RS00205	hypothetical protein	
+SPY49_RS00210	SPY49_RS00210	hypothetical protein	
+SPY49_RS00215	SPY49_RS00215	hypothetical protein	
+SPY49_RS00220	SPY49_RS00220	hypothetical protein	
+SPY49_RS00225	SPY49_RS00225	hypothetical protein	
+SPY49_RS00230	SPY49_RS00230	hypothetical protein	
+SPY49_RS00235	SPY49_RS00235	hypothetical protein	
+SPY49_RS00240	SPY49_RS00240	peptidoglycan hydrolase PcsB	WP_012560362.1
+SPY49_RS00245	SPY49_RS00245	ribose-phosphate diphosphokinase	WP_009880326.1
+SPY49_RS00250	recO	DNA repair protein RecO	WP_002986719.1
+SPY49_RS00255	plsX	phosphate acyltransferase PlsX	WP_002987696.1
+SPY49_RS00260	SPY49_RS00260	phosphopantetheine-binding protein	WP_002993445.1
+SPY49_RS00265	SPY49_RS00265	phosphoribosylaminoimidazolesuccinocarboxamide synthase	WP_028797123.1
+SPY49_RS00270	SPY49_RS00270	phosphoribosylformylglycinamidine synthase	WP_044555169.1
+SPY49_RS00275	purF	amidophosphoribosyltransferase	WP_009880323.1
+SPY49_RS00280	purM	phosphoribosylformylglycinamidine cyclo-ligase	WP_009880322.1
+SPY49_RS00285	purN	phosphoribosylglycinamide formyltransferase	WP_009880321.1
+SPY49_RS00290	purH	bifunctional phosphoribosylaminoimidazolecarboxamide formyltransferase/IMP cyclohydrolase	WP_009880320.1
+SPY49_RS00295	SPY49_RS00295	peptidoglycan hydrolase ScrM	WP_012560364.1
+SPY49_RS00300	purD	phosphoribosylamine--glycine ligase	WP_044555171.1
+SPY49_RS00305	purE	5-(carboxyamino)imidazole ribonucleotide mutase	WP_002987716.1
+SPY49_RS00310	purK	5-(carboxyamino)imidazole ribonucleotide synthase	WP_009880317.1
+SPY49_RS00315	SPY49_RS00315	PIN-like domain-containing protein	WP_009880316.1
+SPY49_RS00320	purB	adenylosuccinate lyase	WP_009880315.1
+SPY49_RS00325	rgg4	transcriptional regulator Rgg4/ComR	WP_012560367.1
+SPY49_RS00330	ruvB	Holliday junction branch migration DNA helicase RuvB	WP_002986679.1
+SPY49_RS00335	SPY49_RS00335	low molecular weight protein-tyrosine-phosphatase	WP_012560368.1
+SPY49_RS00340	SPY49_RS00340	MORN repeat-containing protein	WP_012560369.1
+SPY49_RS00345	SPY49_RS00345	acyltransferase family protein	WP_009880312.1
+SPY49_RS00350	adhE	bifunctional acetaldehyde-CoA/alcohol dehydrogenase	WP_012560370.1
+SPY49_RS00355	adhP	alcohol dehydrogenase AdhP	WP_011284413.1
+SPY49_RS00360	SPY49_RS00360	MATE family efflux transporter	WP_012560371.1
+SPY49_RS00365	rpsJ	30S ribosomal protein S10	WP_001284518.1
+SPY49_RS00370	rplC	50S ribosomal protein L3	WP_002987739.1
+SPY49_RS00375	rplD	50S ribosomal protein L4	WP_012560372.1
+SPY49_RS00380	SPY49_RS00380	50S ribosomal protein L23	
+SPY49_RS00385	rplB	50S ribosomal protein L2	WP_002986654.1
+SPY49_RS00390	rpsS	30S ribosomal protein S19	WP_012560374.1
+SPY49_RS00395	rplV	50S ribosomal protein L22	WP_002986651.1
+SPY49_RS00400	rpsC	30S ribosomal protein S3	WP_000529929.1
+SPY49_RS00405	rplP	50S ribosomal protein L16	WP_002986644.1
+SPY49_RS00410	rpmC	50S ribosomal protein L29	WP_000775731.1
+SPY49_RS00415	rpsQ	30S ribosomal protein S17	WP_000440811.1
+SPY49_RS00420	rplN	50S ribosomal protein L14	WP_000615920.1
+SPY49_RS00425	rplX	50S ribosomal protein L24	WP_002986636.1
+SPY49_RS00430	rplE	50S ribosomal protein L5	WP_012560375.1
+SPY49_RS00435	SPY49_RS00435	type Z 30S ribosomal protein S14	WP_012560376.1
+SPY49_RS00440	rpsH	30S ribosomal protein S8	WP_009880960.1
+SPY49_RS00445	rplF	50S ribosomal protein L6	WP_002986629.1
+SPY49_RS00450	rplR	50S ribosomal protein L18	WP_002987751.1
+SPY49_RS00455	rpsE	30S ribosomal protein S5	WP_012560377.1
+SPY49_RS00460	rpmD	50S ribosomal protein L30	WP_002986624.1
+SPY49_RS00465	rplO	50S ribosomal protein L15	WP_002986622.1
+SPY49_RS00470	secY	preprotein translocase subunit SecY	WP_002986618.1
+SPY49_RS00475	SPY49_RS00475	adenylate kinase	WP_002987754.1
+SPY49_RS00480	infA	translation initiation factor IF-1	WP_001040189.1
+SPY49_RS09045	rpmJ	50S ribosomal protein L36	WP_000868345.1
+SPY49_RS00485	rpsM	30S ribosomal protein S13	WP_002986615.1
+SPY49_RS00490	rpsK	30S ribosomal protein S11	WP_012560378.1
+SPY49_RS00495	SPY49_RS00495	DNA-directed RNA polymerase subunit alpha	WP_002986607.1
+SPY49_RS00500	rplQ	50S ribosomal protein L17	WP_012560379.1
+SPY49_RS00505	SPY49_RS00505	hypothetical protein	
+SPY49_RS00510	SPY49_RS00510	hypothetical protein	
+SPY49_RS00515	SPY49_RS00515	hypothetical protein	
+SPY49_RS00520	rrf	hypothetical protein	
+SPY49_RS00525	SPY49_RS00525	hypothetical protein	
+SPY49_RS00530	SPY49_RS00530	hypothetical protein	
+SPY49_RS00535	SPY49_RS00535	hypothetical protein	
+SPY49_RS00540	SPY49_RS00540	hypothetical protein	
+SPY49_RS00545	SPY49_RS00545	hypothetical protein	
+SPY49_RS00550	SPY49_RS00550	hypothetical protein	
+SPY49_RS00555	SPY49_RS00555	hypothetical protein	
+SPY49_RS00560	SPY49_RS00560	hypothetical protein	
+SPY49_RS00565	SPY49_RS00565	hypothetical protein	
+SPY49_RS00570	SPY49_RS00570	hypothetical protein	
+SPY49_RS00575	SPY49_RS00575	hypothetical protein	
+SPY49_RS00580	SPY49_RS00580	hypothetical protein	
+SPY49_RS09660	ispE	4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase	
+SPY49_RS00600	SPY49_RS00600	zinc-dependent MarR family transcriptional regulator	WP_002986587.1
+SPY49_RS00605	SPY49_RS00605	metal ABC transporter ATP-binding protein	WP_011054108.1
+SPY49_RS00610	SPY49_RS00610	metal ABC transporter permease	WP_002987764.1
+SPY49_RS00615	SPY49_RS00615	HIT family protein	WP_012560382.1
+SPY49_RS00620	tyrS	tyrosine--tRNA ligase	WP_012560383.1
+SPY49_RS00625	pbp1b	penicillin-binding protein PBP1B	WP_012560384.1
+SPY49_RS00630	rpoB	DNA-directed RNA polymerase subunit beta	WP_002986567.1
+SPY49_RS00635	rpoC	DNA-directed RNA polymerase subunit beta'	WP_043884971.1
+SPY49_RS00640	SPY49_RS00640	DUF1033 family protein	WP_002986560.1
+SPY49_RS00645	comGA	competence type IV pilus ATPase ComGA	WP_009880361.1
+SPY49_RS00650	comGB	competence type IV pilus assembly protein ComGB	WP_011054115.1
+SPY49_RS00655	comGC	competence type IV pilus major pilin ComGC	WP_012560386.1
+SPY49_RS00660	comGD	competence type IV pilus minor pilin ComGD	WP_002986548.1
+SPY49_RS00665	comGE	competence type IV pilus minor pilin ComGE	WP_002992736.1
+SPY49_RS00670	comGF	competence type IV pilus minor pilin ComGF	WP_012560387.1
+SPY49_RS00675	comGG	competence type IV pilus minor pilin ComGG	WP_009880358.1
+SPY49_RS00680	SPY49_RS00680	class I SAM-dependent methyltransferase	WP_009880357.1
+SPY49_RS00685	SPY49_RS00685	acetate kinase	WP_009880356.1
+SPY49_RS00690	SPY49_RS00690	pyrroline-5-carboxylate reductase	
+SPY49_RS00700	pepA	glutamyl aminopeptidase	WP_012560390.1
+SPY49_RS09665	SPY49_RS09665	hypothetical protein	WP_011285691.1
+SPY49_RS00710	SPY49_RS00710	ISAs1-like element IS1548 family transposase	WP_009880712.1
+SPY49_RS00715	SPY49_RS00715	DUF4651 domain-containing protein	WP_002986518.1
+SPY49_RS00720	SPY49_RS00720	thioredoxin family protein	WP_002992751.1
+SPY49_RS00725	SPY49_RS00725	YtpR family tRNA-binding protein	WP_012560391.1
+SPY49_RS00730	SPY49_RS00730	single-stranded DNA-binding protein	WP_002987809.1
+SPY49_RS00735	SPY49_RS00735	deoxynucleoside kinase	WP_002986504.1
+SPY49_RS00740	dusB	tRNA dihydrouridine synthase DusB	WP_002987812.1
+SPY49_RS00745	hslO	Hsp33 family molecular chaperone HslO	WP_009880351.1
+SPY49_RS00750	nra	transcriptional regulator Nra	WP_009880350.1
+SPY49_RS00755	SPY49_RS00755	pilus ancillary protein 1	WP_012560392.1
+SPY49_RS00760	lepB	signal peptidase I	WP_009880348.1
+SPY49_RS00765	SPY49_RS00765	QVPTGV class sortase B protein-sorting domain-containing protein	WP_012560393.1
+SPY49_RS00770	srtB	class B sortase	WP_002995430.1
+SPY49_RS00775	SPY49_RS00775	streptococcal pilin isopeptide linkage domain-containing protein	WP_162484692.1
+SPY49_RS00780	SPY49_RS00780	Cna B-type domain-containing protein	WP_012560395.1
+SPY49_RS09805	SPY49_RS09805	SpaA isopeptide-forming pilin-related protein	WP_272940808.1
+SPY49_RS00790	SPY49_RS00790	hypothetical protein	WP_012560396.1
+SPY49_RS00795	SPY49_RS00795	short-chain fatty acid transporter	WP_011054130.1
+SPY49_RS00800	SPY49_RS00800	LysR family transcriptional regulator	WP_002986463.1
+SPY49_RS00805	SPY49_RS00805	acetyl-CoA C-acetyltransferase	WP_012560397.1
+SPY49_RS00810	SPY49_RS00810	CoA transferase subunit A	WP_002986455.1
+SPY49_RS00815	SPY49_RS00815	3-oxoacid CoA-transferase subunit B	WP_012560398.1
+SPY49_RS00820	SPY49_RS00820	helix-turn-helix transcriptional regulator	WP_012560399.1
+SPY49_RS00825	SPY49_RS00825	RidA family protein	WP_012560400.1
+SPY49_RS00830	SPY49_RS00830	PTS sugar transporter subunit IIC	WP_002986443.1
+SPY49_RS00835	SPY49_RS00835	hypothetical protein	WP_002986440.1
+SPY49_RS00840	SPY49_RS00840	V-type ATP synthase subunit I	WP_009880437.1
+SPY49_RS00845	SPY49_RS00845	V-type ATP synthase subunit K	WP_002993834.1
+SPY49_RS00850	SPY49_RS00850	hypothetical protein	WP_009880436.1
+SPY49_RS00855	SPY49_RS00855	V-type ATPase subunit	WP_009880435.1
+SPY49_RS00860	SPY49_RS00860	V-type ATP synthase subunit F	WP_009880434.1
+SPY49_RS00865	SPY49_RS00865	V-type ATP synthase subunit A	WP_012560401.1
+SPY49_RS00870	SPY49_RS00870	V-type ATP synthase subunit B	WP_009880432.1
+SPY49_RS00875	SPY49_RS00875	V-type ATP synthase subunit D	WP_002986417.1
+SPY49_RS00880	SPY49_RS00880	toxic anion resistance protein	WP_002987871.1
+SPY49_RS00885	SPY49_RS00885	hypothetical protein	WP_011284452.1
+SPY49_RS00890	SPY49_RS00890	adenylosuccinate synthase	WP_002986406.1
+SPY49_RS00895	SPY49_RS00895	BMP family lipoprotein	WP_012560402.1
+SPY49_RS00900	nusG	transcription termination/antitermination protein NusG	WP_002987881.1
+SPY49_RS00905	nga	nicotine adenine dinucleotide glycohydrolase	WP_012560403.1
+SPY49_RS00910	SPY49_RS00910	NAD glycohydrolase inhibitor	WP_009880983.1
+SPY49_RS00915	slo	cholesterol-dependent cytolysin streptolysin O	WP_012560404.1
+SPY49_RS00920	SPY49_RS00920	hypothetical protein	WP_010921832.1
+SPY49_RS00925	SPY49_RS00925	SpoV family signaling peptide	WP_010921833.1
+SPY49_RS09555	SPY49_RS09555	SpoV family signaling peptide	WP_010921834.1
+SPY49_RS00930	SPY49_RS00930	SpoV family signaling peptide	WP_010921835.1
+SPY49_RS00935	SPY49_RS00935	trans-sulfuration enzyme family protein	WP_030126594.1
+SPY49_RS00940	leuS	leucine--tRNA ligase	WP_012560407.1
+SPY49_RS00945	SPY49_RS00945	PTS sugar transporter subunit IIC	WP_009880700.1
+SPY49_RS00950	SPY49_RS00950	PTS sugar transporter subunit IIB	WP_002986367.1
+SPY49_RS00955	SPY49_RS00955	PTS sugar transporter subunit IIA	WP_002992541.1
+SPY49_RS00960	SPY49_RS00960	3-keto-L-gulonate-6-phosphate decarboxylase UlaD	WP_002992542.1
+SPY49_RS00965	SPY49_RS00965	L-ribulose-5-phosphate 3-epimerase	WP_012560408.1
+SPY49_RS00970	SPY49_RS00970	L-ribulose-5-phosphate 4-epimerase	WP_012560409.1
+SPY49_RS00975	SPY49_RS00975	BglG family transcription antiterminator	WP_012560410.1
+SPY49_RS00980	ulaG	L-ascorbate 6-phosphate lactonase	WP_002986347.1
+SPY49_RS00985	SPY49_RS00985	quaternary amine ABC transporter ATP-binding protein	WP_012560411.1
+SPY49_RS00990	SPY49_RS00990	ABC transporter permease/substrate binding protein	WP_012560412.1
+SPY49_RS00995	polA	DNA polymerase I	WP_012560413.1
+SPY49_RS01000	SPY49_RS01000	CoA-binding protein	WP_009880533.1
+SPY49_RS01005	perR	peroxide-responsive transcriptional repressor PerR	WP_002986328.1
+SPY49_RS01010	SPY49_RS01010	hypothetical protein	WP_014635252.1
+SPY49_RS01015	SPY49_RS01015	phosphoadenosine phosphosulfate reductase	WP_002987923.1
+SPY49_RS01020	SPY49_RS01020	ISL3 family transposase	
+SPY49_RS09450	SPY49_RS09450	IS3 family transposase	
+SPY49_RS01050	SPY49_RS01050	SLC13 family permease	WP_002984130.1
+SPY49_RS01055	nadC	carboxylating nicotinate-nucleotide diphosphorylase	WP_012560417.1
+SPY49_RS01060	SPY49_RS01060	IS3 family transposase	
+SPY49_RS01070	SPY49_RS01070	DUF975 family protein	WP_012560419.1
+SPY49_RS01075	tgt	tRNA guanosine(34) transglycosylase Tgt	WP_011528208.1
+SPY49_RS09075	SPY49_RS09075	CHY zinc finger protein	WP_002987947.1
+SPY49_RS01080	SPY49_RS01080	biotin transporter BioY	WP_002986314.1
+SPY49_RS01085	SPY49_RS01085	MBL fold metallo-hydrolase	WP_012560420.1
+SPY49_RS01090	tadA	tRNA adenosine(34) deaminase TadA	WP_012560421.1
+SPY49_RS01095	SPY49_RS01095	transglutaminase domain-containing protein	WP_009880892.1
+SPY49_RS09025	ffs	hypothetical protein	
+SPY49_RS01100	speG	streptococcal pyrogenic exotoxin SpeG	WP_009880893.1
+SPY49_RS01105	SPY49_RS01105	glucose-6-phosphate isomerase	WP_002992560.1
+SPY49_RS01110	SPY49_RS01110	helix-turn-helix domain-containing protein	
+SPY49_RS01115	SPY49_RS01115	rhomboid family intramembrane serine protease	WP_011184138.1
+SPY49_RS01120	galU	UTP--glucose-1-phosphate uridylyltransferase GalU	WP_012560423.1
+SPY49_RS01125	SPY49_RS01125	NAD(P)H-dependent glycerol-3-phosphate dehydrogenase	WP_002986123.1
+SPY49_RS01130	SPY49_RS01130	MarR family transcriptional regulator	
+SPY49_RS01135	SPY49_RS01135	ABC transporter ATP-binding protein	WP_009880875.1
+SPY49_RS01140	SPY49_RS01140	ABC transporter ATP-binding protein	WP_009880874.1
+SPY49_RS01145	SPY49_RS01145	epoxyqueuosine reductase QueH	WP_011054158.1
+SPY49_RS01150	SPY49_RS01150	dUTP diphosphatase	
+SPY49_RS01155	radA	DNA repair protein RadA	WP_044555176.1
+SPY49_RS01160	SPY49_RS01160	beta-class carbonic anhydrase	WP_012560428.1
+SPY49_RS01165	SPY49_RS01165	TIGR00266 family protein	WP_002986107.1
+SPY49_RS01170	gltX	glutamate--tRNA ligase	WP_012560429.1
+SPY49_RS01175	SPY49_RS01175	sensor histidine kinase	WP_002991186.1
+SPY49_RS01180	SPY49_RS01180	GHKL domain-containing protein	WP_002986102.1
+SPY49_RS01185	SPY49_RS01185	response regulator transcription factor	WP_002986100.1
+SPY49_RS01190	rnpA	ribonuclease P protein component	WP_002992035.1
+SPY49_RS01195	SPY49_RS01195	YidC/Oxa1 family membrane protein insertase	WP_079891375.1
+SPY49_RS01200	SPY49_RS01200	RNA-binding cell elongation regulator Jag/EloR	WP_012560431.1
+SPY49_RS01205	rpmH	50S ribosomal protein L34	WP_002885866.1
+SPY49_RS01210	SPY49_RS01210	N-acetylmannosamine-6-phosphate 2-epimerase	WP_012560432.1
+SPY49_RS01215	SPY49_RS01215	ABC transporter substrate-binding protein	WP_009880518.1
+SPY49_RS01220	SPY49_RS01220	carbohydrate ABC transporter permease	WP_012560433.1
+SPY49_RS01225	SPY49_RS01225	carbohydrate ABC transporter permease	WP_009880516.1
+SPY49_RS01230	SPY49_RS01230	DUF624 domain-containing protein	WP_043884990.1
+SPY49_RS01235	SPY49_RS01235	dihydrodipicolinate synthase family protein	WP_009880515.1
+SPY49_RS01240	SPY49_RS01240	ROK family protein	WP_009880514.1
+SPY49_RS01245	SPY49_RS01245	MurR/RpiR family transcriptional regulator	WP_002991162.1
+SPY49_RS01250	SPY49_RS01250	TatD family hydrolase	WP_044555180.1
+SPY49_RS01255	rnmV	ribonuclease M5	WP_009881228.1
+SPY49_RS01260	rsmA	16S rRNA (adenine(1518)-N(6)/adenine(1519)-N(6))-dimethyltransferase RsmA	WP_002986066.1
+SPY49_RS01265	rsgA	ribosome small subunit-dependent GTPase A	WP_012560436.1
+SPY49_RS01270	rpe	ribulose-phosphate 3-epimerase	WP_002992061.1
+SPY49_RS01275	SPY49_RS01275	thiamine diphosphokinase	WP_009880604.1
+SPY49_RS01280	SPY49_RS01280	DNA recombination protein RmuC	WP_012560437.1
+SPY49_RS01285	SPY49_RS01285	3'-5' exoribonuclease YhaM family protein	WP_002986055.1
+SPY49_RS01290	purR	pur operon repressor	WP_002992072.1
+SPY49_RS01295	SPY49_RS01295	SEC10/PgrA surface exclusion domain-containing protein	WP_012560438.1
+SPY49_RS01300	rpsL	30S ribosomal protein S12	WP_237699448.1
+SPY49_RS01305	rpsG	30S ribosomal protein S7	WP_002986047.1
+SPY49_RS01310	fusA	elongation factor G	WP_012560440.1
+SPY49_RS01315	gap	type I glyceraldehyde-3-phosphate dehydrogenase	WP_002986042.1
+SPY49_RS09460	SPY49_RS09460	putative metal homeostasis protein	WP_000818733.1
+SPY49_RS01320	SPY49_RS01320	amino acid ABC transporter ATP-binding protein	WP_002991131.1
+SPY49_RS01325	SPY49_RS01325	ABC transporter substrate-binding protein/permease	
+SPY49_RS01330	SPY49_RS01330	DUF2207 domain-containing protein	
+SPY49_RS01335	SPY49_RS01335	undecaprenyl-diphosphate phosphatase	WP_009880575.1
+SPY49_RS01340	mecA	adaptor protein MecA	WP_002986029.1
+SPY49_RS01345	SPY49_RS01345	glycosyltransferase family 4 protein	WP_012560443.1
+SPY49_RS01350	sufC	Fe-S cluster assembly ATPase SufC	WP_002986023.1
+SPY49_RS01355	sufD	Fe-S cluster assembly protein SufD	WP_009880578.1
+SPY49_RS01360	SPY49_RS01360	cysteine desulfurase	WP_012560444.1
+SPY49_RS01365	SPY49_RS01365	Fe-S cluster assembly sulfur transfer protein SufU	WP_002986018.1
+SPY49_RS01370	sufB	Fe-S cluster assembly protein SufB	WP_002986015.1
+SPY49_RS01375	SPY49_RS01375	D-alanyl-D-alanine carboxypeptidase family protein	WP_012560445.1
+SPY49_RS01380	pbp3	D-alanyl-D-alanine carboxypeptidase PBP3	
+SPY49_RS01385	SPY49_RS01385	peptide ABC transporter substrate-binding protein	WP_012560447.1
+SPY49_RS01390	SPY49_RS01390	ABC transporter permease	WP_009880667.1
+SPY49_RS01395	SPY49_RS01395	oligopeptide ABC transporter permease OppC	WP_002986004.1
+SPY49_RS01400	SPY49_RS01400	ABC transporter ATP-binding protein	WP_009880666.1
+SPY49_RS01405	SPY49_RS01405	ATP-binding cassette domain-containing protein	WP_002986000.1
+SPY49_RS01410	SPY49_RS01410	transposase	WP_111703736.1
+SPY49_RS01415	SPY49_RS01415	hypothetical protein	
+SPY49_RS01420	SPY49_RS01420	hypothetical protein	
+SPY49_RS01425	SPY49_RS01425	hypothetical protein	
+SPY49_RS01430	rrf	hypothetical protein	
+SPY49_RS01435	SPY49_RS01435	hypothetical protein	
+SPY49_RS01440	SPY49_RS01440	hypothetical protein	
+SPY49_RS01445	SPY49_RS01445	sigma-70 RNA polymerase sigma factor region 4 domain-containing protein	WP_010921894.1
+SPY49_RS01450	SPY49_RS01450	YqeG family HAD IIIA-type phosphatase	WP_002991099.1
+SPY49_RS01455	yqeH	ribosome biogenesis GTPase YqeH	WP_012560449.1
+SPY49_RS01460	yhbY	ribosome assembly RNA-binding protein YhbY	WP_002991094.1
+SPY49_RS01465	SPY49_RS01465	nicotinate-nucleotide adenylyltransferase	WP_012560450.1
+SPY49_RS01470	yqeK	bis(5'-nucleosyl)-tetraphosphatase (symmetrical) YqeK	WP_012560451.1
+SPY49_RS01475	rsfS	ribosome silencing factor	WP_015055915.1
+SPY49_RS01480	SPY49_RS01480	class I SAM-dependent DNA methyltransferase	WP_012560452.1
+SPY49_RS01485	SPY49_RS01485	nucleotidyltransferase	WP_009880639.1
+SPY49_RS01490	SPY49_RS01490	YebC/PmpR family DNA-binding transcriptional regulator	WP_002985979.1
+SPY49_RS01495	SPY49_RS01495	amino acid ABC transporter substrate-binding protein	
+SPY49_RS01500	SPY49_RS01500	MetQ/NlpA family ABC transporter substrate-binding protein	WP_002991076.1
+SPY49_RS01505	SPY49_RS01505	methionine ABC transporter ATP-binding protein	WP_002985970.1
+SPY49_RS01510	SPY49_RS01510	methionine ABC transporter permease	WP_002991836.1
+SPY49_RS01515	brnQ	branched-chain amino acid transport system II carrier protein	WP_044555182.1
+SPY49_RS01520	sstT	serine/threonine transporter SstT	WP_044555183.1
+SPY49_RS01525	ktrA	potassium uptake transporter gating subunit KtrA	WP_012560456.1
+SPY49_RS01530	ktrB	potassium uptake transporter channel subunit KtrB	WP_032459855.1
+SPY49_RS01535	rsmG	16S rRNA (guanine(527)-N(7))-methyltransferase RsmG	WP_012560457.1
+SPY49_RS01540	SPY49_RS01540	LemA family protein	WP_002985956.1
+SPY49_RS01545	htpX	zinc metalloprotease HtpX	WP_012560458.1
+SPY49_RS01550	SPY49_RS01550	YceD family protein	WP_011054200.1
+SPY49_RS01555	covR	two-component system response regulator CovR/CsrR	WP_012560459.1
+SPY49_RS01560	covS	two-component system sensor histidine kinase CovS/CsrS	WP_012560460.1
+SPY49_RS01565	nrdR	transcriptional regulator NrdR	WP_002985941.1
+SPY49_RS01570	SPY49_RS01570	replication initiation and membrane attachment family protein	WP_009880401.1
+SPY49_RS01575	dnaI	primosomal protein DnaI	WP_002991016.1
+SPY49_RS01580	der	ribosome biogenesis GTPase Der	WP_002991013.1
+SPY49_RS01585	SPY49_RS01585	pilus expression-regulating Snf2 family helicase	WP_009880402.1
+SPY49_RS01590	SPY49_RS01590	divisome accessory protein ZapJ	WP_002985931.1
+SPY49_RS01595	murC	UDP-N-acetylmuramate--L-alanine ligase	WP_002991005.1
+SPY49_RS01600	SPY49_RS01600	GNAT family N-acetyltransferase	WP_012560461.1
+SPY49_RS01605	mltG	endolytic transglycosylase MltG	WP_009880404.1
+SPY49_RS01610	greA	transcription elongation factor GreA	WP_002990993.1
+SPY49_RS01615	yidC	membrane protein insertase YidC	WP_011054207.1
+SPY49_RS01620	SPY49_RS01620	acylphosphatase	WP_002990987.1
+SPY49_RS01625	SPY49_RS01625	TrmH family RNA methyltransferase	WP_012560463.1
+SPY49_RS01630	SPY49_RS01630	HD domain-containing protein	WP_009880507.1
+SPY49_RS01635	SPY49_RS01635	Bax inhibitor-1/YccA family protein	WP_002985910.1
+SPY49_RS01640	SPY49_RS01640	YneF family protein	WP_002985908.1
+SPY49_RS01645	racE	glutamate racemase	WP_002990978.1
+SPY49_RS01650	SPY49_RS01650	nucleoside-triphosphate diphosphatase	WP_009880508.1
+SPY49_RS01655	SPY49_RS01655	metallophosphoesterase	WP_002985902.1
+SPY49_RS01660	SPY49_RS01660	cyclic-di-AMP-binding protein CbpB	WP_011528278.1
+SPY49_RS01665	xerD	site-specific tyrosine recombinase XerD	WP_002990974.1
+SPY49_RS01670	SPY49_RS01670	segregation/condensation protein A	WP_002990972.1
+SPY49_RS01675	scpB	SMC-Scp complex subunit ScpB	WP_002985894.1
+SPY49_RS01680	SPY49_RS01680	pseudouridine synthase	WP_012560464.1
+SPY49_RS01685	yidD	membrane protein insertion efficiency factor YidD	WP_002985889.1
+SPY49_RS01690	SPY49_RS01690	tRNA (uridine(34)/cytosine(34)/5-carboxymethylaminomethyluridine(34)-2'-O)-methyltransferase TrmL	WP_002990965.1
+SPY49_RS01695	SPY49_RS01695	ECF transporter S component	
+SPY49_RS01700	SPY49_RS01700	phosphatase PAP2 family protein	
+SPY49_RS01705	SPY49_RS01705	tRNA modification radical SAM protein MnmL/YtqA	WP_012560467.1
+SPY49_RS01710	SPY49_RS01710	tRNA 5-(aminomethyl)-2-thiouridylate-methyltransferase MnmM	WP_002990955.1
+SPY49_RS01715	SPY49_RS01715	hemolysin family protein	WP_012560468.1
+SPY49_RS01720	pflA	pyruvate formate-lyase-activating protein	WP_010921923.1
+SPY49_RS01725	SPY49_RS01725	manganese-dependent inorganic pyrophosphatase	WP_012560469.1
+SPY49_RS01730	SPY49_RS01730	DUF1803 domain-containing protein	WP_009880862.1
+SPY49_RS01735	SPY49_RS01735	FecCD family ABC transporter permease	WP_012560470.1
+SPY49_RS01740	SPY49_RS01740	FecCD family ABC transporter permease	WP_011054214.1
+SPY49_RS01745	SPY49_RS01745	iron-hydroxamate ABC transporter substrate-binding protein	WP_009880859.1
+SPY49_RS01750	SPY49_RS01750	ABC transporter ATP-binding protein	WP_009880858.1
+SPY49_RS01755	SPY49_RS01755	UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--L-lysine ligase	WP_012560471.1
+SPY49_RS01760	SPY49_RS01760	putative polysaccharide biosynthesis protein	WP_012560472.1
+SPY49_RS01765	upp	uracil phosphoribosyltransferase	WP_012560473.1
+SPY49_RS01770	SPY49_RS01770	ATP-dependent Clp protease proteolytic subunit	WP_002985850.1
+SPY49_RS01775	SPY49_RS01775	YlbG family protein	WP_002985847.1
+SPY49_RS01780	tmk	dTMP kinase	WP_009880727.1
+SPY49_RS01785	SPY49_RS01785	DNA polymerase III subunit delta'	WP_009880726.1
+SPY49_RS09670	SPY49_RS09670	hypothetical protein	WP_002990910.1
+SPY49_RS01795	yabA	DNA replication initiation control protein YabA	WP_002985838.1
+SPY49_RS01800	rsmI	16S rRNA (cytidine(1402)-2'-O)-methyltransferase	WP_012560474.1
+SPY49_RS01805	SPY49_RS01805	DUF5684 domain-containing protein	WP_002985833.1
+SPY49_RS01810	SPY49_RS01810	copper homeostasis protein CutC	WP_009880724.1
+SPY49_RS01815	SPY49_RS01815	arsenate reductase family protein	WP_011284536.1
+SPY49_RS01820	SPY49_RS01820	exodeoxyribonuclease III	WP_044555186.1
+SPY49_RS01830	lctO	L-lactate oxidase	WP_012560476.1
+SPY49_RS01835	scpC	CXC chemokine-degrading serine protease SpyCEP	WP_044555187.1
+SPY49_RS01840	SPY49_RS01840	YoaK family protein	WP_042765607.1
+SPY49_RS01845	metG	methionine--tRNA ligase	WP_012560479.1
+SPY49_RS01850	nrdF	class 1b ribonucleoside-diphosphate reductase subunit beta	WP_012560480.1
+SPY49_RS01855	nrdI	class Ib ribonucleoside-diphosphate reductase assembly flavoprotein NrdI	WP_002990870.1
+SPY49_RS01860	nrdE	class 1b ribonucleoside-diphosphate reductase subunit alpha	WP_012560481.1
+SPY49_RS01865	SPY49_RS01865	ADP-ribosyltransferase	WP_012560482.1
+SPY49_RS09470	SPY49_RS09470	hypothetical protein	WP_012560484.1
+SPY49_RS01875	SPY49_RS01875	ISL3 family transposase	
+SPY49_RS09675	SPY49_RS09675	hypothetical protein	WP_012560487.1
+SPY49_RS01890	SPY49_RS01890	hypothetical protein	WP_012560488.1
+SPY49_RS01900	SPY49_RS01900	hypothetical protein	WP_012560489.1
+SPY49_RS01905	SPY49_RS01905	DUF3800 domain-containing protein	WP_012560490.1
+SPY49_RS01910	SPY49_RS01910	hypothetical protein	WP_012560491.1
+SPY49_RS01915	SPY49_RS01915	hypothetical protein	WP_009880486.1
+SPY49_RS01920	SPY49_RS01920	DUF1492 domain-containing protein	WP_012560492.1
+SPY49_RS01930	SPY49_RS01930	DUF1492 domain-containing protein	WP_012560493.1
+SPY49_RS01935	SPY49_RS01935	hypothetical protein	WP_227868804.1
+SPY49_RS01940	SPY49_RS01940	hypothetical protein	WP_012560495.1
+SPY49_RS01945	SPY49_RS01945	hypothetical protein	WP_009880491.1
+SPY49_RS09105	SPY49_RS09105	DUF2292 domain-containing protein	WP_011529115.1
+SPY49_RS01950	SPY49_RS01950	hypothetical protein	WP_009880492.1
+SPY49_RS09110	SPY49_RS09110	hypothetical protein	WP_009880493.1
+SPY49_RS01960	SPY49_RS01960	DNA primase family protein	WP_009880494.1
+SPY49_RS01965	SPY49_RS01965	primase alpha helix C-terminal domain-containing protein	WP_012560496.1
+SPY49_RS09560	SPY49_RS09560	hypothetical protein	WP_009880496.1
+SPY49_RS01970	SPY49_RS01970	hypothetical protein	WP_009880497.1
+SPY49_RS01975	SPY49_RS01975	hypothetical protein	
+SPY49_RS09680	SPY49_RS09680	hypothetical protein	WP_009880498.1
+SPY49_RS01985	SPY49_RS01985	hypothetical protein	WP_009880499.1
+SPY49_RS01990	SPY49_RS01990	hypothetical protein	WP_009880500.1
+SPY49_RS01995	SPY49_RS01995	helix-turn-helix domain-containing protein	WP_012560498.1
+SPY49_RS09685	SPY49_RS09685	helix-turn-helix domain-containing protein	WP_012560499.1
+SPY49_RS02005	SPY49_RS02005	tyrosine-type recombinase/integrase	WP_009880941.1
+SPY49_RS02010	SPY49_RS02010	DUF2829 domain-containing protein	WP_002990844.1
+SPY49_RS02015	SPY49_RS02015	3-oxoacyl-ACP reductase	WP_012560500.1
+SPY49_RS02020	SPY49_RS02020	Gfo/Idh/MocA family protein	WP_012560501.1
+SPY49_RS02025	SPY49_RS02025	MFS transporter	WP_012560502.1
+SPY49_RS02030	glmU	bifunctional UDP-N-acetylglucosamine diphosphorylase/glucosamine-1-phosphate N-acetyltransferase GlmU	WP_012560503.1
+SPY49_RS02035	SPY49_RS02035	NUDIX hydrolase	WP_009881146.1
+SPY49_RS02040	macP	cell wall synthase accessory phosphoprotein MacP	WP_002993069.1
+SPY49_RS02045	SPY49_RS02045	5'-methylthioadenosine/adenosylhomocysteine nucleosidase	WP_011284562.1
+SPY49_RS02050	SPY49_RS02050	hypothetical protein	WP_012560504.1
+SPY49_RS02055	SPY49_RS02055	metal-dependent transcriptional regulator	WP_012560505.1
+SPY49_RS02060	SPY49_RS02060	metal ABC transporter substrate-binding protein	
+SPY49_RS02065	SPY49_RS02065	metal ABC transporter ATP-binding protein	WP_012560507.1
+SPY49_RS02070	SPY49_RS02070	metal ABC transporter permease	WP_012560508.1
+SPY49_RS02075	SPY49_RS02075	peptidylprolyl isomerase	WP_012560509.1
+SPY49_RS02080	SPY49_RS02080	DNA translocase FtsK	WP_012560510.1
+SPY49_RS02085	SPY49_RS02085	DUF3397 domain-containing protein	WP_002990803.1
+SPY49_RS02090	rplK	50S ribosomal protein L11	WP_002990800.1
+SPY49_RS02095	rplA	50S ribosomal protein L1	WP_002985768.1
+SPY49_RS02100	pyrH	UMP kinase	WP_002985765.1
+SPY49_RS02105	frr	ribosome recycling factor	WP_002985763.1
+SPY49_RS02110	SPY49_RS02110	CvfB family protein	WP_002990797.1
+SPY49_RS02115	msrA	peptide-methionine (S)-S-oxide reductase MsrA	WP_002990794.1
+SPY49_RS02120	SPY49_RS02120	YozE family protein	WP_002985757.1
+SPY49_RS02125	SPY49_RS02125	LysM peptidoglycan-binding domain-containing protein	WP_012560512.1
+SPY49_RS02130	SPY49_RS02130	oleate hydratase	WP_044555196.1
+SPY49_RS02135	SPY49_RS02135	PhoH family protein	WP_009880368.1
+SPY49_RS02140	SPY49_RS02140	uracil-DNA glycosylase family protein	WP_009880369.1
+SPY49_RS02145	ybeY	rRNA maturation RNase YbeY	WP_002985748.1
+SPY49_RS02150	SPY49_RS02150	diacylglycerol kinase family protein	WP_002985746.1
+SPY49_RS02155	era	GTPase Era	WP_002985743.1
+SPY49_RS02160	SPY49_RS02160	NUDIX hydrolase	WP_009880370.1
+SPY49_RS09690	SPY49_RS09690	hypothetical protein	WP_011184258.1
+SPY49_RS02165	SPY49_RS02165	bacteriocin class II family protein	
+SPY49_RS02170	SPY49_RS02170	class IIb bacteriocin, lactobin A/cerein 7B family	WP_002987564.1
+SPY49_RS09120	SPY49_RS09120	transposase	
+SPY49_RS02185	SPY49_RS02185	Blp family class II bacteriocin	WP_012560514.1
+SPY49_RS02190	SPY49_RS02190	class IIb bacteriocin, lactobin A/cerein 7B family	WP_003060803.1
+SPY49_RS09810	SPY49_RS09810	hypothetical protein	WP_257571835.1
+SPY49_RS02205	SPY49_RS02205	hypothetical protein	
+SPY49_RS02210	SPY49_RS02210	hypothetical protein	WP_044555198.1
+SPY49_RS02215	SPY49_RS02215	histidine kinase	WP_136117047.1
+SPY49_RS02220	stcA	quorum-sensing system protein StcA	WP_012560518.1
+SPY49_RS09485	shp2	peptide pheromone SHP2	WP_128650799.1
+SPY49_RS02230	rgg2	quorum-sensing system transcriptional regulator Rgg2	WP_002990747.1
+SPY49_RS02235	mutM	DNA-formamidopyrimidine glycosylase	WP_002990742.1
+SPY49_RS02240	coaE	dephospho-CoA kinase	WP_002994141.1
+SPY49_RS02245	SPY49_RS02245	helicase HerA-like domain-containing protein	WP_012560520.1
+SPY49_RS02250	SPY49_RS02250	multidrug efflux MFS transporter	WP_002994146.1
+SPY49_RS09130	rpmG	50S ribosomal protein L33	WP_002990729.1
+SPY49_RS02255	secG	preprotein translocase subunit SecG	WP_002985700.1
+SPY49_RS02260	rnr	ribonuclease R	WP_009880766.1
+SPY49_RS02265	smpB	SsrA-binding protein SmpB	WP_002994152.1
+SPY49_RS02270	SPY49_RS02270	glutaminyl-peptide cyclotransferase	WP_009880767.1
+SPY49_RS02275	pcp	pyroglutamyl-peptidase I	WP_002994169.1
+SPY49_RS02280	SPY49_RS02280	DUF979 domain-containing protein	WP_011184272.1
+SPY49_RS02285	SPY49_RS02285	DUF969 domain-containing protein	WP_012560521.1
+SPY49_RS02290	SPY49_RS02290	glycosyltransferase family 2 protein	WP_012560522.1
+SPY49_RS02295	SPY49_RS02295	lactoylglutathione lyase	WP_002985686.1
+SPY49_RS02300	SPY49_RS02300	NAD(P)H-dependent oxidoreductase	WP_012560523.1
+SPY49_RS02305	SPY49_RS02305	aminopeptidase P family protein	WP_012560524.1
+SPY49_RS02310	ccpA	catabolite control protein A	WP_002985680.1
+SPY49_RS02315	SPY49_RS02315	LTA glycolipid anchor biosynthesis glycosyltransferase, IagA/BgsA family	WP_002985678.1
+SPY49_RS02320	SPY49_RS02320	glycosyltransferase family 4 protein	WP_002985676.1
+SPY49_RS02325	thrS	threonine--tRNA ligase	WP_012560525.1
+SPY49_RS02330	SPY49_RS02330	ABC transporter ATP-binding protein	WP_011054266.1
+SPY49_RS02335	SPY49_RS02335	ABC transporter permease	WP_002990691.1
+SPY49_RS02340	SPY49_RS02340	ABC transporter permease	WP_012560526.1
+SPY49_RS02345	SPY49_RS02345	hypothetical protein	WP_011285429.1
+SPY49_RS02350	SPY49_RS02350	acetyl-CoA C-acyltransferase	WP_009880280.1
+SPY49_RS02355	SPY49_RS02355	AMP-binding protein	WP_009880281.1
+SPY49_RS02360	SPY49_RS02360	DUF3114 domain-containing protein	WP_011284595.1
+SPY49_RS02365	yycF	cell wall metabolism response regulator VicR	WP_002985645.1
+SPY49_RS02370	vicK	cell wall metabolism sensor histidine kinase VicK	WP_002995609.1
+SPY49_RS02375	SPY49_RS02375	exodeoxyribonuclease WalJ	WP_002985641.1
+SPY49_RS02380	rnc	ribonuclease III	WP_002985639.1
+SPY49_RS02385	smc	chromosome segregation protein SMC	WP_012560527.1
+SPY49_RS02390	rgg3	quorum-sensing system transcriptional regulator Rgg3	WP_012560528.1
+SPY49_RS09490	shp3	peptide pheromone SHP3	WP_128650800.1
+SPY49_RS02395	SPY49_RS02395	shikimate dehydrogenase	WP_043884963.1
+SPY49_RS02400	SPY49_RS02400	sugar phosphate isomerase/epimerase family protein	WP_002985631.1
+SPY49_RS02405	SPY49_RS02405	coenzyme F420-0:L-glutamate ligase	WP_012560529.1
+SPY49_RS02410	SPY49_RS02410	Gfo/Idh/MocA family oxidoreductase	WP_009880286.1
+SPY49_RS02415	SPY49_RS02415	methionine adenosyltransferase	WP_012560530.1
+SPY49_RS02420	SPY49_RS02420	serine/threonine protein kinase	
+SPY49_RS02425	SPY49_RS02425	glycosyltransferase family 2 protein	WP_009880288.1
+SPY49_RS02435	SPY49_RS02435	nucleotide sugar dehydrogenase	WP_012560532.1
+SPY49_RS02440	SPY49_RS02440	MFS transporter	
+SPY49_RS02445	SPY49_RS02445	helix-turn-helix domain-containing protein	WP_009880291.1
+SPY49_RS02450	SPY49_RS02450	DUF2326 domain-containing protein	WP_012560534.1
+SPY49_RS02455	SPY49_RS02455	ABC-three component system middle component 7	WP_001176803.1
+SPY49_RS02460	SPY49_RS02460	terminase large subunit	
+SPY49_RS02465	SPY49_RS02465	type II toxin-antitoxin system RelB/DinJ family antitoxin	WP_002990637.1
+SPY49_RS02470	SPY49_RS02470	type II toxin-antitoxin system RelE/ParE family toxin	WP_002985606.1
+SPY49_RS09700	SPY49_RS09700	carbamoylsarcosine amidase	WP_002990626.1
+SPY49_RS02485	SPY49_RS02485	Fic family protein	WP_012560539.1
+SPY49_RS02490	SPY49_RS02490	asparagine synthetase A	WP_237699451.1
+SPY49_RS02495	SPY49_RS02495	ATP-grasp domain-containing protein	WP_011285438.1
+SPY49_RS02500	SPY49_RS02500	S66 family peptidase	WP_227868806.1
+SPY49_RS02505	SPY49_RS02505	HisS family protein	WP_012560542.1
+SPY49_RS09135	SPY49_RS09135	hypothetical protein	
+SPY49_RS02520	SPY49_RS02520	Cof-type HAD-IIB family hydrolase	WP_010922011.1
+SPY49_RS02525	SPY49_RS02525	Cof-type HAD-IIB family hydrolase	WP_012560543.1
+SPY49_RS02530	ftsY	signal recognition particle-docking protein FtsY	WP_012560544.1
+SPY49_RS02535	SPY49_RS02535	MFS transporter	WP_012560545.1
+SPY49_RS02540	SPY49_RS02540	BglG family transcription antiterminator LicT	WP_002990604.1
+SPY49_RS02545	SPY49_RS02545	PTS beta-glucoside transporter subunit IIBCA	WP_009880841.1
+SPY49_RS02550	SPY49_RS02550	glycoside hydrolase family 1 protein	WP_009880840.1
+SPY49_RS02555	SPY49_RS02555	TIGR03943 family putative permease subunit	WP_002985579.1
+SPY49_RS02560	SPY49_RS02560	permease	WP_002990594.1
+SPY49_RS09565	SPY49_RS09565	SPJ_0845 family protein	WP_002990592.1
+SPY49_RS02570	SPY49_RS02570	Tex family protein	WP_012560546.1
+SPY49_RS02575	SPY49_RS02575	SprT family protein	WP_002990585.1
+SPY49_RS02580	SPY49_RS02580	PspC domain-containing protein	WP_002985568.1
+SPY49_RS02585	hprK	HPr(Ser) kinase/phosphatase	WP_002990580.1
+SPY49_RS02590	lgt	prolipoprotein diacylglyceryl transferase	WP_002990577.1
+SPY49_RS02595	SPY49_RS02595	DUF948 domain-containing protein	WP_002990575.1
+SPY49_RS02600	SPY49_RS02600	YtxH domain-containing protein	WP_002990572.1
+SPY49_RS09145	SPY49_RS09145	DUF3270 domain-containing protein	
+SPY49_RS02610	SPY49_RS02610	peptidase U32 family protein	WP_002990568.1
+SPY49_RS02615	SPY49_RS02615	peptidase U32 family protein	WP_002990566.1
+SPY49_RS02620	SPY49_RS02620	YdbC family protein	
+SPY49_RS09570	SPY49_RS09570	hypothetical protein	WP_011284615.1
+SPY49_RS02630	lysS	lysine--tRNA ligase	WP_002990562.1
+SPY49_RS02635	SPY49_RS02635	HAD family hydrolase	WP_011284617.1
+SPY49_RS02640	SPY49_RS02640	histidine phosphatase family protein	WP_009880881.1
+SPY49_RS02645	SPY49_RS02645	aminoacyl-tRNA deacylase	WP_002990557.1
+SPY49_RS02650	thiT	energy-coupled thiamine transporter ThiT	WP_002990555.1
+SPY49_RS02655	SPY49_RS02655	glycoside hydrolase family 25 protein	WP_012560549.1
+SPY49_RS02660	SPY49_RS02660	ECF transporter S component	WP_010922026.1
+SPY49_RS02665	SPY49_RS02665	DUF4430 domain-containing protein	WP_009881179.1
+SPY49_RS02670	SPY49_RS02670	glutathione peroxidase	WP_009881180.1
+SPY49_RS02675	pepF	oligoendopeptidase F	WP_012560550.1
+SPY49_RS02680	ppc	phosphoenolpyruvate carboxylase	WP_012560551.1
+SPY49_RS02685	SPY49_RS02685	FtsW/RodA/SpoVE family cell cycle protein	
+SPY49_RS02690	tuf	elongation factor Tu	WP_003054233.1
+SPY49_RS02695	tpiA	triose-phosphate isomerase	WP_002990539.1
+SPY49_RS02700	SPY49_RS02700	aminoacyltransferase	WP_009880541.1
+SPY49_RS02705	SPY49_RS02705	aminoacyltransferase	WP_012560553.1
+SPY49_RS02710	yidA	sugar-phosphatase	WP_002985513.1
+SPY49_RS02720	SPY49_RS02720	HD domain-containing protein	WP_009880543.1
+SPY49_RS02725	SPY49_RS02725	YwiB family protein	WP_002985505.1
+SPY49_RS02730	SPY49_RS02730	cation-translocating P-type ATPase	WP_012560554.1
+SPY49_RS02735	SPY49_RS02735	LacI family DNA-binding transcriptional regulator	WP_012560555.1
+SPY49_RS02740	SPY49_RS02740	heparinase II/III family protein	WP_012560556.1
+SPY49_RS02745	SPY49_RS02745	PTS system mannose/fructose/sorbose family transporter subunit IID	WP_009880792.1
+SPY49_RS02750	SPY49_RS02750	PTS mannose/fructose/sorbose/N-acetylgalactosamine transporter subunit IIC	WP_009880793.1
+SPY49_RS02755	SPY49_RS02755	PTS sugar transporter subunit IIB	WP_003050046.1
+SPY49_RS02760	SPY49_RS02760	glycoside hydrolase family 88 protein	WP_012560557.1
+SPY49_RS02765	SPY49_RS02765	PTS sugar transporter subunit IIA	WP_009880795.1
+SPY49_RS02770	SPY49_RS02770	gluconate 5-dehydrogenase	WP_011054308.1
+SPY49_RS02775	SPY49_RS02775	RpiB/LacA/LacB family sugar-phosphate isomerase	WP_012560558.1
+SPY49_RS02780	SPY49_RS02780	sugar kinase	WP_012560559.1
+SPY49_RS02785	SPY49_RS02785	bifunctional 4-hydroxy-2-oxoglutarate aldolase/2-dehydro-3-deoxy-phosphogluconate aldolase	WP_012560560.1
+SPY49_RS02790	SPY49_RS02790	HAD family hydrolase	WP_002994445.1
+SPY49_RS02795	queG	tRNA epoxyqueuosine(34) reductase QueG	WP_012560561.1
+SPY49_RS02800	prfB	peptide chain release factor 2	
+SPY49_RS02805	ftsE	cell division ATP-binding protein FtsE	WP_002985455.1
+SPY49_RS02810	ftsX	permease-like cell division protein FtsX	WP_002990498.1
+SPY49_RS02815	SPY49_RS02815	MBL fold metallo-hydrolase	
+SPY49_RS02820	SPY49_RS02820	(S)-acetoin forming diacetyl reductase	WP_012560563.1
+SPY49_RS02825	SPY49_RS02825	bifunctional DnaQ family exonuclease/ATP-dependent helicase	WP_012560564.1
+SPY49_RS02830	SPY49_RS02830	pyridoxal phosphate-dependent aminotransferase	WP_009880662.1
+SPY49_RS02835	asnS	asparagine--tRNA ligase	WP_012560565.1
+SPY49_RS02840	rapZ	RNase adapter RapZ	WP_002985434.1
+SPY49_RS02845	SPY49_RS02845	YvcK family protein	WP_002985431.1
+SPY49_RS02850	whiA	DNA-binding protein WhiA	WP_002990485.1
+SPY49_RS02855	SPY49_RS02855	C69 family dipeptidase	WP_012560566.1
+SPY49_RS02860	SPY49_RS02860	zinc ABC transporter substrate-binding protein AdcA	WP_012560567.1
+SPY49_RS02865	SPY49_RS02865	GntR family transcriptional regulator	WP_002985313.1
+SPY49_RS02870	SPY49_RS02870	SIS domain-containing protein	WP_012560568.1
+SPY49_RS02875	SPY49_RS02875	type B 50S ribosomal protein L31	WP_002985307.1
+SPY49_RS02880	SPY49_RS02880	DHH family phosphoesterase	WP_010922100.1
+SPY49_RS02885	SPY49_RS02885	flavodoxin	WP_002985303.1
+SPY49_RS02890	SPY49_RS02890	chorismate mutase	WP_010922101.1
+SPY49_RS02895	SPY49_RS02895	chloride channel protein	WP_010922102.1
+SPY49_RS02900	rplS	50S ribosomal protein L19	WP_012560569.1
+SPY49_RS02905	SPY49_RS02905	hypothetical protein	
+SPY49_RS02910	SPY49_RS02910	HAD-IA family hydrolase	WP_012560570.1
+SPY49_RS02915	gyrB	DNA topoisomerase (ATP-hydrolyzing) subunit B	WP_002994058.1
+SPY49_RS02920	ezrA	septation ring formation regulator EzrA	WP_002990455.1
+SPY49_RS02925	SPY49_RS02925	YueI family protein	WP_002990451.1
+SPY49_RS02930	eno	transposase	WP_002985288.1
+SPY49_RS02940	SPY49_RS02940	helix-turn-helix domain-containing protein	WP_012560572.1
+SPY49_RS02945	SPY49_RS02945	IS3 family transposase	WP_052829939.1
+SPY49_RS02950	sagA	TOMM family cytolysin streptolysin S	WP_002985285.1
+SPY49_RS02955	sagB	streptolysin S biosynthesis dehydrogenase SagB	WP_002990438.1
+SPY49_RS02960	SPY49_RS02960	SagC family TOMM-type RiPP scaffolding protein	WP_012560574.1
+SPY49_RS02965	SPY49_RS02965	YcaO-like family protein	WP_002990434.1
+SPY49_RS02970	SPY49_RS02970	intramembrane glutamic endopeptidase SagE	WP_002985272.1
+SPY49_RS02975	SPY49_RS02975	SagF family protein	WP_012560575.1
+SPY49_RS02980	SPY49_RS02980	streptolysin S export ATP-binding protein SagG	WP_002990429.1
+SPY49_RS02985	SPY49_RS02985	SagH family ABC transporter permease subunit	WP_012560576.1
+SPY49_RS02990	SPY49_RS02990	ABC transporter permease	WP_012560577.1
+SPY49_RS02995	SPY49_RS02995	endonuclease/exonuclease/phosphatase family protein	WP_012560578.1
+SPY49_RS03000	SPY49_RS03000	QueT transporter family protein	WP_002985256.1
+SPY49_RS03005	ligA	NAD-dependent DNA ligase LigA	WP_012560579.1
+SPY49_RS03010	SPY49_RS03010	diacylglycerol kinase family lipid kinase	WP_010922116.1
+SPY49_RS03015	SPY49_RS03015	F0F1 ATP synthase subunit C	WP_002985249.1
+SPY49_RS03020	atpB	F0F1 ATP synthase subunit A	WP_002985244.1
+SPY49_RS03025	atpF	F0F1 ATP synthase subunit B	WP_012560580.1
+SPY49_RS03030	SPY49_RS03030	F0F1 ATP synthase subunit delta	WP_002990418.1
+SPY49_RS03035	atpA	F0F1 ATP synthase subunit alpha	WP_002985238.1
+SPY49_RS03040	SPY49_RS03040	F0F1 ATP synthase subunit gamma	WP_012560581.1
+SPY49_RS03045	atpD	F0F1 ATP synthase subunit beta	WP_012560582.1
+SPY49_RS03050	SPY49_RS03050	F0F1 ATP synthase subunit epsilon	WP_002985233.1
+SPY49_RS03055	SPY49_RS03055	DUF1146 family protein	WP_002994426.1
+SPY49_RS03060	murA	UDP-N-acetylglucosamine 1-carboxyvinyltransferase	WP_012560583.1
+SPY49_RS03065	SPY49_RS03065	DNA/RNA non-specific endonuclease	WP_011017613.1
+SPY49_RS03075	pheS	phenylalanine--tRNA ligase subunit alpha	WP_003057440.1
+SPY49_RS03080	pheT	phenylalanine--tRNA ligase subunit beta	WP_009880855.1
+SPY49_RS03085	SPY49_RS03085	OsmC family protein	WP_012560584.1
+SPY49_RS03090	SPY49_RS03090	YbgA family protein	WP_002990406.1
+SPY49_RS03095	SPY49_RS03095	FtsX-like permease family protein	WP_012560585.1
+SPY49_RS03100	SPY49_RS03100	ABC transporter ATP-binding protein	WP_011889019.1
+SPY49_RS03105	SPY49_RS03105	KPN_02809 family neutral zinc metallopeptidase	WP_012560586.1
+SPY49_RS03110	rexB	ATP-dependent nuclease subunit B	WP_012560587.1
+SPY49_RS03115	addA	helicase-exonuclease AddAB subunit AddA	WP_012560588.1
+SPY49_RS03120	SPY49_RS03120	transporter substrate-binding domain-containing protein	
+SPY49_RS03125	rpsU	30S ribosomal protein S21	WP_237699449.1
+SPY49_RS03130	mscL	large conductance mechanosensitive channel protein MscL	WP_002990299.1
+SPY49_RS03135	dnaG	DNA primase	WP_012560591.1
+SPY49_RS03140	rpoD	RNA polymerase sigma factor RpoD	WP_002985187.1
+SPY49_RS03145	SPY49_RS03145	metal-sulfur cluster assembly factor	WP_002990295.1
+SPY49_RS03150	rfbD	dTDP-4-dehydrorhamnose reductase	WP_012560592.1
+SPY49_RS03155	SPY49_RS03155	beta 1-4 rhamnosyltransferase Cps2T	WP_011528473.1
+SPY49_RS03160	SPY49_RS03160	glycosyltransferase family 2 protein	WP_009880522.1
+SPY49_RS03165	SPY49_RS03165	ABC transporter permease	WP_002985178.1
+SPY49_RS03170	SPY49_RS03170	ABC transporter ATP-binding protein	WP_012560593.1
+SPY49_RS03175	SPY49_RS03175	glycosyltransferase family 2 protein	WP_012560594.1
+SPY49_RS03180	SPY49_RS03180	rhamnan synthesis F family protein	WP_012560595.1
+SPY49_RS03185	SPY49_RS03185	LTA synthase family protein	WP_012560596.1
+SPY49_RS03190	SPY49_RS03190	glycosyltransferase family 2 protein	WP_002985169.1
+SPY49_RS03195	SPY49_RS03195	DUF2304 domain-containing protein	WP_002985167.1
+SPY49_RS03200	SPY49_RS03200	lipopolysaccharide biosynthesis protein	WP_012560597.1
+SPY49_RS03205	SPY49_RS03205	DUF2142 domain-containing protein	WP_012560598.1
+SPY49_RS03210	pepT	peptidase T	WP_009880411.1
+SPY49_RS03215	SPY49_RS03215	EbsA family protein	WP_009880410.1
+SPY49_RS09160	SPY49_RS09160	ferredoxin	WP_002985158.1
+SPY49_RS03220	SPY49_RS03220	SAG1386/EF1546 family surface-associated protein	WP_002990270.1
+SPY49_RS03225	cmk	(d)CMP kinase	WP_009880409.1
+SPY49_RS03230	infC	translation initiation factor IF-3	WP_002985152.1
+SPY49_RS03235	rpmI	50S ribosomal protein L35	WP_002985151.1
+SPY49_RS03240	rplT	50S ribosomal protein L20	WP_002985149.1
+SPY49_RS03245	SPY49_RS03245	LTA synthase family protein	WP_012560599.1
+SPY49_RS03250	SPY49_RS03250	class I SAM-dependent rRNA methyltransferase	WP_009880407.1
+SPY49_RS03255	aroD	type I 3-dehydroquinate dehydratase	WP_002985140.1
+SPY49_RS03260	aroC	chorismate synthase	WP_009880406.1
+SPY49_RS03265	SPY49_RS03265	YlbF/YmcA family competence regulator	WP_002990260.1
+SPY49_RS03270	gorA	glutathione-disulfide reductase	WP_012560600.1
+SPY49_RS03275	SPY49_RS03275	folylpolyglutamate synthase/dihydrofolate synthase family protein	WP_002990257.1
+SPY49_RS03280	SPY49_RS03280	DUF6556 family protein	WP_012560601.1
+SPY49_RS03285	SPY49_RS03285	cysteine desulfurase family protein	WP_012560602.1
+SPY49_RS03290	thiI	tRNA uracil 4-sulfurtransferase ThiI	WP_009881154.1
+SPY49_RS03295	SPY49_RS03295	CapA family protein	
+SPY49_RS03300	rplU	50S ribosomal protein L21	WP_002985116.1
+SPY49_RS03305	SPY49_RS03305	ribosomal-processing cysteine protease Prp	WP_002985112.1
+SPY49_RS03310	rpmA	50S ribosomal protein L27	WP_002985110.1
+SPY49_RS03315	SPY49_RS03315	LysR family transcriptional regulator	WP_002990246.1
+SPY49_RS03320	lspA	signal peptidase II	WP_012560604.1
+SPY49_RS03325	SPY49_RS03325	RluA family pseudouridine synthase	WP_012560605.1
+SPY49_RS03330	pyrR	bifunctional pyr operon transcriptional regulator/uracil phosphoribosyltransferase PyrR	WP_012560606.1
+SPY49_RS03335	SPY49_RS03335	uracil-xanthine permease family protein	WP_012560607.1
+SPY49_RS03340	SPY49_RS03340	aspartate carbamoyltransferase catalytic subunit	WP_004218947.1
+SPY49_RS03345	SPY49_RS03345	carbamoyl phosphate synthase small subunit	WP_002985087.1
+SPY49_RS03350	carB	carbamoyl-phosphate synthase large subunit	WP_012560608.1
+SPY49_RS03355	SPY49_RS03355	efflux RND transporter periplasmic adaptor subunit	WP_012560609.1
+SPY49_RS03360	SPY49_RS03360	ABC transporter ATP-binding protein	WP_012560610.1
+SPY49_RS03365	SPY49_RS03365	ABC transporter permease	WP_009880981.1
+SPY49_RS03370	SPY49_RS03370	glycerophosphodiester phosphodiesterase	WP_012560611.1
+SPY49_RS03375	rpsP	30S ribosomal protein S16	WP_002985074.1
+SPY49_RS03380	SPY49_RS03380	KH domain-containing protein	WP_002985072.1
+SPY49_RS03385	SPY49_RS03385	leucine-rich repeat adhesin HupY/LrrG	WP_009880596.1
+SPY49_RS03390	SPY49_RS03390	pyridoxamine 5'-phosphate oxidase family protein	WP_002985067.1
+SPY49_RS03395	SPY49_RS03395	cation diffusion facilitator family transporter	WP_009880597.1
+SPY49_RS03400	SPY49_RS03400	TetR/AcrR family transcriptional regulator	WP_012560612.1
+SPY49_RS03405	rimM	ribosome maturation factor RimM	WP_009880599.1
+SPY49_RS03410	trmD	tRNA (guanosine(37)-N1)-methyltransferase TrmD	WP_010922154.1
+SPY49_RS03415	SPY49_RS03415	NAD(P)/FAD-dependent oxidoreductase	WP_009881203.1
+SPY49_RS03420	SPY49_RS03420	PTS sugar transporter subunit IIC	WP_012560614.1
+SPY49_RS03425	SPY49_RS03425	2-dehydropantoate 2-reductase	WP_012560615.1
+SPY49_RS03430	SPY49_RS03430	DeoR/GlpR family DNA-binding transcription regulator	WP_012560616.1
+SPY49_RS03435	pfkB	1-phosphofructokinase	WP_009880926.1
+SPY49_RS03440	SPY49_RS03440	PTS fructose transporter subunit IIABC	WP_012560617.1
+SPY49_RS03445	SPY49_RS03445	glycoside hydrolase family 73 protein	WP_010922159.1
+SPY49_RS03450	SPY49_RS03450	IS3 family transposase	WP_012560618.1
+SPY49_RS03465	ideS	IgG-specific cysteine endopeptidase IdeS	WP_009880309.1
+SPY49_RS03470	SPY49_RS03470	nucleoside-diphosphate kinase	WP_044555220.1
+SPY49_RS03475	SPY49_RS03475	DUF1149 family protein	WP_002985011.1
+SPY49_RS03480	SPY49_RS03480	DegV family protein	WP_002990194.1
+SPY49_RS03485	SPY49_RS03485	CCA tRNA nucleotidyltransferase	
+SPY49_RS03490	SPY49_RS03490	ABC-F family ATP-binding cassette domain-containing protein	WP_009880306.1
+SPY49_RS09720	SPY49_RS09720	hypothetical protein	WP_079891384.1
+SPY49_RS03495	SPY49_RS03495	peptide deformylase	WP_009880305.1
+SPY49_RS03500	SPY49_RS03500	surface-anchored 5'-nucleotidase	WP_012560620.1
+SPY49_RS03505	SPY49_RS03505	GTP pyrophosphokinase	WP_002984988.1
+SPY49_RS03510	SPY49_RS03510	response regulator transcription factor	WP_002984985.1
+SPY49_RS03515	SPY49_RS03515	sensor histidine kinase	WP_010922165.1
+SPY49_RS03520	mvk	mevalonate kinase	WP_002984974.1
+SPY49_RS03525	mvaD	diphosphomevalonate decarboxylase	WP_009880302.1
+SPY49_RS03530	SPY49_RS03530	phosphomevalonate kinase	WP_009880301.1
+SPY49_RS03535	fni	type 2 isopentenyl-diphosphate Delta-isomerase	WP_009880300.1
+SPY49_RS03540	SPY49_RS03540	hydroxymethylglutaryl-CoA reductase	WP_009880299.1
+SPY49_RS03545	SPY49_RS03545	hydroxymethylglutaryl-CoA synthase	WP_009880298.1
+SPY49_RS03550	SPY49_RS03550	thymidylate synthase	WP_011017679.1
+SPY49_RS03555	SPY49_RS03555	dihydrofolate reductase	WP_002984955.1
+SPY49_RS09185	SPY49_RS09185	hypothetical protein	WP_012560621.1
+SPY49_RS03560	clpX	ATP-dependent Clp protease ATP-binding subunit ClpX	WP_009880296.1
+SPY49_RS03565	yihA	ribosome biogenesis GTP-binding protein YihA/YsxC	WP_002990160.1
+SPY49_RS03570	SPY49_RS03570	hypothetical protein	WP_002984942.1
+SPY49_RS03575	SPY49_RS03575	AAA family ATPase	WP_012560622.1
+SPY49_RS03580	rpiA	ribose-5-phosphate isomerase RpiA	WP_009881270.1
+SPY49_RS03585	SPY49_RS03585	phosphopentomutase	WP_012560623.1
+SPY49_RS03590	arsC	arsenate reductase (glutaredoxin)	WP_002990151.1
+SPY49_RS03595	SPY49_RS03595	purine-nucleoside phosphorylase	WP_009880955.1
+SPY49_RS03600	deoD	purine-nucleoside phosphorylase	WP_002990147.1
+SPY49_RS03605	SPY49_RS03605	Gbs1250 family HEPN protein	WP_002994010.1
+SPY49_RS03610	SPY49_RS03610	LysR family transcriptional regulator	WP_002984924.1
+SPY49_RS03615	SPY49_RS03615	hypothetical protein	WP_009880718.1
+SPY49_RS03620	pyrF	orotidine-5'-phosphate decarboxylase	WP_012560625.1
+SPY49_RS03625	pyrE	orotate phosphoribosyltransferase	WP_002990137.1
+SPY49_RS03630	SPY49_RS03630	amidase	WP_012560626.1
+SPY49_RS03635	SPY49_RS03635	transporter substrate-binding domain-containing protein	WP_012560627.1
+SPY49_RS03640	SPY49_RS03640	amino acid ABC transporter permease	WP_003061805.1
+SPY49_RS03645	SPY49_RS03645	uracil-DNA glycosylase	WP_009880722.1
+SPY49_RS03650	SPY49_RS03650	dihydroorotase	WP_011285490.1
+SPY49_RS03655	plsY	glycerol-3-phosphate 1-O-acyltransferase PlsY	WP_002984911.1
+SPY49_RS03660	parE	DNA topoisomerase IV subunit B	WP_012560628.1
+SPY49_RS03665	parC	DNA topoisomerase IV subunit A	WP_011888964.1
+SPY49_RS03670	SPY49_RS03670	branched-chain amino acid aminotransferase	WP_012560629.1
+SPY49_RS03675	SPY49_RS03675	DUF2969 domain-containing protein	WP_002984906.1
+SPY49_RS03680	SPY49_RS03680	hypothetical protein	
+SPY49_RS03685	SPY49_RS03685	hypothetical protein	
+SPY49_RS03690	rpsA	30S ribosomal protein S1	WP_012560630.1
+SPY49_RS03695	SPY49_RS03695	hypothetical protein	
+SPY49_RS03700	SPY49_RS03700	hypothetical protein	WP_012560631.1
+SPY49_RS03705	SPY49_RS03705	oxygen-dependent tRNA uridine(34) hydroxylase TrhO	WP_010922187.1
+SPY49_RS03710	SPY49_RS03710	glutathione S-transferase family protein	WP_012560632.1
+SPY49_RS03715	SPY49_RS03715	TDT family transporter	WP_012560633.1
+SPY49_RS09195	SPY49_RS09195	DUF3042 family protein	WP_002984898.1
+SPY49_RS03720	miaA	tRNA (adenosine(37)-N6)-dimethylallyltransferase MiaA	WP_012560634.1
+SPY49_RS03725	hflX	GTPase HflX	WP_012560635.1
+SPY49_RS03730	SPY49_RS03730	cystathionine beta-lyase	WP_002990114.1
+SPY49_RS03735	rnz	ribonuclease Z	WP_009881223.1
+SPY49_RS03740	SPY49_RS03740	SDR family oxidoreductase	
+SPY49_RS03745	recJ	single-stranded-DNA-specific exonuclease RecJ	WP_012560637.1
+SPY49_RS03750	SPY49_RS03750	adenine phosphoribosyltransferase	WP_002990109.1
+SPY49_RS03755	SPY49_RS03755	DnaD domain-containing protein	WP_002984890.1
+SPY49_RS03760	nth	endonuclease III	WP_009880671.1
+SPY49_RS03765	SPY49_RS03765	tRNA (adenine(22)-N(1))-methyltransferase	WP_002984888.1
+SPY49_RS03770	SPY49_RS03770	Nif3-like dinuclear metal center hexameric protein	WP_012560638.1
+SPY49_RS03775	SPY49_RS03775	NAD(P)/FAD-dependent oxidoreductase	WP_012560639.1
+SPY49_RS03780	rfbA	glucose-1-phosphate thymidylyltransferase RfbA	WP_009880991.1
+SPY49_RS03785	SPY49_RS03785	dTDP-4-dehydrorhamnose 3,5-epimerase family protein	WP_012560640.1
+SPY49_RS03790	rfbB	dTDP-glucose 4,6-dehydratase	WP_002984881.1
+SPY49_RS03795	SPY49_RS03795	tyrosine-type recombinase/integrase	WP_012560641.1
+SPY49_RS03800	SPY49_RS03800	DUF4177 domain-containing protein	WP_011285632.1
+SPY49_RS03805	SPY49_RS03805	ImmA/IrrE family metallo-endopeptidase	WP_011888747.1
+SPY49_RS03810	SPY49_RS03810	helix-turn-helix domain-containing protein	WP_011888951.1
+SPY49_RS09575	SPY49_RS09575	hypothetical protein	WP_011888950.1
+SPY49_RS03815	SPY49_RS03815	hypothetical protein	WP_012560642.1
+SPY49_RS03820	SPY49_RS03820	hypothetical protein	WP_001112862.1
+SPY49_RS03825	SPY49_RS03825	hypothetical protein	WP_012560643.1
+SPY49_RS09580	SPY49_RS09580	hypothetical protein	WP_011888947.1
+SPY49_RS03830	SPY49_RS03830	hypothetical protein	WP_012560644.1
+SPY49_RS03835	SPY49_RS03835	hypothetical protein	WP_012560645.1
+SPY49_RS03840	SPY49_RS03840	hypothetical protein	WP_002983407.1
+SPY49_RS03845	SPY49_RS03845	hypothetical protein	WP_002988708.1
+SPY49_RS03850	SPY49_RS03850	DUF2800 domain-containing protein	WP_012560646.1
+SPY49_RS03855	SPY49_RS03855	DUF2815 family protein	WP_086934854.1
+SPY49_RS03860	SPY49_RS03860	DNA polymerase	WP_011888941.1
+SPY49_RS03865	SPY49_RS03865	phage/plasmid primase, P4 family	WP_011888940.1
+SPY49_RS03870	SPY49_RS03870	VRR-NUC domain-containing protein	WP_012560647.1
+SPY49_RS03875	SPY49_RS03875	SNF2-related protein	WP_012560648.1
+SPY49_RS09585	SPY49_RS09585	hypothetical protein	WP_164972002.1
+SPY49_RS03880	SPY49_RS03880	hypothetical protein	WP_011054882.1
+SPY49_RS03885	SPY49_RS03885	DUF722 domain-containing protein	WP_011054881.1
+SPY49_RS03890	SPY49_RS03890	terminase small subunit	WP_044555320.1
+SPY49_RS03895	SPY49_RS03895	PBSX family phage terminase large subunit	WP_012560650.1
+SPY49_RS03900	SPY49_RS03900	phage portal protein	WP_012560651.1
+SPY49_RS03905	SPY49_RS03905	minor capsid protein	WP_044555223.1
+SPY49_RS03910	SPY49_RS03910	hypothetical protein	WP_011054876.1
+SPY49_RS03920	SPY49_RS03920	DUF4355 domain-containing protein	WP_011054874.1
+SPY49_RS03925	SPY49_RS03925	phage major capsid protein	WP_002983429.1
+SPY49_RS03930	SPY49_RS03930	phage head-tail connector protein	WP_012560654.1
+SPY49_RS03935	SPY49_RS03935	hypothetical protein	WP_011054872.1
+SPY49_RS03940	SPY49_RS03940	HK97-gp10 family putative phage morphogenesis protein	WP_011106640.1
+SPY49_RS03945	SPY49_RS03945	hypothetical protein	WP_011054870.1
+SPY49_RS03950	SPY49_RS03950	phage major tail protein, TP901-1 family	WP_011054869.1
+SPY49_RS03955	SPY49_RS03955	tail assembly chaperone	
+SPY49_RS03960	SPY49_RS03960	hypothetical protein	WP_011054867.1
+SPY49_RS03965	SPY49_RS03965	tape measure protein	WP_012560656.1
+SPY49_RS03970	SPY49_RS03970	phage tail family protein	WP_011054865.1
+SPY49_RS03975	SPY49_RS03975	phage tail protein	WP_011888928.1
+SPY49_RS09815	SPY49_RS09815	gp58-like family protein	WP_012560657.1
+SPY49_RS09595	SPY49_RS09595	hypothetical protein	WP_012560658.1
+SPY49_RS03985	SPY49_RS03985	DUF1366 domain-containing protein	WP_012560659.1
+SPY49_RS03990	SPY49_RS03990	phage holin family protein, TcdE/UtxA-related	WP_011184730.1
+SPY49_RS04000	SPY49_RS04000	CHAP domain-containing protein	WP_002993615.1
+SPY49_RS04005	SPY49_RS04005	hypothetical protein	WP_002993613.1
+SPY49_RS04010	speh	streptococcal pyrogenic exotoxin SpeH	WP_012560660.1
+SPY49_RS04015	SPY49_RS04015	NUDIX hydrolase	WP_002984880.1
+SPY49_RS04020	SPY49_RS04020	AI-2E family transporter	WP_012560661.1
+SPY49_RS04025	SPY49_RS04025	tetratricopeptide repeat protein	WP_002990000.1
+SPY49_RS04030	fbp54	Rqc2 family fibronectin-binding protein Fbp54	WP_002991968.1
+SPY49_RS04035	trpX	tryptophan ABC transporter substrate-binding protein	WP_012560662.1
+SPY49_RS04040	SPY49_RS04040	ABC transporter permease	WP_002989993.1
+SPY49_RS04045	SPY49_RS04045	ABC transporter ATP-binding protein	WP_009880825.1
+SPY49_RS04050	SPY49_RS04050	ribonuclease J	WP_009880824.1
+SPY49_RS04055	SPY49_RS04055	alpha/beta hydrolase	WP_012560664.1
+SPY49_RS04060	SPY49_RS04060	hypothetical protein	WP_009880822.1
+SPY49_RS04065	SPY49_RS04065	ABC-F family ATP-binding cassette domain-containing protein	WP_012560665.1
+SPY49_RS04070	SPY49_RS04070	thiamine pyrophosphate-dependent dehydrogenase E1 component subunit alpha	WP_023613204.1
+SPY49_RS04075	SPY49_RS04075	alpha-ketoacid dehydrogenase subunit beta	WP_002989981.1
+SPY49_RS04080	SPY49_RS04080	dihydrolipoamide acetyltransferase	WP_012560667.1
+SPY49_RS04090	lpdA	dihydrolipoyl dehydrogenase	WP_002989978.1
+SPY49_RS04095	hylA	hyaluronidase	WP_012560668.1
+SPY49_RS04100	SPY49_RS04100	lipoate--protein ligase	WP_012560669.1
+SPY49_RS04105	SPY49_RS04105	lipid II isoglutaminyl synthase subunit GatD	WP_002984860.1
+SPY49_RS04110	SPY49_RS04110	lipid II isoglutaminyl synthase subunit MurT	WP_012560670.1
+SPY49_RS04115	cdaA	diadenylate cyclase CdaA	WP_002989969.1
+SPY49_RS04120	SPY49_RS04120	CdaR family protein	WP_002984857.1
+SPY49_RS04125	glmM	phosphoglucosamine mutase	WP_044555230.1
+SPY49_RS04130	SPY49_RS04130	hypothetical protein	WP_009881053.1
+SPY49_RS04135	hemW	radical SAM family heme chaperone HemW	WP_038434060.1
+SPY49_RS04140	SPY49_RS04140	acyl-[acyl-carrier-protein] thioesterase	WP_004218785.1
+SPY49_RS04145	SPY49_RS04145	TIGR01457 family HAD-type hydrolase	WP_002984852.1
+SPY49_RS04150	SPY49_RS04150	TIGR01906 family membrane protein	WP_044555234.1
+SPY49_RS04155	cas9	type II CRISPR RNA-guided endonuclease Cas9	WP_012560673.1
+SPY49_RS04160	cas1	type II CRISPR-associated endonuclease Cas1	WP_012560674.1
+SPY49_RS04165	cas2	CRISPR-associated endonuclease Cas2	WP_002989951.1
+SPY49_RS04170	csn2	type II-A CRISPR-associated protein Csn2	WP_002989949.1
+SPY49_RS09505	SPY49_RS09505	nucleoside-diphosphate kinase	
+SPY49_RS04185	lepA	translation elongation factor 4	WP_012560676.1
+SPY49_RS04190	slc2	LPXTG-anchored collagen-like adhesin Scl2/SclB	WP_012560677.1
+SPY49_RS04195	msrB	peptide-methionine (R)-S-oxide reductase MsrB	WP_012560678.1
+SPY49_RS04200	SPY49_RS04200	YeiH family protein	WP_012560679.1
+SPY49_RS04205	SPY49_RS04205	PTS sugar transporter subunit IIA	WP_012560680.1
+SPY49_RS04210	SPY49_RS04210	PTS sugar transporter subunit IIB	WP_002984845.1
+SPY49_RS04215	SPY49_RS04215	PTS mannose/fructose/sorbose/N-acetylgalactosamine transporter subunit IIC	
+SPY49_RS04220	SPY49_RS04220	PTS system mannose/fructose/sorbose family transporter subunit IID	
+SPY49_RS04225	SPY49_RS04225	sensor histidine kinase	WP_012560683.1
+SPY49_RS04230	SPY49_RS04230	response regulator transcription factor	WP_002984836.1
+SPY49_RS04235	SPY49_RS04235	extracellular solute-binding protein	WP_012560684.1
+SPY49_RS04240	SPY49_RS04240	NAD-dependent succinate-semialdehyde dehydrogenase	WP_012560685.1
+SPY49_RS04245	uvrC	excinuclease ABC subunit UvrC	WP_002984829.1
+SPY49_RS04250	SPY49_RS04250	nitroreductase family protein	WP_002989923.1
+SPY49_RS04255	pepV	dipeptidase PepV	WP_012560686.1
+SPY49_RS04260	mnmE	tRNA uridine-5-carboxymethylaminomethyl(34) synthesis GTPase MnmE	WP_003053708.1
+SPY49_RS04270	rplJ	50S ribosomal protein L10	WP_002984821.1
+SPY49_RS04275	rplL	50S ribosomal protein L7/L12	
+SPY49_RS04280	pbp3	D-alanyl-D-alanine carboxypeptidase PBP3	WP_237699450.1
+SPY49_RS04285	SPY49_RS04285	polysaccharide deacetylase family protein	WP_012560690.1
+SPY49_RS04290	SPY49_RS04290	folylpolyglutamate synthase/dihydrofolate synthase family protein	WP_009880428.1
+SPY49_RS04295	folE	GTP cyclohydrolase I FolE	WP_012560691.1
+SPY49_RS04300	folP	dihydropteroate synthase	WP_009880426.1
+SPY49_RS04305	folB	dihydroneopterin aldolase	WP_002984761.1
+SPY49_RS04310	folK	2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase	WP_009880425.1
+SPY49_RS04315	murB	UDP-N-acetylmuramate dehydrogenase	WP_009880424.1
+SPY49_RS04320	SPY49_RS04320	ABC transporter ATP-binding protein	WP_002989863.1
+SPY49_RS04325	SPY49_RS04325	ABC transporter permease	WP_012560692.1
+SPY49_RS04330	SPY49_RS04330	ABC transporter permease	WP_012560693.1
+SPY49_RS04335	SPY49_RS04335	ABC transporter substrate-binding protein	WP_012560694.1
+SPY49_RS04340	SPY49_RS04340	response regulator	WP_009880423.1
+SPY49_RS04345	SPY49_RS04345	Spo0B domain-containing protein	WP_012560695.1
+SPY49_RS04350	SPY49_RS04350	2-hydroxycarboxylate transporter family protein	WP_012560696.1
+SPY49_RS04355	SPY49_RS04355	NAD(P)-dependent malic enzyme	WP_012560697.1
+SPY49_RS04360	SPY49_RS04360	zinc-dependent alcohol dehydrogenase family protein	WP_012560698.1
+SPY49_RS04365	aphA	acid phosphatase AphA	WP_002984720.1
+SPY49_RS04370	SPY49_RS04370	chloride channel protein	WP_012560699.1
+SPY49_RS04375	SPY49_RS04375	SGNH/GDSL hydrolase family protein	WP_002984715.1
+SPY49_RS04380	SPY49_RS04380	AI-2E family transporter	WP_079891389.1
+SPY49_RS04385	radC	RadC family protein	WP_002984709.1
+SPY49_RS04390	SPY49_RS04390	gamma-glutamyl-gamma-aminobutyrate hydrolase family protein	WP_009880648.1
+SPY49_RS04395	SPY49_RS04395	redox-sensing transcriptional repressor Rex	WP_002984705.1
+SPY49_RS04400	SPY49_RS04400	DUF1831 domain-containing protein	WP_002989831.1
+SPY49_RS04405	SPY49_RS04405	cysteine desulfurase family protein	WP_002989829.1
+SPY49_RS04410	SPY49_RS04410	ribose-phosphate diphosphokinase	WP_002989827.1
+SPY49_RS04415	SPY49_RS04415	CYTH domain-containing protein	WP_012560701.1
+SPY49_RS04420	SPY49_RS04420	GTP diphosphokinase	WP_002984696.1
+SPY49_RS04425	SPY49_RS04425	NAD kinase	WP_002993124.1
+SPY49_RS04430	SPY49_RS04430	RluA family pseudouridine synthase	WP_002989820.1
+SPY49_RS04435	pta	phosphate acetyltransferase	WP_002989818.1
+SPY49_RS04440	SPY49_RS04440	SDR family NAD(P)-dependent oxidoreductase	WP_002989816.1
+SPY49_RS04445	SPY49_RS04445	hypothetical protein	WP_012560702.1
+SPY49_RS04450	SPY49_RS04450	ABC transporter ATP-binding protein	WP_009881039.1
+SPY49_RS04455	SPY49_RS04455	ABC transporter permease/substrate-binding protein	WP_009881040.1
+SPY49_RS04460	guaC	GMP reductase	WP_012560703.1
+SPY49_RS04465	SPY49_RS04465	xanthine phosphoribosyltransferase	WP_012560705.1
+SPY49_RS04470	SPY49_RS04470	nucleobase:cation symporter-2 family protein	WP_012560706.1
+SPY49_RS04475	SPY49_RS04475	FAD:protein FMN transferase	WP_012560707.1
+SPY49_RS04480	SPY49_RS04480	4-oxalocrotonate tautomerase	WP_002984671.1
+SPY49_RS04485	SPY49_RS04485	thymidine kinase	WP_002994966.1
+SPY49_RS04490	prfA	peptide chain release factor 1	WP_002994969.1
+SPY49_RS04495	prmC	peptide chain release factor N(5)-glutamine methyltransferase	WP_002989798.1
+SPY49_RS04500	SPY49_RS04500	L-threonylcarbamoyladenylate synthase	WP_009880459.1
+SPY49_RS04505	SPY49_RS04505	GNAT family N-acetyltransferase	WP_009880458.1
+SPY49_RS04510	SPY49_RS04510	serine hydroxymethyltransferase	WP_012560708.1
+SPY49_RS04515	SPY49_RS04515	nucleoid-associated protein	WP_002989793.1
+SPY49_RS04520	SPY49_RS04520	lysozyme family protein	WP_009880456.1
+SPY49_RS04525	SPY49_RS04525	ABC transporter ATP-binding protein	WP_009880455.1
+SPY49_RS04530	SPY49_RS04530	ABC transporter ATP-binding protein	WP_009880454.1
+SPY49_RS04535	SPY49_RS04535	H2O-forming NADH oxidase	WP_012560709.1
+SPY49_RS04540	SPY49_RS04540	L-lactate dehydrogenase	WP_002984645.1
+SPY49_RS04545	gyrA	DNA gyrase subunit A	WP_012560710.1
+SPY49_RS04550	SPY49_RS04550	class A sortase	WP_012560711.1
+SPY49_RS04555	SPY49_RS04555	SMU1112c/YaeR family gloxylase I-like metalloprotein	WP_011017766.1
+SPY49_RS04560	SPY49_RS04560	hypothetical protein	
+SPY49_RS04565	SPY49_RS04565	diacylglycerol/lipid kinase family protein	WP_012560713.1
+SPY49_RS04570	SPY49_RS04570	hemolysin III family protein	
+SPY49_RS04575	SPY49_RS04575	DUF1836 domain-containing protein	WP_002984627.1
+SPY49_RS04580	ylqF	ribosome biogenesis GTPase YlqF	WP_002984625.1
+SPY49_RS04585	SPY49_RS04585	ribonuclease HII	WP_011888871.1
+SPY49_RS04590	dprA	DNA-processing protein DprA	WP_012560715.1
+SPY49_RS04595	topA	type I DNA topoisomerase	WP_009880713.1
+SPY49_RS09510	SPY49_RS09510	PTS sugar transporter subunit IIC	
+SPY49_RS04610	SPY49_RS04610	D-lactate dehydrogenase	WP_009880715.1
+SPY49_RS04615	SPY49_RS04615	SatD family protein	WP_002989760.1
+SPY49_RS04620	SPY49_RS04620	DUF3307 domain-containing protein	WP_009880716.1
+SPY49_RS04625	trmFO	methylenetetrahydrofolate--tRNA-(uracil(54)-C(5))-methyltransferase (FADH(2)-oxidizing) TrmFO	WP_012560716.1
+SPY49_RS04630	SPY49_RS04630	pyruvate carboxylase subunit B	WP_011284801.1
+SPY49_RS04635	SPY49_RS04635	membrane protein	WP_009881173.1
+SPY49_RS04640	SPY49_RS04640	biotin/lipoyl-containing protein	WP_009881174.1
+SPY49_RS04645	SPY49_RS04645	sodium ion-translocating decarboxylase subunit beta	WP_003061553.1
+SPY49_RS04650	citG	triphosphoribosyl-dephospho-CoA synthase CitG	WP_012560718.1
+SPY49_RS04655	SPY49_RS04655	GntR family transcriptional regulator	WP_012560719.1
+SPY49_RS04660	SPY49_RS04660	CitMHS family transporter	WP_044555326.1
+SPY49_RS04665	SPY49_RS04665	hypothetical protein	WP_011017780.1
+SPY49_RS04670	SPY49_RS04670	acetyl-CoA carboxylase biotin carboxyl carrier protein subunit	
+SPY49_RS04675	SPY49_RS04675	sodium ion-translocating decarboxylase subunit beta	WP_012560721.1
+SPY49_RS09820	SPY49_RS09820	OadG-related small transporter subunit	WP_003050685.1
+SPY49_RS04685	citD	citrate lyase acyl carrier protein	WP_010922328.1
+SPY49_RS04690	citE	citrate (pro-3S)-lyase subunit beta	WP_012560722.1
+SPY49_RS04695	citF	citrate lyase subunit alpha	WP_012560723.1
+SPY49_RS04700	citX	citrate lyase holo-[acyl-carrier protein] synthase	WP_044555239.1
+SPY49_RS04705	SPY49_RS04705	oxaloacetate decarboxylase subunit alpha	WP_012560725.1
+SPY49_RS04710	citC	[citrate (pro-3S)-lyase] ligase	WP_012560726.1
+SPY49_RS04715	SPY49_RS04715	PASTA domain-containing protein	
+SPY49_RS04720	xerS	tyrosine recombinase XerS	WP_012560728.1
+SPY49_RS04725	SPY49_RS04725	XRE family transcriptional regulator	WP_002993300.1
+SPY49_RS04730	ffh	signal recognition particle protein	WP_012560729.1
+SPY49_RS04735	SPY49_RS04735	putative DNA-binding protein	WP_002989745.1
+SPY49_RS04740	SPY49_RS04740	GntR family transcriptional regulator	WP_012560730.1
+SPY49_RS04745	SPY49_RS04745	hypothetical protein	
+SPY49_RS04750	guaA	glutamine-hydrolyzing GMP synthase	WP_009880616.1
+SPY49_RS04755	SPY49_RS04755	peptidoglycan bridge formation glycyltransferase FemA/FemB family protein	WP_012560732.1
+SPY49_RS04760	SPY49_RS04760	ABC-F family ATP-binding cassette domain-containing protein	WP_011017795.1
+SPY49_RS04765	SPY49_RS04765	ECF transporter S component	WP_012560733.1
+SPY49_RS04770	SPY49_RS04770	pyridoxamine kinase	WP_002992577.1
+SPY49_RS04775	SPY49_RS04775	aminotransferase-like domain-containing protein	WP_011054517.1
+SPY49_RS04780	SPY49_RS04780	ATP cone domain-containing protein	WP_002989726.1
+SPY49_RS04785	cls	cardiolipin synthase	WP_009880440.1
+SPY49_RS04790	SPY49_RS04790	formate--tetrahydrofolate ligase	WP_012560734.1
+SPY49_RS04795	SPY49_RS04795	lipoate--protein ligase	WP_009880442.1
+SPY49_RS04800	SPY49_RS04800	SIR2 family NAD-dependent protein deacylase	WP_009880443.1
+SPY49_RS04805	SPY49_RS04805	protein-ADP-ribose hydrolase	WP_009880444.1
+SPY49_RS04810	SPY49_RS04810	glycine cleavage system H family protein	WP_002984553.1
+SPY49_RS04815	SPY49_RS04815	LLM class flavin-dependent oxidoreductase	WP_009880445.1
+SPY49_RS04820	SPY49_RS04820	NADH-dependent flavin oxidoreductase	WP_012560735.1
+SPY49_RS04825	SPY49_RS04825	lipoate--protein ligase family protein	WP_002989712.1
+SPY49_RS04830	coaB	phosphopantothenate--cysteine ligase	WP_002989710.1
+SPY49_RS04835	coaC	phosphopantothenoylcysteine decarboxylase	WP_002984544.1
+SPY49_RS04840	SPY49_RS04840	ECF transporter S component	WP_012560737.1
+SPY49_RS04845	SPY49_RS04845	phospho-sugar mutase	WP_012560738.1
+SPY49_RS04850	SPY49_RS04850	ABC transporter permease	WP_002989705.1
+SPY49_RS04855	SPY49_RS04855	ABC transporter permease	WP_012560739.1
+SPY49_RS04860	SPY49_RS04860	ABC transporter ATP-binding protein	WP_012560740.1
+SPY49_RS04865	SPY49_RS04865	BMP family lipoprotein	WP_012560741.1
+SPY49_RS04870	SPY49_RS04870	cytidine deaminase	WP_002984531.1
+SPY49_RS04875	SPY49_RS04875	class I SAM-dependent methyltransferase	WP_002984528.1
+SPY49_RS04880	coaA	type I pantothenate kinase	WP_012560742.1
+SPY49_RS04885	rpsT	30S ribosomal protein S20	WP_009881183.1
+SPY49_RS04890	SPY49_RS04890	sensor histidine kinase	WP_012560743.1
+SPY49_RS04895	SPY49_RS04895	response regulator transcription factor	WP_002984519.1
+SPY49_RS04900	SPY49_RS04900	M1 family metallopeptidase	WP_012560744.1
+SPY49_RS04905	phoU	phosphate signaling complex protein PhoU	WP_012560745.1
+SPY49_RS04910	pstB	phosphate ABC transporter ATP-binding protein PstB	WP_002993892.1
+SPY49_RS04915	pstB	phosphate ABC transporter ATP-binding protein PstB	WP_002984509.1
+SPY49_RS04920	pstA	phosphate ABC transporter permease PstA	WP_002989688.1
+SPY49_RS04925	pstC	phosphate ABC transporter permease subunit PstC	WP_009880780.1
+SPY49_RS04930	SPY49_RS04930	phosphate ABC transporter substrate-binding protein PstS family protein	WP_002993896.1
+SPY49_RS04935	SPY49_RS04935	RsmF rRNA methyltransferase first C-terminal domain-containing protein	WP_012560746.1
+SPY49_RS04940	SPY49_RS04940	inositol monophosphatase family protein	WP_002984499.1
+SPY49_RS04945	SPY49_RS04945	UPF0223 family protein	WP_002984497.1
+SPY49_RS04950	SPY49_RS04950	Spx/MgsR family RNA polymerase-binding regulatory protein	WP_010922362.1
+SPY49_RS04955	SPY49_RS04955	bifunctional riboflavin kinase/FAD synthetase	WP_012560747.1
+SPY49_RS04960	truB	tRNA pseudouridine(55) synthase TruB	WP_012560748.1
+SPY49_RS04965	SPY49_RS04965	DUF2130 domain-containing protein	WP_009880635.1
+SPY49_RS04970	SPY49_RS04970	aromatic acid exporter family protein	WP_002989673.1
+SPY49_RS04975	SPY49_RS04975	restriction endonuclease subunit S domain-containing protein	WP_002993908.1
+SPY49_RS04980	SPY49_RS04980	FtsX-like permease family protein	WP_012560749.1
+SPY49_RS04985	SPY49_RS04985	ABC transporter ATP-binding protein	WP_002989664.1
+SPY49_RS04990	SPY49_RS04990	TetR/AcrR family transcriptional regulator	WP_012560750.1
+SPY49_RS04995	SPY49_RS04995	GntR family transcriptional regulator	WP_012560751.1
+SPY49_RS05000	SPY49_RS05000	Asp23/Gls24 family envelope stress response protein	WP_002994467.1
+SPY49_RS05005	SPY49_RS05005	CsbD family protein	WP_002984476.1
+SPY49_RS05010	SPY49_RS05010	Asp23/Gls24 family envelope stress response protein	WP_012560752.1
+SPY49_RS05015	SPY49_RS05015	DUF2273 domain-containing protein	WP_002984473.1
+SPY49_RS05020	amaP	alkaline shock response membrane anchor protein AmaP	WP_002984470.1
+SPY49_RS05025	SPY49_RS05025	GlsB/YeaQ/YmgE family stress response membrane protein	WP_002984469.1
+SPY49_RS05030	pcrA	DNA helicase PcrA	WP_012560754.1
+SPY49_RS05035	SPY49_RS05035	alanine/glycine:cation symporter family protein	WP_012560755.1
+SPY49_RS05040	SPY49_RS05040	cation diffusion facilitator family transporter	WP_012560756.1
+SPY49_RS05045	cfa	CAMP factor pore-forming toxin Cfa	WP_012560757.1
+SPY49_RS05050	SPY49_RS05050	amino acid ABC transporter substrate-binding protein	WP_002992413.1
+SPY49_RS05055	SPY49_RS05055	amino acid ABC transporter ATP-binding protein	WP_002992415.1
+SPY49_RS05060	SPY49_RS05060	amino acid ABC transporter permease	WP_002992417.1
+SPY49_RS05065	SPY49_RS05065	zinc ribbon domain-containing protein YjdM	WP_002989626.1
+SPY49_RS05070	glmS	glutamine--fructose-6-phosphate transaminase (isomerizing)	WP_011284834.1
+SPY49_RS05075	lepB	signal peptidase I	WP_002984449.1
+SPY49_RS05080	pyk	pyruvate kinase	WP_002984447.1
+SPY49_RS05085	pfkA	6-phosphofructokinase	WP_002984444.1
+SPY49_RS05090	SPY49_RS05090	DNA polymerase III subunit alpha	WP_012560758.1
+SPY49_RS05095	SPY49_RS05095	GntR family transcriptional regulator	WP_002989617.1
+SPY49_RS05100	SPY49_RS05100	ABC transporter ATP-binding protein	WP_002984437.1
+SPY49_RS05105	SPY49_RS05105	hypothetical protein	WP_002984433.1
+SPY49_RS05110	SPY49_RS05110	TVP38/TMEM64 family protein	WP_012560759.1
+SPY49_RS09030	ssrA	hypothetical protein	
+SPY49_RS05115	SPY49_RS05115	DUF3862 domain-containing protein	WP_002989605.1
+SPY49_RS05120	glgP	glycogen/starch/alpha-glucan family phosphorylase	WP_012560760.1
+SPY49_RS05125	malQ	4-alpha-glucanotransferase	WP_002992582.1
+SPY49_RS05130	SPY49_RS05130	LacI family DNA-binding transcriptional regulator	WP_012560761.1
+SPY49_RS05135	SPY49_RS05135	extracellular solute-binding protein	WP_012560762.1
+SPY49_RS05140	SPY49_RS05140	carbohydrate ABC transporter permease	WP_010922383.1
+SPY49_RS05145	SPY49_RS05145	sugar ABC transporter permease	WP_012560763.1
+SPY49_RS05150	SPY49_RS05150	transposase	WP_009880553.1
+SPY49_RS05160	SPY49_RS05160	alpha/beta hydrolase	WP_009880554.1
+SPY49_RS05165	dltD	D-alanyl-lipoteichoic acid biosynthesis protein DltD	WP_009880555.1
+SPY49_RS05170	dltC	D-alanine--poly(phosphoribitol) ligase subunit DltC	WP_002984216.1
+SPY49_RS05175	dltB	D-alanyl-lipoteichoic acid biosynthesis protein DltB	WP_012560765.1
+SPY49_RS05180	dltA	D-alanine--poly(phosphoribitol) ligase subunit DltA	WP_012560766.1
+SPY49_RS05185	SPY49_RS05185	teichoic acid D-Ala incorporation-associated protein DltX	WP_002984200.1
+SPY49_RS05190	uvrB	excinuclease ABC subunit UvrB	WP_002984194.1
+SPY49_RS05195	SPY49_RS05195	ABC transporter substrate-binding protein/permease	WP_012560767.1
+SPY49_RS05200	SPY49_RS05200	amino acid ABC transporter ATP-binding protein	WP_012560768.1
+SPY49_RS09600	SPY49_RS09600	hypothetical protein	WP_002989558.1
+SPY49_RS05205	SPY49_RS05205	PTS sugar transporter subunit IIC	WP_012560769.1
+SPY49_RS05210	SPY49_RS05210	DUF3284 domain-containing protein	WP_003060495.1
+SPY49_RS05215	SPY49_RS05215	PTS sugar transporter subunit IIA	WP_002989549.1
+SPY49_RS05220	SPY49_RS05220	PTS sugar transporter subunit IIB	WP_002984171.1
+SPY49_RS05225	SPY49_RS05225	BglG family transcription antiterminator	WP_012560770.1
+SPY49_RS05230	SPY49_RS05230	DUF871 domain-containing protein	WP_009880849.1
+SPY49_RS05235	SPY49_RS05235	6-phospho-beta-glucosidase GmuD	WP_012560771.1
+SPY49_RS05240	pnuC	nicotinamide riboside transporter PnuC	WP_011054615.1
+SPY49_RS09605	SPY49_RS09605	hypothetical protein	WP_002984154.1
+SPY49_RS05250	obgE	GTPase ObgE	WP_012560772.1
+SPY49_RS09265	SPY49_RS09265	IS3 family transposase	WP_002984145.1
+SPY49_RS09270	SPY49_RS09270	DUF4044 domain-containing protein	WP_002984145.1
+SPY49_RS05270	SPY49_RS05270	IS3 family transposase	
+SPY49_RS05275	nadC	carboxylating nicotinate-nucleotide diphosphorylase	WP_002992869.1
+SPY49_RS05280	SPY49_RS05280	SLC13 family permease	WP_012560777.1
+SPY49_RS09735	SPY49_RS09735	IS3 family transposase	
+SPY49_RS05300	SPY49_RS05300	pseudouridine synthase	WP_012560779.1
+SPY49_RS05305	SPY49_RS05305	thioesterase family protein	WP_002984124.1
+SPY49_RS05310	SPY49_RS05310	MFS transporter	WP_012560780.1
+SPY49_RS05315	SPY49_RS05315	DUF1846 domain-containing protein	
+SPY49_RS05320	SPY49_RS05320	PaaI family thioesterase	WP_002984115.1
+SPY49_RS05325	SPY49_RS05325	nucleoside phosphorylase	
+SPY49_RS05330	rlmD	23S rRNA (uracil(1939)-C(5))-methyltransferase RlmD	WP_032464422.1
+SPY49_RS05335	SPY49_RS05335	LCP family protein	WP_012560782.1
+SPY49_RS05340	SPY49_RS05340	shikimate kinase	WP_009880588.1
+SPY49_RS05345	aroA	3-phosphoshikimate 1-carboxyvinyltransferase	WP_009880589.1
+SPY49_RS05350	SPY49_RS05350	YihY/virulence factor BrkB family protein	WP_002984102.1
+SPY49_RS05355	SPY49_RS05355	methionyl aminopeptidase	WP_002984100.1
+SPY49_RS05360	spxR	CBS-HotDog domain-containing transcription factor SpxR	WP_002989302.1
+SPY49_RS05365	SPY49_RS05365	GNAT family N-acetyltransferase	WP_002984095.1
+SPY49_RS05370	SPY49_RS05370	LPXTG cell wall anchor domain-containing protein	
+SPY49_RS05375	SPY49_RS05375	UDP-N-acetylglucosamine 1-carboxyvinyltransferase	WP_002989295.1
+SPY49_RS05380	metK	methionine adenosyltransferase	WP_002989292.1
+SPY49_RS05385	SPY49_RS05385	leucine-rich repeat domain-containing protein	WP_009880763.1
+SPY49_RS05390	birA	bifunctional biotin--[acetyl-CoA-carboxylase] ligase/biotin operon repressor BirA	
+SPY49_RS09285	SPY49_RS09285	DUF3272 family protein	WP_003061767.1
+SPY49_RS05395	dnaX	DNA polymerase III subunit gamma/tau	WP_011184646.1
+SPY49_RS05400	SPY49_RS05400	free L-methionine (R)-S-oxide reductase MsrC	WP_009881127.1
+SPY49_RS05405	SPY49_RS05405	PrsW family intramembrane metalloprotease	
+SPY49_RS05410	SPY49_RS05410	DUF1294 domain-containing protein	
+SPY49_RS05415	udk	uridine kinase	WP_002984060.1
+SPY49_RS05420	SPY49_RS05420	DEAD/DEAH box helicase	WP_009881048.1
+SPY49_RS05425	SPY49_RS05425	polysaccharide deacetylase family protein	WP_012560787.1
+SPY49_RS05430	SPY49_RS05430	NADP-dependent glyceraldehyde-3-phosphate dehydrogenase	
+SPY49_RS05435	ptsP	phosphoenolpyruvate--protein phosphotransferase	WP_002984033.1
+SPY49_RS05440	SPY49_RS05440	phosphocarrier protein HPr	WP_012560789.1
+SPY49_RS05445	SPY49_RS05445	redoxin NrdH	WP_002989242.1
+SPY49_RS05450	nrdE	class 1b ribonucleoside-diphosphate reductase subunit alpha	WP_012560790.1
+SPY49_RS05455	nrdF	class 1b ribonucleoside-diphosphate reductase subunit beta	WP_009880539.1
+SPY49_RS05460	SPY49_RS05460	chloride channel protein	WP_237699444.1
+SPY49_RS09525	SPY49_RS09525	IS3 family transposase	
+SPY49_RS05485	SPY49_RS05485	CPBP family intramembrane glutamic endopeptidase	WP_002995750.1
+SPY49_RS05490	SPY49_RS05490	DUF3169 family protein	WP_002995753.1
+SPY49_RS05495	SPY49_RS05495	helix-turn-helix transcriptional regulator	WP_002989220.1
+SPY49_RS05500	alaS	alanine--tRNA ligase	WP_012560795.1
+SPY49_RS05505	prsA	peptidylprolyl isomerase PrsA	WP_002984003.1
+SPY49_RS05510	SPY49_RS05510	O-methyltransferase	WP_012560796.1
+SPY49_RS05515	SPY49_RS05515	L-lactate MFS transporter	WP_002995765.1
+SPY49_RS05520	pepF	oligoendopeptidase F	WP_009880654.1
+SPY49_RS05525	SPY49_RS05525	competence protein CoiA	WP_009880653.1
+SPY49_RS05530	SPY49_RS05530	pseudouridine synthase	WP_009880652.1
+SPY49_RS05535	nagB	glucosamine-6-phosphate deaminase	WP_012560797.1
+SPY49_RS05540	queA	tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA	WP_012560798.1
+SPY49_RS05545	SPY49_RS05545	DUF3114 domain-containing protein	WP_012560799.1
+SPY49_RS05550	SPY49_RS05550	serine hydrolase	WP_012560800.1
+SPY49_RS05555	SPY49_RS05555	serine hydrolase	WP_009881160.1
+SPY49_RS05560	SPY49_RS05560	hypothetical protein	WP_012560801.1
+SPY49_RS05565	sodA	superoxide dismutase SodA	WP_012560802.1
+SPY49_RS05570	holA	DNA polymerase III subunit delta	WP_011054659.1
+SPY49_RS05575	SPY49_RS05575	DNA internalization-related competence protein ComEC/Rec2	WP_009880877.1
+SPY49_RS05580	SPY49_RS05580	ComEA family DNA-binding protein	WP_012560803.1
+SPY49_RS05585	SPY49_RS05585	lysophospholipid acyltransferase family protein	WP_012560804.1
+SPY49_RS05590	SPY49_RS05590	tRNA1(Val) (adenine(37)-N6)-methyltransferase	WP_009881208.1
+SPY49_RS05595	SPY49_RS05595	GIY-YIG nuclease family protein	WP_002989164.1
+SPY49_RS05600	SPY49_RS05600	KUP/HAK/KT family potassium transporter	WP_012560805.1
+SPY49_RS05605	SPY49_RS05605	degradosome RNA helicase CshA	WP_012560806.1
+SPY49_RS05610	SPY49_RS05610	peptide chain release factor 3	WP_012560807.1
+SPY49_RS05615	SPY49_RS05615	YwaF family protein	WP_002983946.1
+SPY49_RS05620	SPY49_RS05620	UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase	WP_012560808.1
+SPY49_RS05625	SPY49_RS05625	D-alanine--D-alanine ligase	WP_002989146.1
+SPY49_RS05630	recR	recombination mediator RecR	WP_002983939.1
+SPY49_RS05640	SPY49_RS05640	formate/nitrite transporter family protein	WP_012560810.1
+SPY49_RS05645	SPY49_RS05645	hypothetical protein	WP_002989140.1
+SPY49_RS05650	SPY49_RS05650	transcription repressor NadR	WP_012560811.1
+SPY49_RS05655	SPY49_RS05655	phosphoglycerate mutase	WP_002983928.1
+SPY49_RS05660	SPY49_RS05660	dihydroorotate oxidase	
+SPY49_RS05665	SPY49_RS05665	heavy metal translocating P-type ATPase	WP_012560813.1
+SPY49_RS05670	SPY49_RS05670	non-specific DNA-binding protein Hbs	WP_002983920.1
+SPY49_RS05675	SPY49_RS05675	YpmS family protein	WP_012560814.1
+SPY49_RS05680	SPY49_RS05680	SGNH/GDSL hydrolase family protein	WP_002992620.1
+SPY49_RS05685	SPY49_RS05685	fatty acid kinase binding subunit FakB	WP_002983913.1
+SPY49_RS05690	SPY49_RS05690	LPXTG cell wall anchor domain-containing protein	WP_012560815.1
+SPY49_RS05695	recN	DNA repair protein RecN	WP_012560816.1
+SPY49_RS05700	SPY49_RS05700	arginine repressor	WP_002983907.1
+SPY49_RS05705	SPY49_RS05705	TlyA family RNA methyltransferase	WP_009880629.1
+SPY49_RS05710	SPY49_RS05710	polyprenyl synthetase family protein	
+SPY49_RS05715	SPY49_RS05715	exodeoxyribonuclease VII small subunit	WP_002983901.1
+SPY49_RS05720	xseA	exodeoxyribonuclease VII large subunit	WP_002989115.1
+SPY49_RS05725	SPY49_RS05725	bifunctional methylenetetrahydrofolate dehydrogenase/methenyltetrahydrofolate cyclohydrolase	WP_002989114.1
+SPY49_RS05730	SPY49_RS05730	phospho-sugar mutase	WP_012560818.1
+SPY49_RS05735	SPY49_RS05735	cryptochrome/photolyase family protein	WP_012560819.1
+SPY49_RS05740	SPY49_RS05740	amino acid ABC transporter ATP-binding protein	WP_009880900.1
+SPY49_RS05745	SPY49_RS05745	amino acid ABC transporter permease	WP_002983887.1
+SPY49_RS05750	SPY49_RS05750	YkuJ family protein	WP_002983885.1
+SPY49_RS05755	SPY49_RS05755	ATP-dependent Clp protease ATP-binding subunit	WP_012560820.1
+SPY49_RS05760	SPY49_RS05760	NUDIX hydrolase	WP_002989103.1
+SPY49_RS05765	SPY49_RS05765	DUF1827 family protein	WP_002983878.1
+SPY49_RS05770	ileS	isoleucine--tRNA ligase	WP_044555256.1
+SPY49_RS05775	SPY49_RS05775	DivIVA domain-containing protein	WP_002989099.1
+SPY49_RS05780	SPY49_RS05780	YlmH family RNA-binding protein	WP_012560822.1
+SPY49_RS05785	SPY49_RS05785	YggT family protein	WP_002983869.1
+SPY49_RS05790	SPY49_RS05790	cell division protein SepF	WP_002995878.1
+SPY49_RS05795	SPY49_RS05795	YggS family pyridoxal phosphate-dependent enzyme	WP_002983865.1
+SPY49_RS05800	ftsZ	cell division protein FtsZ	WP_012560823.1
+SPY49_RS05805	ftsA	cell division protein FtsA	WP_002983860.1
+SPY49_RS05810	SPY49_RS05810	cell division protein FtsQ/DivIB	WP_009880396.1
+SPY49_RS05815	SPY49_RS05815	UDP-N-acetylglucosamine--N-acetylmuramyl-(pentapeptide) pyrophosphoryl-undecaprenol N-acetylglucosamine transferase	WP_009880397.1
+SPY49_RS05820	murD	UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase	WP_011284958.1
+SPY49_RS05825	SPY49_RS05825	DUF3165 family protein	WP_002995892.1
+SPY49_RS05830	typA	translational GTPase TypA	WP_002983847.1
+SPY49_RS05835	SPY49_RS05835	rhodanese-like domain-containing protein	WP_002995894.1
+SPY49_RS05840	SPY49_RS05840	ROK family glucokinase	WP_009880399.1
+SPY49_RS05845	SPY49_RS05845	YqgQ family protein	WP_002983840.1
+SPY49_RS05850	SPY49_RS05850	Dps family protein	WP_002983837.1
+SPY49_RS05855	SPY49_RS05855	A24 family peptidase	WP_002983834.1
+SPY49_RS05860	rlmN	dual-specificity RNA methyltransferase RlmN	WP_002992788.1
+SPY49_RS05865	SPY49_RS05865	YutD family protein	WP_002992791.1
+SPY49_RS05870	SPY49_RS05870	LacI family DNA-binding transcriptional regulator	WP_002994809.1
+SPY49_RS05875	SPY49_RS05875	SepM family pheromone-processing serine protease	WP_012560824.1
+SPY49_RS05880	coaD	pantetheine-phosphate adenylyltransferase	WP_002983821.1
+SPY49_RS05885	rsmD	16S rRNA (guanine(966)-N(2))-methyltransferase RsmD	WP_002983819.1
+SPY49_RS05890	asnA	aspartate--ammonia ligase	WP_012560825.1
+SPY49_RS05895	arcC	carbamate kinase	WP_009880962.1
+SPY49_RS05900	SPY49_RS05900	dipeptidase	WP_009880963.1
+SPY49_RS05905	SPY49_RS05905	YfcC family protein	
+SPY49_RS05910	argF	ornithine carbamoyltransferase	WP_002983808.1
+SPY49_RS05915	SPY49_RS05915	GNAT family N-acetyltransferase	WP_009881066.1
+SPY49_RS05920	arcA	arginine deiminase	WP_012560827.1
+SPY49_RS05925	SPY49_RS05925	Crp/Fnr family transcriptional regulator	WP_002983795.1
+SPY49_RS05930	SPY49_RS05930	arginine repressor	WP_002989056.1
+SPY49_RS05935	SPY49_RS05935	B3/B4 domain-containing protein	WP_012560828.1
+SPY49_RS05940	SPY49_RS05940	MmcQ/YjbR family DNA-binding protein	WP_012560829.1
+SPY49_RS05945	SPY49_RS05945	cache domain-containing sensor histidine kinase	WP_012560830.1
+SPY49_RS05950	SPY49_RS05950	response regulator transcription factor	WP_012560831.1
+SPY49_RS05955	msrB	peptide-methionine (R)-S-oxide reductase MsrB	WP_012560832.1
+SPY49_RS05960	SPY49_RS05960	TlpA disulfide reductase family protein	WP_002983778.1
+SPY49_RS05965	ccdA2	thiol-disulfide oxidoreductase-associated membrane protein CcdA2	WP_012560833.1
+SPY49_RS05970	cas2	CRISPR-associated endonuclease Cas2	WP_002989044.1
+SPY49_RS05975	cas1c	type I-C CRISPR-associated endonuclease Cas1c	WP_010922509.1
+SPY49_RS05980	cas4	CRISPR-associated protein Cas4	WP_003060901.1
+SPY49_RS05985	cas7c	type I-C CRISPR-associated protein Cas7/Csd2	WP_012560834.1
+SPY49_RS05990	cas8c	type I-C CRISPR-associated protein Cas8c/Csd1	WP_012560835.1
+SPY49_RS05995	cas5c	type I-C CRISPR-associated protein Cas5c	WP_012560836.1
+SPY49_RS06000	SPY49_RS06000	CRISPR-associated helicase/endonuclease Cas3	WP_044555259.1
+SPY49_RS06005	SPY49_RS06005	valine--tRNA ligase	WP_012560838.1
+SPY49_RS06010	SPY49_RS06010	GNAT family protein	WP_002989022.1
+SPY49_RS06020	SPY49_RS06020	helix-hairpin-helix domain-containing protein	WP_002989018.1
+SPY49_RS06025	SPY49_RS06025	DUF1912 family protein	WP_002983750.1
+SPY49_RS06030	SPY49_RS06030	hypothetical protein	
+SPY49_RS06035	SPY49_RS06035	bifunctional 3-deoxy-7-phosphoheptulonate synthase/chorismate mutase	WP_002983746.1
+SPY49_RS06040	aroB	3-dehydroquinate synthase	WP_012560840.1
+SPY49_RS06045	SPY49_RS06045	cupin domain-containing protein	WP_002989014.1
+SPY49_RS06050	SPY49_RS06050	cupin domain-containing protein	WP_002989012.1
+SPY49_RS06055	SPY49_RS06055	class I SAM-dependent methyltransferase	WP_002989010.1
+SPY49_RS06060	SPY49_RS06060	shikimate dehydrogenase	WP_002983735.1
+SPY49_RS06065	SPY49_RS06065	glycoside hydrolase family 2 protein	WP_012560841.1
+SPY49_RS06070	SPY49_RS06070	response regulator transcription factor	WP_012560842.1
+SPY49_RS06075	SPY49_RS06075	sensor histidine kinase	WP_002983729.1
+SPY49_RS06080	SPY49_RS06080	YesL family protein	WP_011888709.1
+SPY49_RS06085	SPY49_RS06085	ABC transporter substrate-binding protein	WP_012560843.1
+SPY49_RS06090	SPY49_RS06090	carbohydrate ABC transporter permease	WP_002988998.1
+SPY49_RS06095	SPY49_RS06095	ABC transporter permease	WP_003058194.1
+SPY49_RS06100	SPY49_RS06100	ROK family protein	
+SPY49_RS09825	SPY49_RS09825	hypothetical protein	WP_002983714.1
+SPY49_RS06105	SPY49_RS06105	glycoside hydrolase family 1 protein	WP_009880837.1
+SPY49_RS06110	SPY49_RS06110	beta-N-acetylglucosaminidase	WP_009880838.1
+SPY49_RS06115	SPY49_RS06115	GntR family transcriptional regulator	WP_012560845.1
+SPY49_RS06120	SPY49_RS06120	glycoside hydrolase family 125 protein	WP_012560846.1
+SPY49_RS06125	SPY49_RS06125	alpha-mannosidase	WP_012560847.1
+SPY49_RS06130	rocA	transcriptional regulator RocA	WP_002988979.1
+SPY49_RS06135	rlmD	23S rRNA (uracil(1939)-C(5))-methyltransferase RlmD	WP_012560848.1
+SPY49_RS06140	recX	recombination regulator RecX	WP_012560849.1
+SPY49_RS06145	SPY49_RS06145	transposase	WP_002983693.1
+SPY49_RS06150	SPY49_RS06150	hypothetical protein	
+SPY49_RS06155	SPY49_RS06155	hypothetical protein	
+SPY49_RS06160	SPY49_RS06160	hypothetical protein	
+SPY49_RS06165	SPY49_RS06165	hypothetical protein	
+SPY49_RS06170	SPY49_RS06170	hypothetical protein	
+SPY49_RS06175	SPY49_RS06175	hypothetical protein	
+SPY49_RS06180	rrf	hypothetical protein	
+SPY49_RS06185	SPY49_RS06185	hypothetical protein	
+SPY49_RS06190	SPY49_RS06190	hypothetical protein	
+SPY49_RS06195	SPY49_RS06195	hypothetical protein	
+SPY49_RS06200	raiA	ribosome hibernation-promoting factor, HPF/YfiA family	WP_012560852.1
+SPY49_RS06205	SPY49_RS06205	ComF family protein	WP_012560853.1
+SPY49_RS06210	SPY49_RS06210	ATP-dependent helicase ComFA	WP_009880469.1
+SPY49_RS06215	SPY49_RS06215	YigZ family protein	WP_012560854.1
+SPY49_RS06220	cysK	cysteine synthase A	WP_009880467.1
+SPY49_RS06225	SPY49_RS06225	S1 RNA-binding domain-containing protein	WP_009880466.1
+SPY49_RS06230	SPY49_RS06230	bifunctional Cof-type HAD-IIB family hydrolase/peptidylprolyl isomerase	WP_009880465.1
+SPY49_RS06235	SPY49_RS06235	response regulator transcription factor	WP_002983671.1
+SPY49_RS06240	SPY49_RS06240	envelope stress sensor histidine kinase LiaS	WP_002991890.1
+SPY49_RS06245	liaF	cell wall-active antibiotics response protein LiaF	WP_011054833.1
+SPY49_RS06250	pknB	Stk1 family PASTA domain-containing Ser/Thr kinase	WP_012560855.1
+SPY49_RS06255	SPY49_RS06255	Stp1/IreP family PP2C-type Ser/Thr phosphatase	WP_002983660.1
+SPY49_RS06260	rsmB	16S rRNA (cytosine(967)-C(5))-methyltransferase RsmB	WP_002983657.1
+SPY49_RS06265	fmt	methionyl-tRNA formyltransferase	WP_012560856.1
+SPY49_RS06270	SPY49_RS06270	primosomal protein N'	WP_002988956.1
+SPY49_RS06275	rpoZ	DNA-directed RNA polymerase subunit omega	WP_002983650.1
+SPY49_RS06280	gmk	guanylate kinase	WP_012560857.1
+SPY49_RS06285	SPY49_RS06285	ribonuclease Y	WP_002988954.1
+SPY49_RS06290	SPY49_RS06290	LysR family transcriptional regulator	WP_002988952.1
+SPY49_RS06295	SPY49_RS06295	acetyl-CoA C-acetyltransferase	WP_009880833.1
+SPY49_RS06300	SPY49_RS06300	CoA transferase subunit A	WP_002988948.1
+SPY49_RS06305	SPY49_RS06305	3-oxoacid CoA-transferase subunit B	WP_002988946.1
+SPY49_RS06310	SPY49_RS06310	3-hydroxybutyrate dehydrogenase	WP_012560858.1
+SPY49_RS06315	SPY49_RS06315	GntP family permease	WP_012560859.1
+SPY49_RS06320	SPY49_RS06320	S-ribosylhomocysteine lyase	WP_002988938.1
+SPY49_RS06325	SPY49_RS06325	cell division site-positioning protein MapZ family protein	WP_012560860.1
+SPY49_RS06330	SPY49_RS06330	THUMP domain-containing class I SAM-dependent RNA methyltransferase	WP_012560861.1
+SPY49_RS09035	rnpB	hypothetical protein	
+SPY49_RS06335	gpsB	cell division regulator GpsB	WP_012560862.1
+SPY49_RS06340	SPY49_RS06340	SLOG family protein	WP_012560863.1
+SPY49_RS06345	recU	Holliday junction resolvase RecU	WP_002983622.1
+SPY49_RS06350	pbp1a	penicillin-binding protein PBP1A	WP_009880659.1
+SPY49_RS06355	pepC	aminopeptidase C	WP_012560864.1
+SPY49_RS06360	nadE	NAD(+) synthase	WP_043885073.1
+SPY49_RS06365	SPY49_RS06365	nicotinate phosphoribosyltransferase	WP_012560865.1
+SPY49_RS06370	SPY49_RS06370	amino acid permease	WP_012560866.1
+SPY49_RS06375	trxB	thioredoxin-disulfide reductase	WP_011054847.1
+SPY49_RS06380	SPY49_RS06380	DUF4059 family protein	WP_002994231.1
+SPY49_RS06385	SPY49_RS06385	amino acid ABC transporter ATP-binding protein	WP_002983603.1
+SPY49_RS06390	SPY49_RS06390	amino acid ABC transporter permease	WP_012560867.1
+SPY49_RS06395	SPY49_RS06395	DEAD/DEAH box helicase	WP_012560868.1
+SPY49_RS06400	mraY	phospho-N-acetylmuramoyl-pentapeptide-transferase	WP_002983592.1
+SPY49_RS06405	pbp2X	penicillin-binding protein PBP2X	WP_002988898.1
+SPY49_RS06410	ftsL	cell division protein FtsL	WP_012560869.1
+SPY49_RS06415	rsmH	16S rRNA (cytosine(1402)-N(4))-methyltransferase RsmH	WP_079891397.1
+SPY49_RS06420	SPY49_RS06420	hypothetical protein	WP_159331589.1
+SPY49_RS06425	SPY49_RS06425	glutamate-5-semialdehyde dehydrogenase	WP_009880775.1
+SPY49_RS06430	proB	glutamate 5-kinase	WP_009880776.1
+SPY49_RS06435	SPY49_RS06435	ABC transporter permease	WP_012560872.1
+SPY49_RS06440	SPY49_RS06440	ABC transporter ATP-binding protein	WP_011018078.1
+SPY49_RS06445	SPY49_RS06445	bacteriocin immunity protein	WP_002983572.1
+SPY49_RS06450	tkt	transketolase	WP_012560873.1
+SPY49_RS06455	fsa	fructose-6-phosphate aldolase	WP_002983569.1
+SPY49_RS06460	SPY49_RS06460	AcpB/EbpR/MafR family transcriptional regulator	WP_012560874.1
+SPY49_RS06465	SPY49_RS06465	NAD(P)/FAD-dependent oxidoreductase	WP_009881170.1
+SPY49_RS06470	SPY49_RS06470	MIP/aquaporin family protein	WP_012560875.1
+SPY49_RS06475	glpO	type 1 glycerol-3-phosphate oxidase	WP_009880870.1
+SPY49_RS06480	glpK	glycerol kinase GlpK	WP_002983556.1
+SPY49_RS06485	SPY49_RS06485	PepSY domain-containing protein	WP_002983552.1
+SPY49_RS06490	SPY49_RS06490	DUF896 family protein	WP_002983550.1
+SPY49_RS06495	glyS	glycine--tRNA ligase subunit beta	WP_012560876.1
+SPY49_RS06500	glyQ	glycine--tRNA ligase subunit alpha	WP_002983544.1
+SPY49_RS06505	SPY49_RS06505	isoprenylcysteine carboxyl methyltransferase family protein	WP_002983542.1
+SPY49_RS06510	SPY49_RS06510	aldo/keto reductase	WP_012560877.1
+SPY49_RS06515	nagA	N-acetylglucosamine-6-phosphate deacetylase	WP_012560878.1
+SPY49_RS06520	SPY49_RS06520	Na/Pi cotransporter family protein	WP_012560879.1
+SPY49_RS09740	SPY49_RS09740	hypothetical protein	
+SPY49_RS06530	SPY49_RS06530	DegV family protein	WP_002983528.1
+SPY49_RS06535	SPY49_RS06535	TetR/AcrR family transcriptional regulator	WP_012560880.1
+SPY49_RS06540	SPY49_RS06540	Cof-type HAD-IIB family hydrolase	WP_012560881.1
+SPY49_RS06545	SPY49_RS06545	trimeric intracellular cation channel family protein	WP_012560882.1
+SPY49_RS06550	lacD	tagatose-bisphosphate aldolase	WP_012560883.1
+SPY49_RS09745	SPY49_RS09745	carbohydrate kinase family protein	WP_012560884.1
+SPY49_RS06560	lacB	galactose-6-phosphate isomerase subunit LacB	WP_012560886.1
+SPY49_RS06565	lacA	galactose-6-phosphate isomerase subunit LacA	WP_010922573.1
+SPY49_RS06570	SPY49_RS06570	PTS galactitol transporter subunit IIC	WP_012560887.1
+SPY49_RS06575	SPY49_RS06575	PTS sugar transporter subunit IIB	WP_003052292.1
+SPY49_RS06580	SPY49_RS06580	PTS sugar transporter subunit IIA	WP_009881202.1
+SPY49_RS06585	SPY49_RS06585	DeoR/GlpR family DNA-binding transcription regulator	WP_002983505.1
+SPY49_RS06590	SPY49_RS06590	heavy-metal-associated domain-containing protein	WP_009880936.1
+SPY49_RS06595	SPY49_RS06595	heavy metal translocating P-type ATPase	WP_012560888.1
+SPY49_RS06600	SPY49_RS06600	CopY/TcrY family copper transport repressor	WP_009880939.1
+SPY49_RS06605	SPY49_RS06605	alpha/beta hydrolase	WP_009880812.1
+SPY49_RS06610	rbfA	30S ribosome-binding factor RbfA	WP_012560889.1
+SPY49_RS06615	infB	translation initiation factor IF-2	WP_012560890.1
+SPY49_RS06620	SPY49_RS06620	YlxQ-related RNA-binding protein	WP_002983488.1
+SPY49_RS06625	SPY49_RS06625	RNase P modulator RnpM	WP_002983486.1
+SPY49_RS06630	nusA	transcription termination factor NusA	WP_002994325.1
+SPY49_RS06635	rimP	ribosome maturation factor RimP	WP_002988815.1
+SPY49_RS06640	SPY49_RS06640	hypothetical protein	
+SPY49_RS06645	trmB	tRNA (guanosine(46)-N7)-methyltransferase TrmB	WP_002983387.1
+SPY49_RS06650	SPY49_RS06650	cell cycle regulator CcrZ	WP_002983385.1
+SPY49_RS06655	SPY49_RS06655	ABC transporter permease	WP_012560891.1
+SPY49_RS06660	SPY49_RS06660	ABC transporter ATP-binding protein	WP_002983379.1
+SPY49_RS06665	SPY49_RS06665	HIT family protein	WP_002983376.1
+SPY49_RS06670	SPY49_RS06670	hypothetical protein	WP_009880754.1
+SPY49_RS06675	SPY49_RS06675	glycopolymer--peptidoglycan transferase LytR	WP_002983372.1
+SPY49_RS06680	SPY49_RS06680	GNAT family N-acetyltransferase	WP_009880752.1
+SPY49_RS06685	tsaE	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex ATPase subunit type 1 TsaE	WP_009880751.1
+SPY49_RS06690	SPY49_RS06690	NCS2 family permease	WP_012560892.1
+SPY49_RS06695	SPY49_RS06695	HAD family hydrolase	
+SPY49_RS06700	SPY49_RS06700	PTS sugar transporter subunit IIB	WP_002983363.1
+SPY49_RS06705	SPY49_RS06705	PTS mannose/fructose/sorbose transporter subunit IIC	WP_002983360.1
+SPY49_RS06710	SPY49_RS06710	PTS system mannose/fructose/sorbose family transporter subunit IID	WP_012560895.1
+SPY49_RS06715	SPY49_RS06715	DUF956 family protein	WP_002988634.1
+SPY49_RS06720	serS	serine--tRNA ligase	WP_009880920.1
+SPY49_RS06725	SPY49_RS06725	acetyl-CoA carboxylase carboxyl transferase subunit alpha	WP_002983349.1
+SPY49_RS06730	accD	acetyl-CoA carboxylase, carboxyltransferase subunit beta	WP_012560896.1
+SPY49_RS06735	SPY49_RS06735	acetyl-CoA carboxylase biotin carboxylase subunit	WP_010922591.1
+SPY49_RS06740	fabZ	3-hydroxyacyl-ACP dehydratase FabZ	WP_002983343.1
+SPY49_RS06745	accB	acetyl-CoA carboxylase biotin carboxyl carrier protein	WP_002988620.1
+SPY49_RS06750	fabF	beta-ketoacyl-ACP synthase II	WP_011184871.1
+SPY49_RS06755	fabG	3-oxoacyl-[acyl-carrier-protein] reductase	WP_012560897.1
+SPY49_RS06760	fabD	ACP S-malonyltransferase	WP_012560898.1
+SPY49_RS06765	fabK	enoyl-[acyl-carrier-protein] reductase FabK	WP_002983333.1
+SPY49_RS06770	SPY49_RS06770	acyl carrier protein	WP_002983328.1
+SPY49_RS06775	SPY49_RS06775	beta-ketoacyl-ACP synthase III	WP_012560899.1
+SPY49_RS06780	SPY49_RS06780	fatty acid biosynthesis transcriptional regulator FabT	WP_002988594.1
+SPY49_RS06785	SPY49_RS06785	enoyl-CoA hydratase	WP_002983321.1
+SPY49_RS06790	dnaJ	molecular chaperone DnaJ	WP_012560900.1
+SPY49_RS06795	dnaK	molecular chaperone DnaK	WP_009881037.1
+SPY49_RS06800	grpE	nucleotide exchange factor GrpE	WP_012560902.1
+SPY49_RS06805	hrcA	heat-inducible transcriptional repressor HrcA	WP_237699445.1
+SPY49_RS06810	SPY49_RS06810	glycoside hydrolase family 73 protein	WP_012560904.1
+SPY49_RS06815	SPY49_RS06815	M15 family metallopeptidase	WP_012560905.1
+SPY49_RS06820	SPY49_RS06820	histidine phosphatase family protein	WP_002988566.1
+SPY49_RS06825	SPY49_RS06825	GlsB/YeaQ/YmgE family stress response membrane protein	WP_002988565.1
+SPY49_RS06830	SPY49_RS06830	hypothetical protein	WP_009880805.1
+SPY49_RS06835	gatB	Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatB	WP_009880806.1
+SPY49_RS06840	gatA	Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatA	WP_012560906.1
+SPY49_RS06845	gatC	Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatC	WP_012560907.1
+SPY49_RS06850	SPY49_RS06850	putative PEP-binding protein	WP_237657501.1
+SPY49_RS06855	SPY49_RS06855	cysteine hydrolase family protein	WP_002983281.1
+SPY49_RS06860	codY	GTP-sensing pleiotropic transcriptional regulator CodY	WP_002983278.1
+SPY49_RS06865	SPY49_RS06865	pyridoxal phosphate-dependent aminotransferase	
+SPY49_RS06870	SPY49_RS06870	universal stress protein	WP_002992571.1
+SPY49_RS06875	SPY49_RS06875	Cof-type HAD-IIB family hydrolase	WP_012560910.1
+SPY49_RS06880	SPY49_RS06880	asparaginase	WP_012560911.1
+SPY49_RS06885	SPY49_RS06885	ABC transporter permease	WP_002988556.1
+SPY49_RS06890	SPY49_RS06890	ABC transporter ATP-binding protein	WP_012560912.1
+SPY49_RS06895	recG	ATP-dependent DNA helicase RecG	WP_009880761.1
+SPY49_RS06900	SPY49_RS06900	ABC transporter ATP-binding protein	WP_012560913.1
+SPY49_RS06905	SPY49_RS06905	energy-coupling factor transporter transmembrane component T	WP_002983239.1
+SPY49_RS06910	SPY49_RS06910	MptD family putative ECF transporter S component	WP_002983234.1
+SPY49_RS06915	SPY49_RS06915	amino acid ABC transporter ATP-binding/permease protein	WP_012560914.1
+SPY49_RS06920	SPY49_RS06920	ABC transporter ATP-binding protein/permease	WP_012560915.1
+SPY49_RS06925	SPY49_RS06925	ABC transporter ATP-binding protein	WP_009880592.1
+SPY49_RS06930	SPY49_RS06930	FecCD family ABC transporter permease	WP_002995381.1
+SPY49_RS09345	isdE	heme ABC transporter substrate-binding protein IsdE	WP_012560916.1
+SPY49_RS06945	shr	heme-binding protein Shr	WP_012560917.1
+SPY49_RS06950	SPY49_RS06950	CHAP domain-containing protein	WP_012560918.1
+SPY49_RS06955	alr	alanine racemase	WP_002995397.1
+SPY49_RS06960	acpS	holo-ACP synthase	WP_002983199.1
+SPY49_RS06965	secA	preprotein translocase subunit SecA	WP_012560919.1
+SPY49_RS09750	SPY49_RS09750	hypothetical protein	WP_011285691.1
+SPY49_RS06975	SPY49_RS06975	ISAs1-like element IS1548 family transposase	WP_009880712.1
+SPY49_RS06980	manA	mannose-6-phosphate isomerase, class I	WP_002983189.1
+SPY49_RS06985	SPY49_RS06985	fructokinase ScrK	WP_044555267.1
+SPY49_RS06990	SPY49_RS06990	EndoS/ChiA family endoglycosidase	WP_012560921.1
+SPY49_RS06995	SPY49_RS06995	sucrose-specific PTS transporter subunit IIBC	WP_012560922.1
+SPY49_RS07000	SPY49_RS07000	sucrose-6-phosphate hydrolase	WP_012560923.1
+SPY49_RS07005	SPY49_RS07005	LacI family DNA-binding transcriptional regulator	WP_012560924.1
+SPY49_RS07010	nusB	transcription antitermination factor NusB	WP_012560925.1
+SPY49_RS07015	SPY49_RS07015	Asp23/Gls24 family envelope stress response protein	WP_002983163.1
+SPY49_RS07020	efp	elongation factor P	WP_012560926.1
+SPY49_RS07025	SPY49_RS07025	deoxycytidylate deaminase	WP_002988493.1
+SPY49_RS07030	SPY49_RS07030	M24 family metallopeptidase	WP_012560927.1
+SPY49_RS07035	uvrA	excinuclease ABC subunit UvrA	WP_044555268.1
+SPY49_RS07040	SPY49_RS07040	magnesium transporter CorA family protein	WP_002983147.1
+SPY49_RS07045	SPY49_RS07045	DUF1129 domain-containing protein	WP_012560929.1
+SPY49_RS07050	rpsR	30S ribosomal protein S18	WP_012560930.1
+SPY49_RS07055	SPY49_RS07055	single-stranded DNA-binding protein	WP_002983122.1
+SPY49_RS07060	rpsF	30S ribosomal protein S6	WP_002983117.1
+SPY49_RS07065	SPY49_RS07065	hypothetical protein	WP_002983113.1
+SPY49_RS07070	mutY	A/G-specific adenine glycosylase	WP_044555340.1
+SPY49_RS07075	SPY49_RS07075	helix-turn-helix transcriptional regulator	WP_012560932.1
+SPY49_RS07080	trxA	thioredoxin	WP_001932060.1
+SPY49_RS07085	SPY49_RS07085	phosphatase PAP2 family protein	WP_021299043.1
+SPY49_RS07090	SPY49_RS07090	endonuclease MutS2	WP_012560934.1
+SPY49_RS07095	SPY49_RS07095	CvpA family protein	WP_012560935.1
+SPY49_RS07100	SPY49_RS07100	hypothetical protein	WP_002993251.1
+SPY49_RS07105	rnhC	ribonuclease HIII	WP_012560936.1
+SPY49_RS07110	lepB	signal peptidase I	WP_009880473.1
+SPY49_RS07115	SPY49_RS07115	SF1B family DNA helicase RecD2	WP_009880472.1
+SPY49_RS07120	SPY49_RS07120	hypothetical protein	WP_012560937.1
+SPY49_RS07125	dinB	DNA polymerase IV	WP_012560938.1
+SPY49_RS07130	pflB	serine hydrolase	WP_012560939.1
+SPY49_RS07140	SPY49_RS07140	CppA family protein	WP_012560941.1
+SPY49_RS07145	SPY49_RS07145	sulfite exporter TauE/SafE family protein	WP_044555271.1
+SPY49_RS07150	SPY49_RS07150	aquaglyceroporin Gla	WP_009880787.1
+SPY49_RS07155	SPY49_RS07155	MFS transporter	WP_009880786.1
+SPY49_RS07160	SPY49_RS07160	Crp/Fnr family transcriptional regulator	WP_014635687.1
+SPY49_RS07165	SPY49_RS07165	Xaa-Pro dipeptidyl-peptidase	WP_009880785.1
+SPY49_RS07170	SPY49_RS07170	helix-turn-helix domain-containing protein	WP_002988211.1
+SPY49_RS07175	SPY49_RS07175	helix-turn-helix domain-containing protein	WP_002988207.1
+SPY49_RS07180	SPY49_RS07180	competence regulator inhibitor paratox	WP_012560944.1
+SPY49_RS07185	sda3	streptodornase Sda3	WP_011285611.1
+SPY49_RS07190	SPY49_RS07190	hypothetical protein	WP_012560945.1
+SPY49_RS07195	SPY49_RS07195	DUF334 domain-containing protein	WP_012560946.1
+SPY49_RS07200	SPY49_RS07200	Panacea domain-containing protein	WP_012560947.1
+SPY49_RS07205	SPY49_RS07205	glucosaminidase domain-containing protein	WP_012560948.1
+SPY49_RS07215	SPY49_RS07215	phage holin	WP_011017843.1
+SPY49_RS07220	SPY49_RS07220	DUF7365 family protein	WP_002987582.1
+SPY49_RS07225	SPY49_RS07225	DUF1366 domain-containing protein	WP_012560949.1
+SPY49_RS09615	SPY49_RS09615	hypothetical protein	WP_002987333.1
+SPY49_RS07230	SPY49_RS07230	gp58-like family protein	WP_012560950.1
+SPY49_RS07235	SPY49_RS07235	hyaluronate lyase N-terminal domain-containing protein	WP_012560951.1
+SPY49_RS07240	SPY49_RS07240	phage tail spike protein	WP_012560952.1
+SPY49_RS07245	SPY49_RS07245	distal tail protein Dit	WP_011184914.1
+SPY49_RS07250	SPY49_RS07250	tape measure protein	WP_012560953.1
+SPY49_RS07255	SPY49_RS07255	hypothetical protein	WP_002988428.1
+SPY49_RS07260	SPY49_RS07260	tail assembly chaperone	WP_012560954.1
+SPY49_RS07265	SPY49_RS07265	phage major tail protein, TP901-1 family	WP_044555274.1
+SPY49_RS07270	SPY49_RS07270	hypothetical protein	WP_002988420.1
+SPY49_RS07275	SPY49_RS07275	HK97-gp10 family putative phage morphogenesis protein	WP_002988417.1
+SPY49_RS07280	SPY49_RS07280	hypothetical protein	WP_002988415.1
+SPY49_RS07285	SPY49_RS07285	phage head-tail connector protein	WP_002988412.1
+SPY49_RS07290	SPY49_RS07290	HeH/LEM domain-containing protein	WP_002988409.1
+SPY49_RS07295	SPY49_RS07295	major capsid protein	WP_002988406.1
+SPY49_RS07300	SPY49_RS07300	head decoration protein	WP_002988404.1
+SPY49_RS07305	SPY49_RS07305	DUF4355 domain-containing protein	WP_002988401.1
+SPY49_RS07310	SPY49_RS07310	hypothetical protein	WP_012560957.1
+SPY49_RS07315	SPY49_RS07315	hypothetical protein	WP_011284859.1
+SPY49_RS07320	SPY49_RS07320	hypothetical protein	WP_002988389.1
+SPY49_RS07325	SPY49_RS07325	phage head morphogenesis protein	WP_012560958.1
+SPY49_RS07330	SPY49_RS07330	phage portal protein	WP_002988384.1
+SPY49_RS07335	SPY49_RS07335	PBSX family phage terminase large subunit	WP_012560959.1
+SPY49_RS07340	SPY49_RS07340	terminase small subunit	WP_002990047.1
+SPY49_RS07345	SPY49_RS07345	ArpU family phage packaging/lysis transcriptional regulator	WP_011017866.1
+SPY49_RS07350	SPY49_RS07350	DUF1642 domain-containing protein	WP_012560960.1
+SPY49_RS07355	SPY49_RS07355	hypothetical protein	WP_012560961.1
+SPY49_RS07360	SPY49_RS07360	hypothetical protein	WP_011054812.1
+SPY49_RS07365	SPY49_RS07365	class I SAM-dependent methyltransferase	WP_012560962.1
+SPY49_RS07370	SPY49_RS07370	hypothetical protein	WP_038432520.1
+SPY49_RS07375	SPY49_RS07375	YopX family phage-derived protein	WP_012560963.1
+SPY49_RS07380	SPY49_RS07380	nucleotide modification associated domain-containing protein	WP_044555277.1
+SPY49_RS07390	SPY49_RS07390	hypothetical protein	WP_012560965.1
+SPY49_RS07395	SPY49_RS07395	RusA family crossover junction endodeoxyribonuclease	
+SPY49_RS07400	SPY49_RS07400	hypothetical protein	WP_011106686.1
+SPY49_RS07405	ssb	single-stranded DNA-binding protein	WP_012560967.1
+SPY49_RS07410	SPY49_RS07410	ERF family protein	WP_012560968.1
+SPY49_RS07415	SPY49_RS07415	siphovirus Gp157 family protein	
+SPY49_RS07420	SPY49_RS07420	hypothetical protein	WP_012560970.1
+SPY49_RS07425	SPY49_RS07425	hypothetical protein	WP_012560971.1
+SPY49_RS07430	SPY49_RS07430	ATP-binding protein	WP_021341158.1
+SPY49_RS09000	SPY49_RS09000	DnaD domain protein	
+SPY49_RS07445	SPY49_RS07445	hypothetical protein	WP_012560973.1
+SPY49_RS07450	SPY49_RS07450	hypothetical protein	WP_000568478.1
+SPY49_RS07455	SPY49_RS07455	hypothetical protein	WP_000370473.1
+SPY49_RS07460	SPY49_RS07460	hypothetical protein	WP_012560974.1
+SPY49_RS09830	SPY49_RS09830	excisionase	WP_012560975.1
+SPY49_RS09005	SPY49_RS09005	hypothetical protein	WP_012560976.1
+SPY49_RS07470	SPY49_RS07470	hypothetical protein	WP_012560977.1
+SPY49_RS07475	SPY49_RS07475	hypothetical protein	WP_012560978.1
+SPY49_RS07480	SPY49_RS07480	KTSC domain-containing protein	WP_002988329.1
+SPY49_RS09620	SPY49_RS09620	hypothetical protein	WP_002988326.1
+SPY49_RS07485	SPY49_RS07485	dual-function phage regulator AriS	WP_002988323.1
+SPY49_RS07490	SPY49_RS07490	helix-turn-helix transcriptional regulator	WP_002988320.1
+SPY49_RS07495	SPY49_RS07495	hypothetical protein	WP_038432530.1
+SPY49_RS09540	SPY49_RS09540	hypothetical protein	WP_019418745.1
+SPY49_RS07500	SPY49_RS07500	phage repressor protein/antirepressor Ant	WP_002988317.1
+SPY49_RS07505	SPY49_RS07505	hypothetical protein	WP_002988313.1
+SPY49_RS07510	SPY49_RS07510	hypothetical protein	WP_002988309.1
+SPY49_RS07515	SPY49_RS07515	helix-turn-helix domain-containing protein	WP_000164463.1
+SPY49_RS07520	SPY49_RS07520	hypothetical protein	WP_002988305.1
+SPY49_RS07525	SPY49_RS07525	hypothetical protein	WP_002988299.1
+SPY49_RS09625	SPY49_RS09625	hypothetical protein	WP_002988291.1
+SPY49_RS07530	SPY49_RS07530	LexA family transcriptional regulator	WP_002988288.1
+SPY49_RS07535	SPY49_RS07535	Ltp family lipoprotein	WP_002988284.1
+SPY49_RS07540	SPY49_RS07540	tyrosine-type recombinase/integrase	WP_012560981.1
+SPY49_RS07545	SPY49_RS07545	YbaB/EbfC family nucleoid-associated protein	WP_044555282.1
+SPY49_RS07550	SPY49_RS07550	MerR family transcriptional regulator	WP_011018201.1
+SPY49_RS07555	SPY49_RS07555	3'-5' exonuclease	WP_011018202.1
+SPY49_RS07560	SPY49_RS07560	DUF536 domain-containing protein	WP_044555283.1
+SPY49_RS09755	SPY49_RS09755	exfoliative toxin	WP_227877646.1
+SPY49_RS09370	SPY49_RS09370	ISAs1-like element IS1548 family transposase	
+SPY49_RS07580	SPY49_RS07580	aminoacetone oxidase	WP_009880895.1
+SPY49_RS07585	deoC	deoxyribose-phosphate aldolase	WP_009880896.1
+SPY49_RS07590	SPY49_RS07590	NupC/NupG family nucleoside CNT transporter	WP_009880897.1
+SPY49_RS07595	udp	uridine phosphorylase	WP_001182060.1
+SPY49_RS07600	SPY49_RS07600	GntR family transcriptional regulator	WP_012560986.1
+SPY49_RS07605	rpsN	30S ribosomal protein S14	WP_012560987.1
+SPY49_RS07610	tsaD	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex transferase subunit TsaD	WP_002988178.1
+SPY49_RS07615	rimI	ribosomal protein S18-alanine N-acetyltransferase	WP_009880480.1
+SPY49_RS07620	tsaB	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex dimerization subunit type 1 TsaB	WP_009880481.1
+SPY49_RS07625	SPY49_RS07625	DNA-dependent RNA polymerase subunit epsilon	WP_002982907.1
+SPY49_RS07630	rnjA	ribonuclease J1	WP_002982901.1
+SPY49_RS07635	glnA	type I glutamate--ammonia ligase	WP_009880482.1
+SPY49_RS07640	SPY49_RS07640	MerR family transcriptional regulator	WP_002982895.1
+SPY49_RS07645	SPY49_RS07645	FUSC family protein	WP_002982891.1
+SPY49_RS07650	SPY49_RS07650	phosphoglycerate kinase	WP_012560989.1
+SPY49_RS07655	SPY49_RS07655	5'-nucleotidase, lipoprotein e(P4) family	WP_002982883.1
+SPY49_RS07660	SPY49_RS07660	SPFH domain-containing protein	
+SPY49_RS07665	SPY49_RS07665	fatty acid kinase ATP-binding subunit FakA	WP_012560991.1
+SPY49_RS07670	SPY49_RS07670	Asp23/Gls24 family envelope stress response protein	WP_002982874.1
+SPY49_RS07675	rpmB	50S ribosomal protein L28	WP_002982870.1
+SPY49_RS07680	SPY49_RS07680	class II fructose-bisphosphate aldolase	WP_002982850.1
+SPY49_RS07685	SPY49_RS07685	hypothetical protein	
+SPY49_RS07690	SPY49_RS07690	alpha/beta hydrolase	WP_012560992.1
+SPY49_RS07695	SPY49_RS07695	CTP synthase	WP_012560993.1
+SPY49_RS07700	rpoE	DNA-directed RNA polymerase subunit delta	WP_002988147.1
+SPY49_RS07705	tig	trigger factor	WP_012560994.1
+SPY49_RS07710	SPY49_RS07710	mechanosensitive ion channel family protein	WP_012560995.1
+SPY49_RS07715	SPY49_RS07715	TIGR01440 family protein	WP_009880946.1
+SPY49_RS07720	SPY49_RS07720	ECF transporter S component	WP_012560996.1
+SPY49_RS07725	SPY49_RS07725	bifunctional hydroxymethylpyrimidine kinase/phosphomethylpyrimidine kinase	WP_009880948.1
+SPY49_RS07730	truA	tRNA pseudouridine(38-40) synthase TruA	WP_002988132.1
+SPY49_RS07735	SPY49_RS07735	sigma-70 family RNA polymerase sigma factor	
+SPY49_RS07740	SPY49_RS07740	hypothetical protein	
+SPY49_RS07745	SPY49_RS07745	hypothetical protein	
+SPY49_RS07750	rrf	hypothetical protein	
+SPY49_RS07755	SPY49_RS07755	hypothetical protein	
+SPY49_RS07760	SPY49_RS07760	hypothetical protein	
+SPY49_RS07765	SPY49_RS07765	hypothetical protein	
+SPY49_RS07770	SPY49_RS07770	glycerate kinase family protein	WP_012560998.1
+SPY49_RS07775	SPY49_RS07775	type I restriction endonuclease subunit R	WP_009880382.1
+SPY49_RS07780	SPY49_RS07780	restriction endonuclease subunit S	WP_009880383.1
+SPY49_RS07785	SPY49_RS07785	type I restriction-modification system subunit M	WP_009880384.1
+SPY49_RS07795	SPY49_RS07795	response regulator	WP_002982799.1
+SPY49_RS07800	SPY49_RS07800	sensor histidine kinase	WP_043884976.1
+SPY49_RS07805	SPY49_RS07805	FtsX-like permease family protein	WP_012561001.1
+SPY49_RS07810	SPY49_RS07810	ABC transporter ATP-binding protein	WP_009880388.1
+SPY49_RS07815	SPY49_RS07815	ATP-binding cassette domain-containing protein	WP_229296613.1
+SPY49_RS07820	SPY49_RS07820	DUF4135 domain-containing protein	WP_012561003.1
+SPY49_RS07825	SPY49_RS07825	type A2 lanthipeptide	WP_002982773.1
+SPY49_RS07830	lacG	6-phospho-beta-galactosidase	WP_043884977.1
+SPY49_RS07835	SPY49_RS07835	lactose-specific PTS transporter subunit EIIC	WP_009880392.1
+SPY49_RS07840	SPY49_RS07840	PTS lactose/cellobiose transporter subunit IIA	WP_002982760.1
+SPY49_RS07845	lacD	tagatose-bisphosphate aldolase	WP_012561005.1
+SPY49_RS07850	SPY49_RS07850	tagatose-6-phosphate kinase	WP_012561006.1
+SPY49_RS07855	lacB	galactose-6-phosphate isomerase subunit LacB	WP_012561007.1
+SPY49_RS07860	lacA	galactose-6-phosphate isomerase subunit LacA	WP_002982747.1
+SPY49_RS07865	SPY49_RS07865	DeoR/GlpR family DNA-binding transcription regulator	WP_009880844.1
+SPY49_RS07870	SPY49_RS07870	type II toxin-antitoxin system RelB/ParD family antitoxin	WP_011285172.1
+SPY49_RS07875	SPY49_RS07875	site-specific integrase	WP_009880846.1
+SPY49_RS07880	rpsI	30S ribosomal protein S9	WP_002982716.1
+SPY49_RS07885	rplM	50S ribosomal protein L13	WP_002982710.1
+SPY49_RS07890	SPY49_RS07890	helix-turn-helix transcriptional regulator	WP_002982695.1
+SPY49_RS07895	SPY49_RS07895	hypothetical protein	WP_012561009.1
+SPY49_RS07900	SPY49_RS07900	DegV family protein	
+SPY49_RS07905	SPY49_RS07905	NYN domain-containing protein	
+SPY49_RS07910	rlmB	23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB	WP_009880997.1
+SPY49_RS07915	SPY49_RS07915	hypothetical protein	WP_012561012.1
+SPY49_RS07920	SPY49_RS07920	Mini-ribonuclease 3	WP_002982672.1
+SPY49_RS07925	cysS	cysteine--tRNA ligase	WP_009880545.1
+SPY49_RS07930	SPY49_RS07930	hypothetical protein	WP_010922670.1
+SPY49_RS07940	cysE	serine O-acetyltransferase	WP_009880546.1
+SPY49_RS07945	SPY49_RS07945	SseB family protein	WP_009880547.1
+SPY49_RS07950	pnp	polyribonucleotide nucleotidyltransferase	WP_009880548.1
+SPY49_RS07955	SPY49_RS07955	transaldolase	WP_009880549.1
+SPY49_RS07960	SPY49_RS07960	PTS ascorbate transporter subunit IIC	WP_009880550.1
+SPY49_RS07965	SPY49_RS07965	PTS sugar transporter subunit IIB	WP_002982644.1
+SPY49_RS07970	SPY49_RS07970	BglG family transcription antiterminator	WP_012561014.1
+SPY49_RS07975	rpsO	30S ribosomal protein S15	WP_002982634.1
+SPY49_RS07980	SPY49_RS07980	transcriptional regulator	WP_002982630.1
+SPY49_RS07985	def	peptide deformylase	WP_009880416.1
+SPY49_RS07990	SPY49_RS07990	NADPH-dependent FMN reductase	WP_009880417.1
+SPY49_RS07995	SPY49_RS07995	MarR family winged helix-turn-helix transcriptional regulator	WP_002982615.1
+SPY49_RS08000	SPY49_RS08000	PolC-type DNA polymerase III	WP_009880418.1
+SPY49_RS08005	SPY49_RS08005	proline--tRNA ligase	WP_009880419.1
+SPY49_RS08010	rseP	RIP metalloprotease RseP	WP_011018245.1
+SPY49_RS08015	SPY49_RS08015	phosphatidate cytidylyltransferase	WP_009881158.1
+SPY49_RS08020	SPY49_RS08020	undecaprenyl pyrophosphate synthase	WP_010922683.1
+SPY49_RS08025	yajC	preprotein translocase subunit YajC	WP_002988027.1
+SPY49_RS08030	SPY49_RS08030	DUF6568 family protein	WP_010922685.1
+SPY49_RS08035	SPY49_RS08035	pullulanase	WP_044555288.1
+SPY49_RS08040	SPY49_RS08040	glucan 1,6-alpha-glucosidase DexB	WP_012561016.1
+SPY49_RS08045	ugpC	ABC transporter ATP-binding protein	WP_002982583.1
+SPY49_RS08050	SPY49_RS08050	helix-turn-helix domain-containing protein	WP_162484696.1
+SPY49_RS08055	ska	streptokinase	WP_012561018.1
+SPY49_RS08060	dtd	D-aminoacyl-tRNA deacylase	WP_009881013.1
+SPY49_RS08065	SPY49_RS08065	RelA/SpoT family protein	WP_012561019.1
+SPY49_RS08070	scl1	LPXTG-anchored collagen-like adhesin Scl1/SclA	WP_012561020.1
+SPY49_RS08075	nrdI	class Ib ribonucleoside-diphosphate reductase assembly flavoprotein NrdI	WP_012561021.1
+SPY49_RS08080	SPY49_RS08080	endonuclease/exonuclease/phosphatase family protein	WP_012561022.1
+SPY49_RS08085	SPY49_RS08085	PTS transporter subunit IIBC	WP_012561023.1
+SPY49_RS08090	SPY49_RS08090	16S rRNA (uracil(1498)-N(3))-methyltransferase	WP_009880691.1
+SPY49_RS08095	prmA	50S ribosomal protein L11 methyltransferase	WP_009880692.1
+SPY49_RS08100	SPY49_RS08100	hypothetical protein	WP_012561024.1
+SPY49_RS08105	SPY49_RS08105	NUDIX hydrolase	
+SPY49_RS08110	SPY49_RS08110	ASCH domain-containing protein	WP_009880694.1
+SPY49_RS08115	SPY49_RS08115	DUF3013 family protein	WP_002982553.1
+SPY49_RS08120	rhuM	RhuM family protein	WP_076634395.1
+SPY49_RS08130	SPY49_RS08130	IS3 family transposase	WP_012561027.1
+SPY49_RS08135	SPY49_RS08135	helix-turn-helix domain-containing protein	WP_012561028.1
+SPY49_RS08140	SPY49_RS08140	hypothetical protein	
+SPY49_RS08150	SPY49_RS08150	Rossmann-fold NAD(P)-binding domain-containing protein	WP_012561030.1
+SPY49_RS08155	SPY49_RS08155	hypothetical protein	WP_012561031.1
+SPY49_RS08165	pabB	aminodeoxychorismate synthase component I	WP_012561033.1
+SPY49_RS08170	SPY49_RS08170	aminodeoxychorismate/anthranilate synthase component II	WP_012561034.1
+SPY49_RS08175	SPY49_RS08175	replication-associated recombination protein A	WP_012561035.1
+SPY49_RS09040	ssrS	hypothetical protein	
+SPY49_RS08180	SPY49_RS08180	hypothetical protein	
+SPY49_RS08185	SPY49_RS08185	GNAT family N-acetyltransferase	WP_012561036.1
+SPY49_RS08190	SPY49_RS08190	DNA topology modulation protein	WP_011529046.1
+SPY49_RS08200	SPY49_RS08200	hypothetical protein	WP_012561038.1
+SPY49_RS08205	SPY49_RS08205	ABC transporter substrate-binding protein	
+SPY49_RS08210	SPY49_RS08210	ABC transporter permease	WP_012561040.1
+SPY49_RS08215	SPY49_RS08215	ABC transporter permease	WP_009880584.1
+SPY49_RS08220	SPY49_RS08220	ATP-binding cassette domain-containing protein	WP_009880583.1
+SPY49_RS08225	SPY49_RS08225	ABC transporter ATP-binding protein	WP_009880582.1
+SPY49_RS08230	SPY49_RS08230	CsbD family protein	WP_002982507.1
+SPY49_RS08235	SPY49_RS08235	pneumococcal-type histidine triad protein	WP_012561041.1
+SPY49_RS08240	lmb	metal ABC transporter substrate-binding lipoprotein/laminin-binding adhesin Lmb	WP_000715197.1
+SPY49_RS08245	SPY49_RS08245	YSIRK-type signal peptide-containing protein	WP_012561042.1
+SPY49_RS08250	scpA/B	C5a peptidase ScpA/B	
+SPY49_RS08255	enn	M-related protein Enn	WP_012561044.1
+SPY49_RS08260	SPY49_RS08260	LPXTG cell wall anchor domain-containing protein	WP_012561045.1
+SPY49_RS08265	mrp	M-related protein Mrp	WP_012561046.1
+SPY49_RS08270	SPY49_RS08270	AcpB/EbpR/MafR family transcriptional regulator	WP_009880571.1
+SPY49_RS08275	SPY49_RS08275	hypothetical protein	WP_002982472.1
+SPY49_RS08280	SPY49_RS08280	CHAP domain-containing protein	WP_012561047.1
+SPY49_RS08285	SPY49_RS08285	sensor histidine kinase	WP_012561048.1
+SPY49_RS08290	SPY49_RS08290	response regulator transcription factor	WP_002991237.1
+SPY49_RS08295	SPY49_RS08295	ABC transporter permease	WP_002993552.1
+SPY49_RS08300	SPY49_RS08300	ABC transporter ATP-binding protein	WP_002982458.1
+SPY49_RS08305	SPY49_RS08305	efflux RND transporter periplasmic adaptor subunit	WP_011285226.1
+SPY49_RS08310	SPY49_RS08310	hypothetical protein	WP_002993558.1
+SPY49_RS08315	SPY49_RS08315	DUF4298 domain-containing protein	WP_002982439.1
+SPY49_RS08320	SPY49_RS08320	LPXTG cell wall anchor domain-containing protein	WP_012561049.1
+SPY49_RS08325	SPY49_RS08325	serum opacification factor	WP_012561050.1
+SPY49_RS08330	SPY49_RS08330	hypothetical protein	WP_012561051.1
+SPY49_RS08335	prsA	peptidylprolyl isomerase PrsA	WP_002993567.1
+SPY49_RS08340	SPY49_RS08340	Spi family protease inhibitor	WP_009881075.1
+SPY49_RS08345	speB	cysteine proteinase exotoxin SpeB	WP_012561052.1
+SPY49_RS09635	SPY49_RS09635	hypothetical protein	WP_002982418.1
+SPY49_RS08350	ropB	quorum-sensing system transcriptional regulator RopB/Rgg1	WP_002982409.1
+SPY49_RS08355	sdaB	streptodornase B	WP_012561053.1
+SPY49_RS08360	SPY49_RS08360	phosphatidylglycerophosphatase A family protein	WP_009880864.1
+SPY49_RS08365	SPY49_RS08365	glycerol dehydrogenase	WP_002992097.1
+SPY49_RS08370	SPY49_RS08370	fructose-6-phosphate aldolase	WP_009880865.1
+SPY49_RS08375	SPY49_RS08375	glycyl radical protein	WP_012561054.1
+SPY49_RS08380	SPY49_RS08380	PTS sugar transporter subunit IIC	WP_012561055.1
+SPY49_RS08385	SPY49_RS08385	PTS sugar transporter subunit IIB	WP_009880817.1
+SPY49_RS08390	SPY49_RS08390	PTS lactose/cellobiose transporter subunit IIA	WP_009880818.1
+SPY49_RS08395	SPY49_RS08395	sugar-binding transcriptional regulator	WP_002982359.1
+SPY49_RS08400	SPY49_RS08400	DeoR/GlpR family DNA-binding transcription regulator	WP_021340717.1
+SPY49_RS08405	SPY49_RS08405	glycyl-radical enzyme activating protein	WP_002992110.1
+SPY49_RS08410	secE	preprotein translocase subunit SecE	WP_002982348.1
+SPY49_RS09425	rpmG	50S ribosomal protein L33	WP_002982344.1
+SPY49_RS08415	pbp2a	penicillin-binding protein PBP2A	WP_002991282.1
+SPY49_RS08420	SPY49_RS08420	RidA family protein	WP_002982339.1
+SPY49_RS09765	SPY49_RS09765	hypothetical protein	WP_002982334.1
+SPY49_RS08430	SPY49_RS08430	RluA family pseudouridine synthase	WP_002982333.1
+SPY49_RS08435	SPY49_RS08435	zinc ribbon domain-containing protein	WP_044555294.1
+SPY49_RS08440	SPY49_RS08440	C69 family dipeptidase	WP_012561057.1
+SPY49_RS09770	SPY49_RS09770	NUDIX domain-containing protein	
+SPY49_RS09775	SPY49_RS09775	hypothetical protein	WP_023610197.1
+SPY49_RS08445	SPY49_RS08445	helix-turn-helix domain-containing protein	WP_043885045.1
+SPY49_RS08450	groL	chaperonin GroEL	WP_009880885.1
+SPY49_RS08455	groES	co-chaperone GroES	WP_002991292.1
+SPY49_RS08460	SPY49_RS08460	ATP-dependent Clp protease ATP-binding subunit	WP_012561059.1
+SPY49_RS08465	SPY49_RS08465	CtsR family transcriptional regulator	WP_002982312.1
+SPY49_RS08470	SPY49_RS08470	cold-shock protein	WP_002991299.1
+SPY49_RS08475	SPY49_RS08475	hypothetical protein	
+SPY49_RS09780	SPY49_RS09780	exfoliative toxin	WP_237699446.1
+SPY49_RS08485	SPY49_RS08485	ISAs1-like element IS1548 family transposase	WP_009880712.1
+SPY49_RS08490	ahpC	alkyl hydroperoxide reductase subunit C	WP_002982304.1
+SPY49_RS08495	ahpF	alkyl hydroperoxide reductase subunit F	WP_002982300.1
+SPY49_RS08500	hutI	imidazolonepropionase	WP_002982296.1
+SPY49_RS08505	SPY49_RS08505	urocanate hydratase	WP_012561060.1
+SPY49_RS08510	ftcD	glutamate formimidoyltransferase	WP_011055073.1
+SPY49_RS08515	SPY49_RS08515	cyclodeaminase/cyclohydrolase family protein	WP_009880623.1
+SPY49_RS08520	SPY49_RS08520	formate--tetrahydrofolate ligase	WP_012561061.1
+SPY49_RS08525	SPY49_RS08525	HutD/Ves family protein	WP_009880621.1
+SPY49_RS08530	SPY49_RS08530	APC family permease	WP_011529084.1
+SPY49_RS08535	hutH	histidine ammonia-lyase	WP_012561062.1
+SPY49_RS08540	SPY49_RS08540	formimidoylglutamase	WP_010922741.1
+SPY49_RS08545	SPY49_RS08545	ATP-binding protein	WP_012561063.1
+SPY49_RS08550	rpsB	30S ribosomal protein S2	WP_012561064.1
+SPY49_RS08555	tsf	translation elongation factor Ts	WP_002982258.1
+SPY49_RS08560	pepO	endopeptidase PepO	WP_009880612.1
+SPY49_RS08565	treC	alpha,alpha-phosphotrehalase	WP_009880613.1
+SPY49_RS08570	treP	PTS system trehalose-specific EIIBC component	WP_012561065.1
+SPY49_RS08575	treR	trehalose operon repressor	WP_012561066.1
+SPY49_RS08580	SPY49_RS08580	winged helix-turn-helix transcriptional regulator	WP_012561067.1
+SPY49_RS08585	SPY49_RS08585	VOC family protein	WP_009881025.1
+SPY49_RS08590	yaaA	peroxide stress protein YaaA	WP_012561068.1
+SPY49_RS08595	nrdG	anaerobic ribonucleoside-triphosphate reductase activating protein	WP_002982219.1
+SPY49_RS08600	SPY49_RS08600	GNAT family N-acetyltransferase	WP_011018311.1
+SPY49_RS08605	SPY49_RS08605	Gfo/Idh/MocA family protein	WP_009880789.1
+SPY49_RS09640	SPY49_RS09640	hypothetical protein	WP_002982210.1
+SPY49_RS08610	nrdD	anaerobic ribonucleoside-triphosphate reductase	WP_002992831.1
+SPY49_RS08615	SPY49_RS08615	glycosyltransferase family protein	WP_009880788.1
+SPY49_RS08620	SPY49_RS08620	DUF1292 domain-containing protein	WP_002982199.1
+SPY49_RS08625	ruvX	Holliday junction resolvase RuvX	WP_012561069.1
+SPY49_RS08630	SPY49_RS08630	IreB family regulatory phosphoprotein	WP_002982194.1
+SPY49_RS08635	spx	transcriptional regulator Spx	WP_012561070.1
+SPY49_RS08640	recA	recombinase RecA	WP_012561071.1
+SPY49_RS08645	SPY49_RS08645	competence/damage-inducible protein A	WP_012561072.1
+SPY49_RS08650	SPY49_RS08650	DNA-3-methyladenine glycosylase I	WP_009880528.1
+SPY49_RS08655	ruvA	Holliday junction branch migration protein RuvA	WP_012561073.1
+SPY49_RS08660	SPY49_RS08660	MDR family MFS transporter	WP_002992187.1
+SPY49_RS08665	mutL	DNA mismatch repair endonuclease MutL	WP_009880530.1
+SPY49_RS08670	mutS	DNA mismatch repair protein MutS	WP_012561074.1
+SPY49_RS09785	SPY49_RS09785	hypothetical protein	WP_002982173.1
+SPY49_RS08680	argR	arginine repressor	WP_237699453.1
+SPY49_RS08685	argS	arginine--tRNA ligase	WP_012561076.1
+SPY49_RS08690	SPY49_RS08690	bacteriocin immunity family protein	WP_012561077.1
+SPY49_RS08695	SPY49_RS08695	YitT family protein	WP_002982164.1
+SPY49_RS08700	SPY49_RS08700	YitT family protein	WP_002991372.1
+SPY49_RS08705	SPY49_RS08705	YitT family protein	WP_002993108.1
+SPY49_RS08710	aspS	aspartate--tRNA ligase	WP_009880608.1
+SPY49_RS08715	hisS	histidine--tRNA ligase	WP_012561078.1
+SPY49_RS08720	rpmF	50S ribosomal protein L32	WP_000290414.1
+SPY49_RS08725	rpmG	50S ribosomal protein L33	WP_012561079.1
+SPY49_RS09790	SPY49_RS09790	hypothetical protein	WP_012561080.1
+SPY49_RS08735	SPY49_RS08735	CadD family cadmium resistance transporter	WP_009880708.1
+SPY49_RS08740	cadX	cell division protein FtsK	WP_000711091.1
+SPY49_RS08755	SPY49_RS08755	hypothetical protein	WP_009880706.1
+SPY49_RS09550	SPY49_RS09550	hypothetical protein	WP_011529132.1
+SPY49_RS08765	SPY49_RS08765	DUF368 domain-containing protein	WP_012561081.1
+SPY49_RS08770	SPY49_RS08770	NUDIX hydrolase	WP_012561082.1
+SPY49_RS08775	SPY49_RS08775	PadR family transcriptional regulator	WP_012561083.1
+SPY49_RS08780	SPY49_RS08780	DUF1700 domain-containing protein	WP_012561084.1
+SPY49_RS08785	SPY49_RS08785	DUF4097 family beta strand repeat-containing protein	WP_012561085.1
+SPY49_RS08790	SPY49_RS08790	YhgE/Pip domain-containing protein	WP_044555300.1
+SPY49_RS08795	SPY49_RS08795	TetR/AcrR family transcriptional regulator	WP_012561087.1
+SPY49_RS08800	rpsD	30S ribosomal protein S4	WP_012561088.1
+SPY49_RS08805	SPY49_RS08805	Veg family protein	WP_002991405.1
+SPY49_RS08810	dnaB	replicative DNA helicase	WP_009880645.1
+SPY49_RS08815	rplI	50S ribosomal protein L9	WP_002991410.1
+SPY49_RS08820	SPY49_RS08820	DHH family phosphoesterase	WP_002982084.1
+SPY49_RS08825	mnmG	tRNA uridine-5-carboxymethylaminomethyl(34) synthesis enzyme MnmG	WP_002982082.1
+SPY49_RS08830	SPY49_RS08830	NUDIX domain-containing protein	WP_012561089.1
+SPY49_RS08835	mnmA	tRNA 2-thiouridine(34) synthase MnmA	WP_012561090.1
+SPY49_RS08840	sdaAB	L-serine ammonia-lyase, iron-sulfur-dependent subunit beta	WP_012561091.1
+SPY49_RS08845	sdaAA	L-serine ammonia-lyase, iron-sulfur-dependent, subunit alpha	WP_002982073.1
+SPY49_RS08850	SPY49_RS08850	transglycosylase SLT domain-containing protein	WP_002991425.1
+SPY49_RS08855	SPY49_RS08855	energy-coupling factor transporter transmembrane component T family protein	WP_002991426.1
+SPY49_RS08860	SPY49_RS08860	energy-coupling factor transporter ATPase	WP_002982066.1
+SPY49_RS08865	SPY49_RS08865	energy-coupling factor ABC transporter ATP-binding protein	WP_044555302.1
+SPY49_RS08870	pgsA	CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase	WP_002991432.1
+SPY49_RS08875	SPY49_RS08875	helix-turn-helix domain-containing protein	WP_009880450.1
+SPY49_RS08880	SPY49_RS08880	EF-P 5-aminopentanol modification-associated protein YfmH	WP_009880449.1
+SPY49_RS08885	SPY49_RS08885	EF-P 5-aminopentanol modification-associated protein YfmF	WP_011285334.1
+SPY49_RS08890	hasA	hyaluronan synthase HasA	WP_237699447.1
+SPY49_RS08895	hasB	UDP-glucose 6-dehydrogenase HasB	WP_009880737.1
+SPY49_RS08900	hasC	UTP--glucose-1-phosphate uridylyltransferase HasC	WP_012561094.1
+SPY49_RS08905	yaaA	S4 domain-containing protein YaaA	WP_010922800.1
+SPY49_RS08910	recF	DNA replication/repair protein RecF	WP_009880735.1
+SPY49_RS08915	SPY49_RS08915	RhaT/GlcU family sugar-proton symporter	WP_002991450.1
+SPY49_RS08920	guaB	IMP dehydrogenase	WP_002991454.1
+SPY49_RS08925	trpS	tryptophan--tRNA ligase	WP_012561095.1
+SPY49_RS08930	SPY49_RS08930	YitT family protein	WP_002982011.1
+SPY49_RS08935	SPY49_RS08935	ATP-binding cassette domain-containing protein	WP_012561096.1
+SPY49_RS08940	SPY49_RS08940	YfhO family protein	WP_012561097.1
+SPY49_RS08945	SPY49_RS08945	hypothetical protein	
+SPY49_RS08950	SPY49_RS08950	hypothetical protein	
+SPY49_RS08955	SPY49_RS08955	IS30 family transposase	WP_009880338.1
+SPY49_RS08960	SPY49_RS08960	hypothetical protein	
+SPY49_RS08965	rlmH	23S rRNA (pseudouridine(1915)-N(3))-methyltransferase RlmH	WP_002981964.1
+SPY49_RS08970	SPY49_RS08970	S1C family serine protease	WP_009880337.1
+SPY49_RS08975	SPY49_RS08975	ParB/RepB/Spo0J family partition protein	WP_012561098.1

@@ -1,0 +1,13 @@
+{
+  "Pathogen_Coverage_Percent": 100.0,
+  "Total_Bacterial_Proteins_Scanned": 1693,
+  "Total_Bacterial_12mers_Scanned": 498492,
+  "Total_Human_Proteins_Scanned": 20414,
+  "Total_Human_12mers_Scanned": 11189578,
+  "Theoretical_Combinatorial_Pairs": 5577915116376,
+  "Total_Screened_Candidate_Pairs": 95621808,
+  "High_Confidence_Mimicry_Hits": 2147465,
+  "Gold_Standard_Recovered_Hits": 3815,
+  "CPU_Cores_Used": 8,
+  "Execution_Time_Seconds": 139.39
+}

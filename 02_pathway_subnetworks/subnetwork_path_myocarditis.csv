@@ -1,0 +1,6 @@
+Edge_ID,Source_ID,Target_ID,Relationship,Evidence_Type,Evidence_Codes,Study_ID,Source_Paper,Evidence_Strength,Quantitative_Detail,Experimental_Model,Evidence_Score,Pathology_Axis
+NE114,GAS_M5,PEP_M5_83_103,peptide_of,Structural,STR,,Protein structure,Direct,,,0.95,Structural_Hierarchy
+NE132,PEP_M5_83_103,TCR_BV13,TCR_stimulation,M5(83-103) peptide stimulates TCR clonotype BV13-SGRQGRYEQY-BJ2S7,T-XR,S007,Fae et al. 2006,Direct,Cross-reactive clone 3.1.28 expresses identical BV13 CDR3 clonotype,Human surgical RHD clones,1.0,Valvulitis_ECM
+NE135,TCR_BV13,CELL_CD4_T,clonal_expansion,BV13 TCR engagement drives clonal expansion of heart T cells,FUNC,S007,Fae et al. 2006,Direct,Drives intralesional Th1 clonal proliferation and retention in valve,Human surgical RHD clones,1.0,Valvulitis_ECM
+NE136,CELL_CD4_T,CYT_IFNG,cytokine_secretion,Heart-infiltrating CD4+ T cells secrete high levels of IFN-gamma,FUNC,S015a,Fae et al. 2005,Direct,"IFN-gamma production up to 6,028 pg/ml upon antigen stimulation",Human surgical RHD clones,1.0,Myocarditis_Sarcomere
+NE140,CYT_IFNG,DIS_MYOCARDITIS,pathology_induction,IFN-gamma drives cardiomyocyte inflammation and necrosis,PATH,S009b,Cunningham et al. 1997 / Fae et al. 2005,Direct,Th1 polarized IFN-gamma induces severe autoimmune myocarditis,Human RHD & animal models,0.9,Myocarditis_Sarcomere

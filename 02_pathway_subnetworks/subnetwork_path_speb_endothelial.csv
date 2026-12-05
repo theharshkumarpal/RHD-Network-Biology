@@ -1,0 +1,12 @@
+Edge_ID,Source_ID,Target_ID,Relationship,Evidence_Type,Evidence_Codes,Study_ID,Source_Paper,Evidence_Strength,Quantitative_Detail,Experimental_Model,Evidence_Score,Pathology_Axis
+NE020,GAS_SPEB,PEP_SPEB_PEPB,peptide_of,Structural,STR,,Protein structure,Direct,,,0.95,Structural_Hierarchy
+NE050,PEP_SPEB_PEPB,HUM_VIM_NTER,antibody_cross_reactivity,Cross-reactive anti-vimentin + endothelial activation,"Ab-XR, FUNC",S011b,Delunardo et al. 2013,Direct,4/9 N-vimentin+ sera react with Peptide B,Human + rabbit,0.7,Endothelial_Vimentin
+NE082,HUM_VIM_NTER,HUM_VIM,domain_of,Structural,STR,,Protein structure,Direct,,,0.95,Structural_Hierarchy
+NE043,GAS_M5,HUM_VIM,antibody_cross_reactivity,mAb 54.2.8 recognition (weaker),Ab-XR,S012b,Gulizia et al. 1991,Direct,Weaker 57-kDa vimentin band + 205-kDa myosin,Mouse mAb,0.75,Endothelial_Vimentin
+NE076,GAS_M5,HUM_MYH_LMM,T_cell_cross_reactivity,Heart-intralesional T-cell clones,T-XR,S007,Fae et al. 2006,Direct,LMM peptide recognition; IFN-g and TNF-a,Human RHD clones,1.0,Myocarditis_Sarcomere
+NE084,HUM_MYH_LMM,HUM_MYH,domain_of,Structural,STR,,Protein structure,Direct,,,0.95,Structural_Hierarchy
+NE129,MAB_3B6,HUM_MYH,antibody_cross_reactivity,mAb 3.B6 cross-reacts with human cardiac myosin,Ab-XR,S013c,Galvin et al. 2000,Direct,Reactivity with human cardiac myosin S1 and rod fragments,Human patient cloned mAb,1.0,Myocarditis_Sarcomere
+BRIDGE_1146,MAB_3B6,HUM_C1QA,complement_fixation,Human cross-reactive carditis mAb 3.B6 fixes C1q classical complement,"PATHWAY, FUNC",CANONICAL,Literature-curated functional bridge,Direct,Empirical functional score: 0.96,Human valve tissue / in vitro,0.96,Valvulitis_ECM
+BRIDGE_1147,HUM_C1QA,HUM_C3,complement_activation,C1 complex activates classical C3 convertase,"PATHWAY, FUNC",CANONICAL,Literature-curated functional bridge,Direct,Empirical functional score: 0.94,Human valve tissue / in vitro,0.94,Valvulitis_ECM
+PPI_1075,HUM_C3,HUM_C5AR1,signaling_interaction,STRING DB v12.0 PPI interactome,"STRING, EXPERIMENTAL, DB",STRING_v12,STRING Consortium 2024 / Szklarczyk et al.,Predicted,STRING Score: 0.931; Exp: 0.0; DB: 0.5,Human biochemical/in vitro interaction,0.931,Signaling_Cascade
+BRIDGE_1152,HUM_C5AR1,DIS_VALVE_FIBROSIS,complement_inflammation,C5a-C5aR1 axis drives sustained leukocyte infiltration,"PATHWAY, FUNC",CANONICAL,Literature-curated functional bridge,Direct,Empirical functional score: 0.88,Human valve tissue / in vitro,0.88,Valvulitis_ECM

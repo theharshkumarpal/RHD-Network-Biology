@@ -1,0 +1,49 @@
+{
+  "Total_Nodes": 124,
+  "Total_Edges": 294,
+  "Connected_Components": 1,
+  "Average_Degree": 4.51,
+  "Network_Density": 0.0364,
+  "Top_Betweenness_Bottlenecks": [
+    {
+      "Node_ID": "GAS_M5",
+      "Betweenness": 0.6648057085409562
+    },
+    {
+      "Node_ID": "HUM_COL1A1",
+      "Betweenness": 0.4556965206748842
+    },
+    {
+      "Node_ID": "HUM_TGFB1",
+      "Betweenness": 0.25150799895095727
+    },
+    {
+      "Node_ID": "HUM_MYH",
+      "Betweenness": 0.14736100183582482
+    },
+    {
+      "Node_ID": "GAS_CARB",
+      "Betweenness": 0.1000448028673835
+    },
+    {
+      "Node_ID": "DIS_ARF",
+      "Betweenness": 0.08243399772707405
+    },
+    {
+      "Node_ID": "DIS_RHD",
+      "Betweenness": 0.07789142407553108
+    },
+    {
+      "Node_ID": "HUM_MMP2",
+      "Betweenness": 0.07120377655389457
+    },
+    {
+      "Node_ID": "HUM_VIM",
+      "Betweenness": 0.06884343036978757
+    },
+    {
+      "Node_ID": "HUM_VIC",
+      "Betweenness": 0.06845003933910307
+    }
+  ]
+}

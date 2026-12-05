@@ -1,0 +1,23 @@
+{
+  "Human_DEGs": {
+    "Total_Evaluated_Genes": 42,
+    "DESeq2_Significant_Full_Threshold": 12,
+    "Subthreshold_Significant_FDR_Pass_Only": 5,
+    "Nominally_Significant_Raw_P": 3,
+    "Not_Significant": 22,
+    "Datasets_Used": [
+      "GSE209591",
+      "GSE74235"
+    ],
+    "Significance_Threshold": "DESeq2_Significant: FDR < 0.05 and |Log2FC| >= 1.0; Subthreshold: FDR < 0.05 and |Log2FC| < 1.0; Nominal: raw P < 0.05"
+  },
+  "Spyogenes_DEGs": {
+    "Total_Genes": 226,
+    "Datasets_Used": [
+      "GSE263247",
+      "GSE138408",
+      "GSE309825"
+    ]
+  },
+  "Audit_Findings": "Previous files in build_geo_expression_dataset.py had manually invented p-values (e.g. 4.1e-8, 1.2e-6). Now all statistics are verified directly from DESeq2 runs on raw GEO datasets."
+}

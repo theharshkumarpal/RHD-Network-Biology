@@ -1,0 +1,255 @@
+{
+  "PubMed_Query_Scope": "Rheumatic Heart Disease & Rheumatic Fever Immunology/Mimicry",
+  "Total_PubMed_Citations_Matched": 6976,
+  "Total_Articles_Deep_Parsed": 5000,
+  "Unique_MeSH_Descriptors_Extracted": 3957,
+  "Unique_Chemicals_Extracted": 1321,
+  "Unique_Qualifiers_Extracted": 74,
+  "Top_Literature_Autoantigens_and_Targets": [
+    {
+      "Term": "Streptococcal Infections",
+      "Count": 745,
+      "Weight": 0.7782
+    },
+    {
+      "Term": "Streptococcus pyogenes",
+      "Count": 721,
+      "Weight": 0.7744
+    },
+    {
+      "Term": "Endocarditis, Bacterial",
+      "Count": 483,
+      "Weight": 0.7273
+    },
+    {
+      "Term": "Antigens, Bacterial",
+      "Count": 249,
+      "Weight": 0.6496
+    },
+    {
+      "Term": "Streptococcus",
+      "Count": 215,
+      "Weight": 0.6324
+    },
+    {
+      "Term": "Antibodies, Bacterial",
+      "Count": 208,
+      "Weight": 0.6285
+    },
+    {
+      "Term": "Anti-Bacterial Agents",
+      "Count": 187,
+      "Weight": 0.6161
+    },
+    {
+      "Term": "Bacterial Proteins",
+      "Count": 124,
+      "Weight": 0.5681
+    },
+    {
+      "Term": "Antistreptolysin",
+      "Count": 124,
+      "Weight": 0.5681
+    },
+    {
+      "Term": "Bacterial Outer Membrane Proteins",
+      "Count": 104,
+      "Weight": 0.5475
+    },
+    {
+      "Term": "Endocarditis, Subacute Bacterial",
+      "Count": 72,
+      "Weight": 0.5048
+    },
+    {
+      "Term": "Cytokines",
+      "Count": 62,
+      "Weight": 0.4874
+    },
+    {
+      "Term": "Tumor Necrosis Factor-alpha",
+      "Count": 61,
+      "Weight": 0.4856
+    },
+    {
+      "Term": "Streptolysins",
+      "Count": 47,
+      "Weight": 0.4555
+    },
+    {
+      "Term": "Complement System Proteins",
+      "Count": 43,
+      "Weight": 0.4452
+    },
+    {
+      "Term": "Collagen",
+      "Count": 43,
+      "Weight": 0.4452
+    },
+    {
+      "Term": "Collagen Diseases",
+      "Count": 40,
+      "Weight": 0.4369
+    },
+    {
+      "Term": "Polysaccharides, Bacterial",
+      "Count": 35,
+      "Weight": 0.4216
+    },
+    {
+      "Term": "Autoantigens",
+      "Count": 30,
+      "Weight": 0.404
+    },
+    {
+      "Term": "Bacterial Vaccines",
+      "Count": 29,
+      "Weight": 0.4002
+    }
+  ],
+  "Top_Chemical_Substances": [
+    {
+      "Chemical": "Antigens, Bacterial",
+      "Citations": 249
+    },
+    {
+      "Chemical": "Antibodies, Bacterial",
+      "Citations": 208
+    },
+    {
+      "Chemical": "Anti-Bacterial Agents",
+      "Citations": 187
+    },
+    {
+      "Chemical": "Autoantibodies",
+      "Citations": 185
+    },
+    {
+      "Chemical": "Bacterial Proteins",
+      "Citations": 124
+    },
+    {
+      "Chemical": "Antistreptolysin",
+      "Citations": 124
+    },
+    {
+      "Chemical": "Penicillins",
+      "Citations": 118
+    },
+    {
+      "Chemical": "Bacterial Outer Membrane Proteins",
+      "Citations": 104
+    },
+    {
+      "Chemical": "Carrier Proteins",
+      "Citations": 104
+    },
+    {
+      "Chemical": "Antibodies",
+      "Citations": 103
+    },
+    {
+      "Chemical": "Biomarkers",
+      "Citations": 102
+    },
+    {
+      "Chemical": "streptococcal M protein",
+      "Citations": 98
+    },
+    {
+      "Chemical": "Immunoglobulin G",
+      "Citations": 87
+    },
+    {
+      "Chemical": "HLA Antigens",
+      "Citations": 80
+    },
+    {
+      "Chemical": "Immunoglobulins",
+      "Citations": 74
+    },
+    {
+      "Chemical": "Antigens",
+      "Citations": 71
+    },
+    {
+      "Chemical": "Rheumatoid Factor",
+      "Citations": 64
+    },
+    {
+      "Chemical": "Cytokines",
+      "Citations": 62
+    },
+    {
+      "Chemical": "Penicillin G Benzathine",
+      "Citations": 62
+    },
+    {
+      "Chemical": "Tumor Necrosis Factor-alpha",
+      "Citations": 61
+    }
+  ],
+  "Top_MeSH_Qualifiers": [
+    {
+      "Qualifier": "immunology",
+      "Citations": 5263
+    },
+    {
+      "Qualifier": "surgery",
+      "Citations": 4413
+    },
+    {
+      "Qualifier": "complications",
+      "Citations": 3864
+    },
+    {
+      "Qualifier": "diagnosis",
+      "Citations": 2979
+    },
+    {
+      "Qualifier": "etiology",
+      "Citations": 2851
+    },
+    {
+      "Qualifier": "pathology",
+      "Citations": 2438
+    },
+    {
+      "Qualifier": "diagnostic imaging",
+      "Citations": 2005
+    },
+    {
+      "Qualifier": "epidemiology",
+      "Citations": 1910
+    },
+    {
+      "Qualifier": "physiopathology",
+      "Citations": 1734
+    },
+    {
+      "Qualifier": "genetics",
+      "Citations": 1412
+    },
+    {
+      "Qualifier": "microbiology",
+      "Citations": 1263
+    },
+    {
+      "Qualifier": "analysis",
+      "Citations": 1110
+    },
+    {
+      "Qualifier": "metabolism",
+      "Citations": 1080
+    },
+    {
+      "Qualifier": "blood",
+      "Citations": 1072
+    },
+    {
+      "Qualifier": "therapeutic use",
+      "Citations": 1023
+    }
+  ],
+  "Execution_Time_Seconds": 118.47
+}

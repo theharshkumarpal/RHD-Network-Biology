@@ -1,0 +1,125 @@
+Node_ID,Node_Name,Node_Type,Organism,Degree,Betweenness_Centrality,Closeness_Centrality,PageRank,Clustering_Coefficient
+GAS_M5,GAS M5 Protein,GAS_protein,Streptococcus pyogenes,35,0.6648,0.4189,0.07463,0.0336
+HUM_COL1A1,Collagen (COL1A1),Human_protein,Homo sapiens,7,0.4557,0.3875,0.01096,0.0952
+HUM_TGFB1,TGFB1 (Valvular Fibrosis & Stenosis),Signaling_protein,Homo sapiens,20,0.2515,0.3307,0.02043,0.3053
+HUM_MYH,Cardiac Myosin (MYH7),Human_protein,Homo sapiens,14,0.1474,0.3333,0.02526,0.1429
+GAS_CARB,GAS Group A Carbohydrate (GlcNAc),GAS_carbohydrate,Streptococcus pyogenes,8,0.1,0.2805,0.01699,0.0714
+DIS_ARF,Acute Rheumatic Fever (ARF),Disease_outcome,Homo sapiens,5,0.0824,0.31,0.01294,0.0
+DIS_RHD,Rheumatic Heart Disease (RHD),Disease_outcome,Homo sapiens,6,0.0779,0.2818,0.01417,0.0
+HUM_MMP2,MMP2 (Valvular ECM Remodeling),Signaling_protein,Homo sapiens,6,0.0712,0.3139,0.00758,0.5333
+HUM_VIM,Vimentin (VIM),Human_protein,Homo sapiens,4,0.0688,0.3108,0.01078,0.0
+HUM_VIC,Valvular Interstitial Cells (VICs),Human_tissue,Homo sapiens,3,0.0685,0.3147,0.00685,0.0
+HUM_VALVE_EXTRACT,Rheumatic Valve Extract,Human_tissue,Homo sapiens,9,0.0621,0.3116,0.01788,0.1667
+MAB_3B6,Human Cross-Reactive mAb 3.B6,Cross_reactive_antibody,Homo sapiens,5,0.0573,0.2743,0.01288,0.2
+DIS_VALVE_FIBROSIS,Valvular Fibrosis / Remodelling,Disease_outcome,Homo sapiens,6,0.0489,0.2707,0.00915,0.1333
+HUM_ACTA2,ACTA2 (Valvular Interstitial Cell (VIC) Myofibroblast),Signaling_protein,Homo sapiens,5,0.0476,0.2959,0.00961,0.3
+HUM_NFKB1,NFKB1 (NF-kB Inflammatory Transcription),Signaling_protein,Homo sapiens,16,0.0472,0.2731,0.01538,0.4833
+HUM_IL6,IL6 (Innate Inflammatory Priming),Signaling_protein,Homo sapiens,17,0.0455,0.2655,0.01584,0.4926
+HUM_ITGB1,ITGB1 (T-Cell Extravasation (VLA-4)),Signaling_protein,Homo sapiens,6,0.0395,0.2967,0.01014,0.1333
+PEP_M5_163_177,M5(163-177),GAS_peptide,Streptococcus pyogenes,7,0.0352,0.3092,0.0153,0.1429
+GAS_CW_MEMB,GAS Cell Wall / Membrane,GAS_protein,Streptococcus pyogenes,4,0.0329,0.2475,0.01019,0.1667
+PEP_M5_C3,M5 C3,GAS_peptide,Streptococcus pyogenes,4,0.0321,0.3002,0.01062,0.0
+HUM_C1QA,C1QA (Complement Classical Pathway),Signaling_protein,Homo sapiens,3,0.0315,0.2366,0.00889,0.0
+PEP_M5_81_96,M5(81-96),GAS_peptide,Streptococcus pyogenes,5,0.031,0.3017,0.01219,0.0
+HUM_CD4,CD4 (Intralesional T-Cell Activation),Signaling_protein,Homo sapiens,10,0.0299,0.26,0.0096,0.8222
+SIG_TGFB_SMAD,TGFb/SMAD3 + ERK1/2,Immune_mediator,Homo sapiens,2,0.0261,0.2831,0.00396,0.0
+CYT_TNFA,Tumor Necrosis Factor-alpha (TNF-α),Cytokine,Homo sapiens,3,0.0261,0.2515,0.0091,0.0
+SIG_IRAK1_NFKB,IRAK1 / NF-kB Pathway,Immune_mediator,Homo sapiens,3,0.0248,0.2284,0.00792,0.0
+HUM_MYH_LMM,Cardiac Myosin LMM,Human_protein,Homo sapiens,6,0.0226,0.3171,0.01223,0.3333
+PEP_M5_1_25,M5(1-25),GAS_peptide,Streptococcus pyogenes,4,0.0217,0.3047,0.00921,0.1667
+HUM_C5AR1,C5AR1 (Complement Anaphylatoxin Receptor),Signaling_protein,Homo sapiens,3,0.0211,0.2234,0.0072,0.3333
+HUM_VIM_CTER,Vimentin C-terminal (306-312),Human_protein,Homo sapiens,2,0.0207,0.2431,0.00615,0.0
+HUM_VIM_NTER,Vimentin N-terminal (76-80),Human_protein,Homo sapiens,2,0.0207,0.2431,0.00615,0.0
+PEP_SPEB_PEPB,Streptopain Peptide B,GAS_peptide,Streptococcus pyogenes,3,0.0181,0.2109,0.00944,0.0
+PEP_HSP70_PEPA,HSP70 Peptide A,GAS_peptide,Streptococcus pyogenes,3,0.0181,0.2109,0.00944,0.0
+HUM_IFNG,IFNG (Th1 Pro-inflammatory Cascade),Signaling_protein,Homo sapiens,13,0.0178,0.2622,0.01274,0.5769
+DIS_MYOCARDITIS,Autoimmune Myocarditis,Disease_outcome,Homo sapiens,5,0.0176,0.2605,0.0108,0.0
+PEP_M5_83_103,M5(83-103),GAS_peptide,Streptococcus pyogenes,3,0.017,0.3047,0.00755,0.0
+HUM_TPM,Tropomyosin,Human_protein,Homo sapiens,4,0.0168,0.3171,0.00869,0.1667
+HUM_CXCR3,CXCR3 (T-Cell Cardiac Chemotaxis),Signaling_protein,Homo sapiens,5,0.0163,0.2098,0.00644,0.5
+HUM_D2R,Dopamine Receptor D2 (DRD2),Human_protein,Homo sapiens,2,0.0161,0.2202,0.00643,0.0
+HUM_GANGLIO,Lysoganglioside GM1,Human_glycolipid,Homo sapiens,2,0.0161,0.2202,0.0063,0.0
+HUM_SMAD2,SMAD2 (Canonical TGF-b Signaling),Signaling_protein,Homo sapiens,7,0.0114,0.2541,0.00803,0.6667
+HUM_IL1B,IL1B (Innate Inflammatory Priming),Signaling_protein,Homo sapiens,17,0.0107,0.2655,0.01566,0.4926
+HUM_VALVE_ENDO,Valve Endothelium / Basement Membrane,Human_tissue,Homo sapiens,2,0.0106,0.3039,0.00489,0.0
+HUM_C3,C3 (Complement Central Opsonization),Signaling_protein,Homo sapiens,3,0.0104,0.2199,0.00809,0.3333
+CELL_CD4_T,Intralesional CD4+ T Cells,Immune_cell,Homo sapiens,5,0.0094,0.2279,0.01358,0.0
+PEP_M5_11_25,M5(11-25),GAS_peptide,Streptococcus pyogenes,3,0.0083,0.301,0.00772,0.3333
+PEP_M5_NT6,M5 NT6,GAS_peptide,Streptococcus pyogenes,2,0.0073,0.3054,0.00492,0.0
+PEP_M5_B3B,M5 B3B,GAS_peptide,Streptococcus pyogenes,2,0.0073,0.3054,0.00492,0.0
+PEP_M5_B1A,M5 B1A,GAS_peptide,Streptococcus pyogenes,2,0.0073,0.3054,0.00492,0.0
+HUM_MAPK3,MAPK3 (Non-Canonical ERK Signaling),Signaling_protein,Homo sapiens,8,0.006,0.2168,0.008,0.3929
+HUM_MMP9,MMP9 (Valvular ECM Remodeling),Signaling_protein,Homo sapiens,10,0.0055,0.2611,0.01106,0.4444
+HUM_VCAM1,VCAM1 (Endothelial Adhesion & Extravasation),Signaling_protein,Homo sapiens,9,0.005,0.2573,0.00991,0.6111
+CYT_IL4,Interleukin-4 (IL-4) Deficient State,Cytokine,Homo sapiens,2,0.0045,0.2313,0.00593,0.0
+MOL_VCAM1,Vascular Cell Adhesion Molecule 1 (VCAM-1),Adhesion_molecule,Homo sapiens,2,0.0042,0.2234,0.00516,0.0
+HUM_RELA,RELA (NF-kB Inflammatory Transcription),Signaling_protein,Homo sapiens,10,0.0041,0.2238,0.00996,0.6222
+TCR_BV13,TCR Clonotype BV13-SGRQGRYEQY-BJ2S7,TCR_clonotype,Homo sapiens,4,0.0041,0.25,0.01035,0.0
+PEP_M5_91_103,M5(91-103),GAS_peptide,Streptococcus pyogenes,2,0.0031,0.2974,0.00534,0.0
+PEP_M5_81_103,M5(81-103),GAS_peptide,Streptococcus pyogenes,2,0.0031,0.2974,0.00534,0.0
+PEP_M5_B2,M5 B2,GAS_peptide,Streptococcus pyogenes,6,0.0022,0.3171,0.01192,0.4667
+HUM_TRAF6,TRAF6 (Endothelial Cross-Reactive Activation),Signaling_protein,Homo sapiens,7,0.0022,0.2202,0.00732,0.4286
+SIG_COMPLEMENT,Complement System,Immune_mediator,Homo sapiens,2,0.0012,0.2562,0.00501,0.0
+HUM_MYH_LMM25,Cardiac Myosin LMM25 (1607-1624),Human_protein,Homo sapiens,3,0.001,0.2525,0.00733,0.3333
+CYT_IFNG,Interferon-gamma (IFN-γ),Cytokine,Homo sapiens,2,0.001,0.2164,0.00581,0.0
+HLA_DR7,HLA-DR7,HLA_molecule,Homo sapiens,2,0.001,0.2427,0.00481,0.0
+HUM_TNF,TNF (Th1 Pro-inflammatory Cascade),Signaling_protein,Homo sapiens,16,0.0007,0.265,0.01481,0.5417
+HUM_ICAM1,ICAM1 (Endothelial Adhesion & Extravasation),Signaling_protein,Homo sapiens,8,0.0005,0.2222,0.00783,0.8929
+HUM_MYH_HMM,Cardiac Myosin HMM,Human_protein,Homo sapiens,3,0.0004,0.2546,0.00703,0.0
+HUM_TGFBR2,TGFBR2 (Valvular Fibrosis & Stenosis),Signaling_protein,Homo sapiens,6,0.0004,0.2541,0.00687,0.7333
+HUM_MAPK1,MAPK1 (Non-Canonical ERK Signaling),Signaling_protein,Homo sapiens,4,0.0003,0.2116,0.00486,0.5
+HUM_SMAD4,SMAD4 (Canonical TGF-b Signaling),Signaling_protein,Homo sapiens,6,0.0003,0.2531,0.00684,0.8
+HUM_MYH_LMM48,Cardiac Myosin LMM48 (1907-1924),Human_protein,Homo sapiens,2,0.0002,0.2455,0.00525,0.0
+HUM_IL17A,IL17A (Th17 Autoimmune Amplification),Signaling_protein,Homo sapiens,9,0.0001,0.2589,0.00854,0.9722
+HUM_ITGA4,ITGA4 (T-Cell Extravasation (VLA-4)),Signaling_protein,Homo sapiens,2,0.0,0.2403,0.00368,1.0
+HUM_TGFBR1,TGFBR1 (Valvular Fibrosis & Stenosis),Signaling_protein,Homo sapiens,6,0.0,0.2541,0.007,0.7333
+HUM_LAMA1,LAMA1 (Basement Membrane Autoantigen),Signaling_protein,Homo sapiens,1,0.0,0.2292,0.00254,0.0
+HUM_MYH7,MYH7 (Sarcomeric Autoantigen),Signaling_protein,Homo sapiens,3,0.0,0.2296,0.00658,1.0
+HUM_CXCL16,CXCL16 (T-Cell Cardiac Chemotaxis),Signaling_protein,Homo sapiens,2,0.0,0.1739,0.00346,1.0
+HUM_IRAK1,IRAK1 (Endothelial Cross-Reactive Activation),Signaling_protein,Homo sapiens,3,0.0,0.2172,0.00373,1.0
+HUM_CD8A,CD8A (Cytotoxic T-Cell Activation),Signaling_protein,Homo sapiens,9,0.0,0.2594,0.00878,0.8333
+HUM_SELE,SELE (Endothelial Adhesion & Extravasation),Signaling_protein,Homo sapiens,7,0.0,0.2206,0.00685,1.0
+HUM_C5,C5 (Complement Membrane Attack Complex),Signaling_protein,Homo sapiens,2,0.0,0.1944,0.00574,1.0
+HUM_IL4,IL4 (Th2 Resolution Defect),Signaling_protein,Homo sapiens,9,0.0,0.2589,0.00857,0.9722
+HUM_COL3A1,COL3A1 (Valvular ECM & Fibrosis),Signaling_protein,Homo sapiens,2,0.0,0.2851,0.00423,1.0
+HUM_TPM1,TPM1 (Sarcomeric Autoantigen),Signaling_protein,Homo sapiens,3,0.0,0.2296,0.00654,1.0
+HUM_TIMP1,TIMP1 (Valvular ECM Remodeling),Signaling_protein,Homo sapiens,4,0.0,0.2546,0.00482,1.0
+HUM_SMAD3,SMAD3 (Canonical TGF-b Signaling),Signaling_protein,Homo sapiens,7,0.0,0.2541,0.00804,0.6667
+HUM_ELN,ELN (Valvular ECM & Fibrosis),Signaling_protein,Homo sapiens,2,0.0,0.2515,0.00289,1.0
+HUM_CXCL9,CXCL9 (T-Cell Cardiac Chemotaxis),Signaling_protein,Homo sapiens,3,0.0,0.2091,0.00469,0.6667
+HUM_C1QB,C1QB (Complement Classical Pathway),Signaling_protein,Homo sapiens,1,0.0,0.1917,0.0038,0.0
+ANIMAL_RABBIT_MYO,Rabbit Skeletal Myosin / HMM,Human_protein,Oryctolagus cuniculus,1,0.0,0.2313,0.00335,0.0
+CELL_CD8_T,Heart-Infiltrating CD8+ T Cells,Immune_cell,Homo sapiens,1,0.0,0.2013,0.00387,0.0
+PEP_M5_B3A,M5 B3A,GAS_peptide,Streptococcus pyogenes,2,0.0,0.3085,0.0046,1.0
+HUM_KERATIN,Keratin,Human_protein,Homo sapiens,1,0.0,0.2959,0.00276,0.0
+HUM_ACTIN,Actin,Human_protein,Homo sapiens,1,0.0,0.2959,0.00276,0.0
+HUM_ELASTIN,Valvular Elastin,Human_protein,Homo sapiens,1,0.0,0.2959,0.00276,0.0
+HUM_LAM,Laminin A Chain,Human_protein,Homo sapiens,3,0.0,0.3212,0.00628,0.3333
+HUM_MYH_S2,Cardiac Myosin S2,Human_protein,Homo sapiens,3,0.0,0.3092,0.00691,1.0
+PEP_M5_C2A,M5 C2A,GAS_peptide,Streptococcus pyogenes,2,0.0,0.2974,0.00505,0.0
+PEP_M5_B2B3B,M5 B2B3B,GAS_peptide,Streptococcus pyogenes,2,0.0,0.3085,0.0046,1.0
+HUM_VALVE_43_50KD,Valve/Myocardium Fraction (43-50 kDa),Human_tissue,Homo sapiens,2,0.0,0.2353,0.00568,0.0
+PEP_M5_B1B2,M5 B1B2,GAS_peptide,Streptococcus pyogenes,2,0.0,0.3085,0.0046,1.0
+PEP_M5_125_139,M5(125-139),GAS_peptide,Streptococcus pyogenes,2,0.0,0.2995,0.00531,1.0
+PEP_M5_NT5,M5 NT5,GAS_peptide,Streptococcus pyogenes,2,0.0,0.3085,0.0046,1.0
+PEP_M5_NT4,M5 NT4,GAS_peptide,Streptococcus pyogenes,2,0.0,0.3085,0.0046,1.0
+GAS_SPEB,GAS Streptopain (SpeB/STRP1),GAS_protein,Streptococcus pyogenes,1,0.0,0.1744,0.00444,0.0
+GAS_HSP70,GAS Heat Shock Protein 70,GAS_protein,Streptococcus pyogenes,1,0.0,0.1744,0.00444,0.0
+HUM_PPP1R12B,PPP1R12B (MYPT2),Human_protein,Homo sapiens,1,0.0,0.2371,0.0034,0.0
+HUM_MYH1,MYH1,Human_protein,Homo sapiens,1,0.0,0.2371,0.0034,0.0
+HUM_MYH4,MYH4,Human_protein,Homo sapiens,1,0.0,0.2371,0.0034,0.0
+HUM_VALVE_43_65KD,Aortic Valve Fraction (43-65 kDa),Human_tissue,Homo sapiens,4,0.0,0.2412,0.01015,0.0
+HUM_SARCOLEMMA,Cardiac Sarcolemma,Human_tissue,Homo sapiens,2,0.0,0.199,0.00558,1.0
+HLA_DR53,HLA-DR53,HLA_molecule,Homo sapiens,1,0.0,0.2322,0.00266,0.0
+HLA_DQB1_0303,HLA-DQB1*03:03,HLA_molecule,Homo sapiens,1,0.0,0.2202,0.00314,0.0
+DIS_SC,Sydenham Chorea (SC),Disease_outcome,Homo sapiens,1,0.0,0.1808,0.00403,0.0
+HUM_VALVE_90_150KD,Aortic Valve Fraction (90-150 kDa),Human_tissue,Homo sapiens,3,0.0,0.2431,0.00768,0.0
+HUM_VALVE_30_43KD,Valve Fraction (30-43 kDa),Human_tissue,Homo sapiens,1,0.0,0.2366,0.00325,0.0
+GAS_M6,GAS M6 Protein,GAS_protein,Streptococcus pyogenes,1,0.0,0.2412,0.00295,0.0
+ANIMAL_MURINE_MYO,Rodent Cardiac Myosin,Human_protein,Mus musculus / Rattus norvegicus,1,0.0,0.2313,0.00335,0.0
+GAS_CARB_VARIANT,Group A-variant Carbohydrate,GAS_carbohydrate,Streptococcus pyogenes,1,0.0,0.238,0.00194,0.0
+PEP_M5_P145,M5 Peptide 145 (337-356),GAS_peptide,Streptococcus pyogenes,1,0.0,0.2959,0.00318,0.0
+PEP_M5_P146,M5 Peptide 146 (347-366),GAS_peptide,Streptococcus pyogenes,3,0.0,0.3123,0.00609,0.6667
+PEP_M5_P151,M5 Peptide 151 (397-416),GAS_peptide,Streptococcus pyogenes,2,0.0,0.3085,0.0046,1.0
+GAS_MEMB,GAS Protoplast Membrane,GAS_protein,Streptococcus pyogenes,2,0.0,0.199,0.00587,1.0
+HUM_ACTC1,ACTC1 (Sarcomeric Autoantigen),Signaling_protein,Homo sapiens,3,0.0,0.2296,0.00684,1.0

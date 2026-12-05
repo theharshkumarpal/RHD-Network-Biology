@@ -1,0 +1,43 @@
+Gene_Symbol,Protein_Name,RHD_Pathological_Role,Evidence_Type,Primary_Citation,Evidence_Strength,Biological_Plausibility,DESeq2_Support
+TGFB1,Transforming growth factor beta-1,Master driver of valvular fibrosis and VIC myofibroblast differentiation,Protein/Functional,Mitral valve proteomics P22,Strong,High,NO - Not significant in transcriptomics
+COL1A1,Collagen type I alpha 1,Major fibrillar collagen driving valve stiffening and stenosis,Protein/Histology,Valve tissue studies,Strong,High,NO - Not significant in blood
+COL3A1,Collagen type III alpha 1,Early reparative collagen in progressive valvular thickening,Protein/Histology,Valve tissue studies,Strong,High,NO - Trending only (p=0.05)
+ACTA2,Alpha-smooth muscle actin,Hallmark of activated VIC myofibroblasts in stenotic leaflets,Protein/IHC,VIC functional studies,Strong,High,NO - Not significant
+MMP2,Matrix metallopeptidase 2,Gelatinase degrading basement membrane for remodeling,Protein/Activity,Valve tissue P22,Moderate,High,YES - Significant in GSE74235 PBMC
+MMP9,Matrix metallopeptidase 9,Marks active leukocyte matrix degradation,Protein/Activity,Serum & valve tissue,Moderate,High,YES - Significant in GSE74235 PBMC
+VCAM1,Vascular cell adhesion molecule 1,Endothelial adhesion receptor induced by cross-reactive antibodies,Protein/Functional,Delunardo 2013 endothelium,Strong,High,NO - Not significant in blood
+ICAM1,Intercellular adhesion molecule 1,Mediates leukocyte trans-endothelial migration,Protein/Functional,Delunardo 2013,Strong,High,YES - Highly significant in GSE74235
+VIM,Vimentin,Target of cross-reactive anti-SpeB antibodies on activated endothelium,Protein/Ab Target,Delunardo 2013,Strong,High,NO - Not significant in blood
+IFNG,Interferon gamma,Dominant Th1 cytokine sustaining chronic carditis (up to 6000 pg/ml),Protein/ELISA,Fae 2005 heart clones,Very Strong,High,YES - Highly significant in GSE74235
+TNF,Tumor necrosis factor,Causes cardiomyocyte cytotoxicity and VIC collagen deposition,Protein/ELISA,Fae 2005 heart clones,Very Strong,High,YES - Highly significant in GSE74235
+IL17A,Interleukin 17A,Th17 cytokine amplifying chronic autoimmune inflammation,Protein/ELISA,Serum cohorts,Strong,High,YES - Significant in GSE74235
+IL1B,Interleukin 1 beta,Pro-inflammatory interleukin activating endothelial NF-κB,Protein/ELISA,GSE209591 + serum,Very Strong,High,YES - Highly significant in GSE74235
+IL6,Interleukin 6,Acute phase cytokine correlating with valve lesion severity,Protein/ELISA,Delunardo 2013,Strong,High,YES - Highly significant (FC=10.3!)
+IL4,Interleukin 4,Hallmark deficiency of protective Th2 cytokine,Protein/ELISA,Guilherme/Fae studies,Very Strong,High,NO - Slightly UP not down in data
+C3,Complement component 3,Central complement component opsonizing heart valves,Protein/IHC,Valve tissue,Strong,High,YES - Significant in GSE74235
+C1QA,Complement C1q A chain,Classical complement initiator recruited by autoantibodies,Protein/Functional,Valve tissue,Moderate,High,NO - Trending (p=0.06)
+C1QB,Complement C1q B chain,Essential for classical pathway activation,Protein/Functional,Valve tissue,Moderate,High,YES - Significant in GSE74235
+C5,Complement component 5,Produces C5a anaphylatoxin and MAC C5b-9,Protein/Functional,Serum & tissue,Moderate,High,NO - Not significant
+C5AR1,C5a anaphylatoxin chemotactic receptor 1,Receptor on neutrophils driving tissue destruction,RNA/Protein,GSE209591 signature,Moderate,High,NO - Not significant (FDR=0.50)
+CXCL9,C-X-C motif chemokine ligand 9,IFN-induced chemokine recruiting cardiotropic T cells,RNA,GSE209591,Moderate,High,YES - Significant in GSE74235
+CXCR3,C-X-C motif chemokine receptor 3,High-affinity receptor on pathogenic Th1 clones,RNA/Protein,T cell clones,Moderate,High,NO - Actually DOWNREGULATED
+CXCL16,C-X-C motif chemokine ligand 16,Scavenger chemokine mediating cardiac endothelial adhesion,RNA,GSE209591,Weak,Moderate,NO - Not significant
+NFKB1,NF-κB p50 subunit,Transcription factor mediating antibody-induced gene activation,Protein/Functional,Delunardo 2013,Strong,High,YES - Significant in GSE74235
+RELA,NF-κB p65 subunit,Nuclear translocator upon cross-reactive antibody binding,Protein/Functional,Delunardo 2013,Strong,High,NO - Not significant
+IRAK1,IL-1 receptor-associated kinase 1,Kinase phosphorylated by anti-vimentin antibodies,Protein/Functional,Delunardo 2013,Moderate,Moderate,NO - Not significant
+TRAF6,TNF receptor associated factor 6,Ubiquitin ligase in IRAK1 signal transduction,Protein/Functional,Delunardo 2013,Moderate,Moderate,NO - Not significant
+SMAD2,SMAD family member 2,Canonical TGF-β effector,Protein/Functional,VIC studies P22,Moderate,High,NO - Not significant
+SMAD3,SMAD family member 3,Drives ACTA2 and COL1A1 promoter activation,Protein/Functional,VIC studies P22,Moderate,High,NO - Not significant
+SMAD4,SMAD family member 4,Common co-SMAD for transcription,Protein/Functional,VIC studies P22,Moderate,Moderate,NO - Not significant
+MAPK1,Mitogen-activated protein kinase 1 (ERK2),Non-canonical VIC proliferation pathway,Protein/Functional,VIC studies P22,Weak,Moderate,NO - Not FDR significant
+MAPK3,Mitogen-activated protein kinase 3 (ERK1),Co-mediates non-canonical fibrosis,Protein/Functional,VIC studies P22,Weak,Moderate,NO - Not significant
+TIMP1,TIMP metallopeptidase inhibitor 1,Maintains dysregulated fibrotic accumulation,Protein/Activity,Valve tissue P22,Moderate,High,NO - Trending (p=0.06)
+ITGA4,Integrin subunit alpha 4,VLA-4 binding endothelial VCAM-1,Protein/Functional,T cell studies,Moderate,High,NO - Not significant
+ITGB1,Integrin subunit beta 1,VLA-4 functional heterodimer,Protein/Functional,T cell studies,Moderate,Moderate,NO - Not significant
+MYH7,Myosin heavy chain 7,Sarcomeric beta-myosin autoantigen,Protein/Ab Target,T cell clones,Strong,High,NO - Low expression unreliable
+LAMA1,Laminin subunit alpha 1,Basement membrane autoantigen target,Protein/Ab Target,mAb 3.B6 studies,Moderate,Moderate,NO - Not significant
+TPM1,Tropomyosin 1,Coiled-coil autoantigen (53.8% T cells),Protein/Ab Target,T cell clone studies,Moderate,High,NO - Not significant
+ACTC1,Actin alpha cardiac muscle 1,Cardiac actin autoantigen,Protein/Ab Target,Sarcomeric studies,Weak,Moderate,NOT DETECTED
+ELN,Elastin,Loss of elastic fiber integrity,Histology,Valve tissue,Moderate,High,NO - Not significant
+PPP1R12B,Protein phosphatase 1 regulatory subunit 12B,Novel sarcomeric autoantigen,PhIP-Seq,McGregor 2026,Weak,Moderate,NO - Not significant
+SELE,E-selectin,Mediates initial leukocyte rolling,Protein,Endothelial studies,Weak,Moderate,NO - Slightly DOWN not up

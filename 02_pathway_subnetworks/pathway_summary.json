@@ -1,0 +1,63 @@
+[
+  {
+    "Axis_Name": "Cellular T-Cell Extravasation & Valve Infiltration Axis",
+    "Trigger": "GAS M5 Protein (GAS_M5)",
+    "Endpoint": "Valvular Fibrosis / Remodelling (DIS_VALVE_FIBROSIS)",
+    "Path_Length_Hops": 12,
+    "Average_Evidence_Score": 0.963,
+    "Trajectory_Steps": "GAS M5 Protein -> M5(83-103) -> TCR Clonotype BV13-SGRQGRYEQY-BJ2S7 -> Intralesional CD4+ T Cells -> TCR Clonotype BV13-SGRQGRYEQY-BJ2S7 -> Cardiac Myosin LMM25 (1607-1624) -> Cardiac Myosin LMM -> Cardiac Myosin (MYH7) -> Human Cross-Reactive mAb 3.B6 -> C1QA (Complement Classical Pathway) -> C3 (Complement Central Opsonization) -> C5AR1 (Complement Anaphylatoxin Receptor) -> Valvular Fibrosis / Remodelling",
+    "Key_Interception_Bottlenecks": [
+      "Cardiac Myosin (MYH7) (BC=0.147)",
+      "Human Cross-Reactive mAb 3.B6 (BC=0.057)"
+    ]
+  },
+  {
+    "Axis_Name": "Myocarditis & Sarcomeric Autoimmunity Axis",
+    "Trigger": "GAS M5 Protein (GAS_M5)",
+    "Endpoint": "Autoimmune Myocarditis (DIS_MYOCARDITIS)",
+    "Path_Length_Hops": 5,
+    "Average_Evidence_Score": 0.97,
+    "Trajectory_Steps": "GAS M5 Protein -> M5(83-103) -> TCR Clonotype BV13-SGRQGRYEQY-BJ2S7 -> Intralesional CD4+ T Cells -> Interferon-gamma (IFN-\u03b3) -> Autoimmune Myocarditis",
+    "Key_Interception_Bottlenecks": []
+  },
+  {
+    "Axis_Name": "Humoral Autoantibody & Complement Cytotoxicity Axis",
+    "Trigger": "GAS Group A Carbohydrate (GlcNAc) (GAS_CARB)",
+    "Endpoint": "Valvular Fibrosis / Remodelling (DIS_VALVE_FIBROSIS)",
+    "Path_Length_Hops": 5,
+    "Average_Evidence_Score": 0.942,
+    "Trajectory_Steps": "GAS Group A Carbohydrate (GlcNAc) -> Human Cross-Reactive mAb 3.B6 -> C1QA (Complement Classical Pathway) -> C3 (Complement Central Opsonization) -> C5AR1 (Complement Anaphylatoxin Receptor) -> Valvular Fibrosis / Remodelling",
+    "Key_Interception_Bottlenecks": [
+      "Human Cross-Reactive mAb 3.B6 (BC=0.057)"
+    ]
+  },
+  {
+    "Axis_Name": "Valvular Interstitial Cell (VIC) Myofibroblast Fibrosis Cascade",
+    "Trigger": "TGFB1 (Valvular Fibrosis & Stenosis) (HUM_TGFB1)",
+    "Endpoint": "Valvular Fibrosis / Remodelling (DIS_VALVE_FIBROSIS)",
+    "Path_Length_Hops": 3,
+    "Average_Evidence_Score": 0.914,
+    "Trajectory_Steps": "TGFB1 (Valvular Fibrosis & Stenosis) -> Collagen (COL1A1) -> ACTA2 (Valvular Interstitial Cell (VIC) Myofibroblast) -> Valvular Fibrosis / Remodelling",
+    "Key_Interception_Bottlenecks": [
+      "Collagen (COL1A1) (BC=0.456)"
+    ]
+  },
+  {
+    "Axis_Name": "Sydenham Chorea & Neuronal Dopaminergic Axis",
+    "Trigger": "GAS Group A Carbohydrate (GlcNAc) (GAS_CARB)",
+    "Endpoint": "Sydenham Chorea (SC) (DIS_SC)",
+    "Path_Length_Hops": 2,
+    "Average_Evidence_Score": 0.725,
+    "Trajectory_Steps": "GAS Group A Carbohydrate (GlcNAc) -> Dopamine Receptor D2 (DRD2) -> Sydenham Chorea (SC)",
+    "Key_Interception_Bottlenecks": []
+  },
+  {
+    "Axis_Name": "SpeB Microvascular Endothelial Activation Axis",
+    "Trigger": "GAS Streptopain (SpeB/STRP1) (GAS_SPEB)",
+    "Endpoint": "Vimentin (VIM) (HUM_VIM)",
+    "Path_Length_Hops": 3,
+    "Average_Evidence_Score": 0.867,
+    "Trajectory_Steps": "GAS Streptopain (SpeB/STRP1) -> Streptopain Peptide B -> Vimentin N-terminal (76-80) -> Vimentin (VIM)",
+    "Key_Interception_Bottlenecks": []
+  }
+]

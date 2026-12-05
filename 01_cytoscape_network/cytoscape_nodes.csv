@@ -1,0 +1,44 @@
+Node_ID,Node_Name,Node_Type,Organism,Description,IEDB_Epitope_ID,IEDB_IRI,Precursor_Coordinates
+ANIMAL_MURINE_MYO,Murine Myocardium,Animal tissue,Mus musculus,BALB/c in vivo myocardial tissue,Not applicable,Not applicable,Not applicable
+ANIMAL_RABBIT_MYO,Rabbit Skeletal Myosin,Animal protein,Oryctolagus cuniculus,Rabbit skeletal heavy meromyosin,Not applicable,Not applicable,Not applicable
+GAS_CARB,GAS Group A Carbohydrate (GlcNAc),GAS carbohydrate,Streptococcus pyogenes,C-polysaccharide with terminal N-acetylglucosamine,Not applicable,Not applicable,Not applicable
+GAS_CW_MEMB,GAS Cell Wall / Membrane Protein,GAS cellular antigen,Streptococcus pyogenes,Cross-reactive protein fractions II & IV,Not applicable,Not applicable,Not applicable
+GAS_HSP70,GAS Heat Shock Protein 70,GAS antigen,Streptococcus pyogenes,Streptococcal molecular chaperone (NP_665335),Not applicable,Not applicable,Not applicable
+GAS_M5,GAS M5 protein,GAS antigen,Streptococcus pyogenes,Surface-exposed alpha-helical coiled-coil virulence factor,Not applicable,Not applicable,Not applicable
+GAS_MEMB,GAS Protoplast Membrane,GAS cellular structure,Streptococcus pyogenes,Protoplast membrane fraction,Not applicable,Not applicable,Not applicable
+GAS_SPEB,GAS Streptopain (SpeB),GAS antigen,Streptococcus pyogenes,Cysteine protease / exotoxin B (P0C0J1),Not applicable,Not applicable,Not applicable
+HLA_DQB1_0303,HLA-DQB1*03:03,HLA molecule,Homo sapiens,Class II MHC susceptibility allele,Not applicable,Not applicable,Not applicable
+HLA_DR53,HLA-DR53,HLA molecule,Homo sapiens,Class II MHC presentation complex (DRA*01:01/DRB4*01:01),Not applicable,Not applicable,Not applicable
+HUM_COL1A1,Human Collagen Family (COL1A1),Human extracellular matrix,Homo sapiens,Valvular fibrillar extracellular matrix collagen,Not applicable,Not applicable,Not applicable
+HUM_ELASTIN,Human Valvular Elastin,Human extracellular matrix,Homo sapiens,Alpha-elastin fibers in valve spongiosa and endothelial basement membrane,Not applicable,Not applicable,Not applicable
+HUM_LAM,Human Laminin A Chain,Human protein,Homo sapiens,Valvular basement membrane glycoprotein; HTQNT motif,Not applicable,Not applicable,Not applicable
+HUM_MYH,Human Cardiac Myosin,Human protein,Homo sapiens,Sarcomeric heavy chain (alpha/beta),Not applicable,Not applicable,Not applicable
+HUM_MYH_HMM,Human Cardiac Myosin HMM,Human protein domain,Homo sapiens,Heavy meromyosin subfragment,Not applicable,Not applicable,Not applicable
+HUM_MYH_LMM,Human Cardiac Myosin LMM,Human protein domain,Homo sapiens,Light meromyosin tail domain,Not applicable,Not applicable,Not applicable
+HUM_MYH_S2,Human Cardiac Myosin S2,Human protein domain,Homo sapiens,Subfragment-2 coiled-coil rod,Not applicable,Not applicable,Not applicable
+HUM_PPP1R12B,Human PPP1R12B (MYPT2),Human protein,Homo sapiens,Myosin phosphatase target subunit 2,Not applicable,Not applicable,Not applicable
+HUM_SARCOLEMMA,Human Cardiac Myofiber Sarcolemma,Human cellular structure,Homo sapiens,Sarcolemma and subsarcolemmal sarcoplasm,Not applicable,Not applicable,Not applicable
+HUM_TPM,Human Cardiac Tropomyosin,Human protein,Homo sapiens,Coiled-coil actin-binding sarcomeric protein,Not applicable,Not applicable,Not applicable
+HUM_VALVE_43_65KD,Aortic Valve Protein Fraction (43–65 kDa),Unidentified protein fraction,Homo sapiens,43-65 kDa protein fraction from human rheumatic aortic valve,Not applicable,Not applicable,Not applicable
+HUM_VALVE_EXTRACT,Rheumatic Mitral Valve Extract,Human tissue extract,Homo sapiens,Whole extract of human rheumatic mitral valve leaflet,Not applicable,Not applicable,Not applicable
+HUM_VIM,Human Vimentin,Human protein,Homo sapiens,57 kDa intermediate filament / endothelial surface protein,Not applicable,Not applicable,Not applicable
+HUM_VIM_CTER,Human Vimentin C-terminal (306–312),Human protein domain,Homo sapiens,NDALRQA motif on endothelial cell surface,Not applicable,Not applicable,Not applicable
+HUM_VIM_NTER,Human Vimentin N-terminal (76–80),Human protein domain,Homo sapiens,GVRLL pentapeptide motif on endothelial cell surface,Not applicable,Not applicable,Not applicable
+PEP_HSP70_PEPA,GAS HSP70 Peptide A (121–134),GAS peptide,Streptococcus pyogenes,AYFNDAQRQATKDA; core NDAQRQA,Not indexed in IEDB,Not indexed in IEDB,Not applicable
+PEP_M5_163_177,M5(163–177),GAS peptide,Streptococcus pyogenes,ETIGTLKKILDETVK,14426,http://www.iedb.org/epitope/14426,P02977.2:191-205
+PEP_M5_1_25,M5(1–25),GAS peptide,Streptococcus pyogenes,TVTRGTISDPQRAKEALDKYELENH,52184,http://www.iedb.org/epitope/52184,P02977.2:53-67
+PEP_M5_81_103,M5(81–103),GAS peptide,Streptococcus pyogenes,KQQRDTLSTQKETLEREVQN,33058,http://www.iedb.org/epitope/33058,P02977.2:112-144
+PEP_M5_81_96,M5(81–96),GAS peptide,Streptococcus pyogenes,DKLKQQRDTLSTQKET,8930,http://www.iedb.org/epitope/8930,P02977.2:109-124
+PEP_M5_B1A,M5 B1A (111–129),GAS peptide,Streptococcus pyogenes,TRQELANKQQESKENEKAL,33054,http://www.iedb.org/epitope/33054,P02977.2:160-165
+PEP_M5_B1B2,M5 B1B2 (137–154),GAS peptide,Streptococcus pyogenes,VKDKIAKEQENKETIGTL; core VKDKIA,69186,http://www.iedb.org/epitope/69186,P02977.2:179-196
+PEP_M5_B2,M5 B2 (150–167),GAS peptide,Streptococcus pyogenes,TIGTLKKILDETVKDKIA; core VKDKIA,64312,http://www.iedb.org/epitope/64312,P02977.2:192-209
+PEP_M5_B2B3B,M5 B2B3B (189–206),GAS peptide,Streptococcus pyogenes,DKLAKEQKSKQNIGALKQ; core QKSKQ,8920,http://www.iedb.org/epitope/8920,P02977.2:231-248
+PEP_M5_B3A,M5 B3A (176–193),GAS peptide,Streptococcus pyogenes,IGTLKKILDETVKDKLAK; core VKDKLA,26328,http://www.iedb.org/epitope/26328,P02977.2:218-235
+PEP_M5_B3B,M5 B3B (202–219),GAS peptide,Streptococcus pyogenes,GALKQELAKKDEANKISD,Not indexed in IEDB,Not indexed in IEDB,Not applicable
+PEP_M5_C2A,M5 C2A (254–271),GAS peptide,Streptococcus pyogenes,EASRKGLRRDLDASREAK; core RRDL,31004,http://www.iedb.org/epitope/31004,P02977.2:265-273
+PEP_M5_C3,M5 C3 (293–308),GAS peptide,Streptococcus pyogenes,KGLRRDLDASREAKKQ; core RRDL,31004,http://www.iedb.org/epitope/31004,P02977.2:265-273
+PEP_M5_NT4,M5 NT4 (40–58),GAS peptide,Streptococcus pyogenes,GLKTENEGLKTENEGLKTE; core LKTEN,Not indexed in IEDB,Not indexed in IEDB,Not applicable
+PEP_M5_NT5,M5 NT5 (59–76),GAS peptide,Streptococcus pyogenes,KKEHEAENDKLKQQRDTL,Not indexed in IEDB,Not indexed in IEDB,Not applicable
+PEP_M5_NT6,M5 NT6 (72–89),GAS peptide,Streptococcus pyogenes,QRDTLSTQKETLEREVQN,Not indexed in IEDB,Not indexed in IEDB,Not applicable
+PEP_SPEB_PEPB,GAS Streptopain Peptide B (7–19),GAS peptide,Streptococcus pyogenes,KKKLGVRLLSLLA; core GVRLL,Not indexed in IEDB,Not indexed in IEDB,Not applicable
+HUM_D2R,Dopamine Receptor D2 (DRD2),Human_protein,Homo sapiens,Neuronal surface G-protein coupled receptor implicated in Sydenham chorea,,,

@@ -1,0 +1,12 @@
+How to use,Sheet,Contents
+Core molecular pairs,Mimicry_Pairs,Foreign GAS antigen ↔ human target; sequence/structural similarity; whether the evidence is direct or inferred.
+Antibody mapping,Antibody_Reactivity,Antibody clone/serum source; which bacterial and human antigens it recognizes; methods and caveats.
+T cells and HLA,T_Cell_HLA,"M5 peptide sequences, T-cell evidence, clinical groups, HLA class II binding/presentation."
+Host targets and outcomes,Host_Autoantigens,"Host proteins, cellular locations/functions, downstream immune or tissue effects, and evidence source."
+Non-mimicry evidence,Other_Immune_Genetic,"Cellular hypersensitivity, antibody persistence, autoantibody repertoire, and genetic susceptibility that do not establish a specific molecular mimicry pair."
+Paper catalogue,Paper_Index,All 11 uploaded papers and their respective contributions.
+Evidence codes,Evidence_Codes,SEQ = sequence similarity; STR = structural similarity; Ab-XR = antibody cross-reactivity; T-XR = T-cell cross-reactivity; HLA = HLA binding/association; FUNC = functional tissue/cell effect; ASSOC = clinical/genetic association.
+Critical interpretation,Interpretation_Rules,Sequence similarity is not proof of antibody binding. Antibody binding is not proof of tissue damage. T-cell recognition is not a physical PPI. HLA genetic association is not an antigen–antigen interaction.
+Completeness note,2026_PhIP_Seq_Note,The main article reports 118 enriched peptides mapping to 81 proteins; the complete 81-protein list is in Supplemental Dataset 1 and is not reproduced here because that supplement was not among the uploaded files.
+Completeness note,2019_Review_Note,This is a review article synthesizing prior studies. Its reported pairs should be traced to its cited primary experiments before being assigned primary experimental evidence in a final network.
+Network recommendation,Network_Guidelines,"Use antigen_recognition, antibody_cross_reactivity, T_cell_cross_reactivity, peptide_HLA_binding, sequence_similarity, pathway_activation, and genetic_association as distinct relationship labels."
