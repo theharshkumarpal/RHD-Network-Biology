@@ -2,22 +2,21 @@
 """
 map_degs_to_proteins.py
 -----------------------
-Maps the gold-standard DESeq2 Differentially Expressed Genes (DEGs) from:
-- GSE74235 (PBMC Response to Live GAS vs. Untreated)
-- GSE209591 (Chronic RHD vs. Healthy Normal Controls)
-to their corresponding translated human protein entities:
+Maps the DESeq2 DEGs (padj < 0.05 and |log2FC| >= 1) from:
+- GSE74235: healthy-donor PBMCs, heat-killed GAS 24h vs. untreated 24h
+- GSE209591: RHD vs. healthy whole blood (only 2 healthy controls)
+to human proteins (UniProt, name, GO cellular component, sequence length).
 
 Outputs:
-1. deg_encoded_proteins.csv: Full catalog of all DESeq2-encoded proteins
-2. deg_top_candidate_proteins.csv: Curated high-impact subset for network integration
-3. GSE74235_DESeq2_volcano_plot.png & GSE209591_DESeq2_volcano_plot.png
+1. deg_encoded_proteins.csv: all DEGs with protein annotation
+2. deg_top_candidate_proteins.csv: subset in the network, strongly changed, or on the candidate list
+Volcano plots are made by generate_all_publication_plots.py.
 """
 
 import os
 import sys
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
 import mygene
 
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -84,12 +83,12 @@ if os.path.exists(file_gas):
             continue
         deg_records.append({
             "Gene_Symbol": sym,
-            "Dataset_Source": "GSE74235 (PBMC GAS Trigger)",
+            "Dataset_Source": "GSE74235 (healthy PBMC + heat-killed GAS)",
             "Log2_Fold_Change": row["Log2_Fold_Change"],
             "P_Value": row["P_Value"],
             "FDR_Adj_PValue": row["FDR_Adj_PValue"],
             "Regulation": row["Regulation"],
-            "Significance_Status": "DESeq2 Significant (padj < 0.05, |LFC| >= 1.0)"
+            "Significance_Status": "DESeq2 DEG (padj < 0.05, |LFC| >= 1.0)"
         })
 
 if os.path.exists(file_rhd):
@@ -100,12 +99,12 @@ if os.path.exists(file_rhd):
             continue
         deg_records.append({
             "Gene_Symbol": sym,
-            "Dataset_Source": "GSE209591 (Chronic RHD Patient)",
+            "Dataset_Source": "GSE209591 (RHD vs healthy blood)",
             "Log2_Fold_Change": row["Log2_Fold_Change"],
             "P_Value": row["P_Value"],
             "FDR_Adj_PValue": row["FDR_Adj_PValue"],
             "Regulation": row["Regulation"],
-            "Significance_Status": "DESeq2 Altered (P < 0.05, |LFC| >= 0.5)"
+            "Significance_Status": "DESeq2 DEG (padj < 0.05, |LFC| >= 1.0)"
         })
 
 df_all_degs = pd.DataFrame(deg_records)
@@ -207,73 +206,4 @@ top_candidates = top_candidates.sort_values(["Network_Status", "P_Value"]).reset
 top_candidates.to_csv(OUT_TOP_CSV, index=False)
 print(f"[+] Saved curated high-impact candidate table: {OUT_TOP_CSV} ({len(top_candidates):,} rows)")
 
-# 7. Generate DESeq2 Volcano Plots
-print("[*] Generating DESeq2 Volcano Plots...")
-
-# GSE74235 Volcano Plot
-all_gas = pd.read_csv(os.path.join(DEG_DIR, "GSE74235_DESeq2_all_genes.csv"))
-all_gas["-log10padj"] = -np.log10(np.clip(all_gas["FDR_Adj_PValue"], 1e-100, 1.0))
-
-plt.figure(figsize=(8, 6), dpi=300)
-sig_mask = (all_gas["FDR_Adj_PValue"] < 0.05) & (all_gas["Log2_Fold_Change"].abs() >= 1.0)
-up_mask = sig_mask & (all_gas["Log2_Fold_Change"] > 0)
-down_mask = sig_mask & (all_gas["Log2_Fold_Change"] < 0)
-ns_mask = ~sig_mask
-
-plt.scatter(all_gas.loc[ns_mask, "Log2_Fold_Change"], all_gas.loc[ns_mask, "-log10padj"], c="grey", alpha=0.25, s=10, label="Not Sig")
-plt.scatter(all_gas.loc[up_mask, "Log2_Fold_Change"], all_gas.loc[up_mask, "-log10padj"], c="crimson", alpha=0.7, s=15, label=f"Upregulated ({up_mask.sum():,})")
-plt.scatter(all_gas.loc[down_mask, "Log2_Fold_Change"], all_gas.loc[down_mask, "-log10padj"], c="royalblue", alpha=0.7, s=15, label=f"Downregulated ({down_mask.sum():,})")
-
-cands = ["IL6", "IL1B", "TNF", "TLR2", "ICAM1", "MMP14", "ITGB3", "CD14", "IFNG"]
-for c in cands:
-    m = all_gas[all_gas["Gene_Symbol"] == c]
-    if not m.empty:
-        r = m.iloc[0]
-        plt.scatter(r["Log2_Fold_Change"], r["-log10padj"], c="gold", edgecolors="black", s=65, zorder=5)
-        plt.text(r["Log2_Fold_Change"] + 0.3, r["-log10padj"], c, fontsize=9, fontweight="bold", zorder=6)
-
-plt.axvline(1.0, color="black", linestyle="--", linewidth=0.8, alpha=0.7)
-plt.axvline(-1.0, color="black", linestyle="--", linewidth=0.8, alpha=0.7)
-plt.axhline(-np.log10(0.05), color="black", linestyle="--", linewidth=0.8, alpha=0.7)
-plt.title("GSE74235: DESeq2 Paired Model (Live GAS vs. Untreated)", fontsize=12, fontweight="bold")
-plt.xlabel("Log2 Fold Change (GAS vs. Untreated)", fontsize=11)
-plt.ylabel("-Log10 Adjusted P-value (padj)", fontsize=11)
-plt.legend(frameon=True, loc="upper left")
-plt.tight_layout()
-plt.savefig(os.path.join(DEG_DIR, "GSE74235_DESeq2_volcano_plot.png"))
-plt.close()
-
-# GSE209591 Volcano Plot
-all_rhd = pd.read_csv(os.path.join(DEG_DIR, "GSE209591_DESeq2_all_genes.csv"))
-all_rhd["-log10P"] = -np.log10(np.clip(all_rhd["P_Value"], 1e-10, 1.0))
-
-plt.figure(figsize=(8, 6), dpi=300)
-sig_rhd = (all_rhd["P_Value"] < 0.05) & (all_rhd["Log2_Fold_Change"].abs() >= 0.5)
-up_rhd = sig_rhd & (all_rhd["Log2_Fold_Change"] > 0)
-down_rhd = sig_rhd & (all_rhd["Log2_Fold_Change"] < 0)
-ns_rhd = ~sig_rhd
-
-plt.scatter(all_rhd.loc[ns_rhd, "Log2_Fold_Change"], all_rhd.loc[ns_rhd, "-log10P"], c="grey", alpha=0.25, s=10, label="Not Sig")
-plt.scatter(all_rhd.loc[up_rhd, "Log2_Fold_Change"], all_rhd.loc[up_rhd, "-log10P"], c="crimson", alpha=0.7, s=15, label=f"Upregulated ({up_rhd.sum():,})")
-plt.scatter(all_rhd.loc[down_rhd, "Log2_Fold_Change"], all_rhd.loc[down_rhd, "-log10P"], c="royalblue", alpha=0.7, s=15, label=f"Downregulated ({down_rhd.sum():,})")
-
-cands_rhd = ["ITGB3", "ITGB5", "TLR4", "MMP14", "MYH7", "COL3A1", "MYH1", "FURIN"]
-for c in cands_rhd:
-    m = all_rhd[all_rhd["Gene_Symbol"] == c]
-    if not m.empty:
-        r = m.iloc[0]
-        plt.scatter(r["Log2_Fold_Change"], r["-log10P"], c="gold", edgecolors="black", s=65, zorder=5)
-        plt.text(r["Log2_Fold_Change"] + 0.1, r["-log10P"], c, fontsize=9, fontweight="bold", zorder=6)
-
-plt.axvline(0.5, color="black", linestyle="--", linewidth=0.8, alpha=0.7)
-plt.axvline(-0.5, color="black", linestyle="--", linewidth=0.8, alpha=0.7)
-plt.axhline(-np.log10(0.05), color="black", linestyle="--", linewidth=0.8, alpha=0.7)
-plt.title("GSE209591: DESeq2 Analysis (Chronic RHD vs. Normal Controls)", fontsize=12, fontweight="bold")
-plt.xlabel("Log2 Fold Change (RHD vs. Normal)", fontsize=11)
-plt.ylabel("-Log10 P-value", fontsize=11)
-plt.legend(frameon=True, loc="upper left")
-plt.tight_layout()
-plt.savefig(os.path.join(DEG_DIR, "GSE209591_DESeq2_volcano_plot.png"))
-plt.close()
-
-print("[+] Generated DESeq2 Volcano Plots in deg_results/")
+print("[+] Done. Volcano plots: run generate_all_publication_plots.py")

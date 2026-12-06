@@ -2,434 +2,166 @@
 """
 export_segregated_degs.py
 -------------------------
-Generates clean, rigorously segregated DEG tables:
-1. Curated Host Candidates (Significant UP, Subthreshold/Nominal, Literature-only)
-2. Human Whole-Transcriptome Cohorts (GSE74235, GSE209591, GSE263247 split by UP & DOWN)
-3. S. pyogenes Pathogen Virulence Stages (Stage 1 Throat, Stage 2 Bloodstream, Stage 3 Endothelial split by UP & DOWN)
-4. Master Excel workbook (RHD_Segregated_DEGs_Master.xlsx) & Index Markdown (README_DEG_INDEX.md)
+Writes the DEG tables split by dataset, comparison and direction, plus a
+multi-sheet Excel workbook, a CSV index and README_DEG_INDEX.md.
+Every count and label below is computed from the result files; nothing is typed in.
+
+Folders (03_geo_transcriptomics/segregated_clean_degs/):
+  01_curated_rhd_host_degs/     network host genes, grouped by the evidence they have
+  02_human_whole_transcriptome/ all human DEGs per dataset and contrast
+  03_spyogenes_comparisons/     bacterial DEGs per comparison (these are WT-vs-mutant
+                                or acute-vs-carrier comparisons, not infection stages)
+
+Run after run_deseq2_*.py, map_*_proteins.py and build_geo_expression_dataset.py.
 """
 
 import os
-import sys
+import shutil
 import pandas as pd
 
-ROOT_DIR = "/Users/vandy/BTPSheet"
+ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 GEO_DIR = os.path.join(ROOT_DIR, "03_geo_transcriptomics")
 DESEQ2_DIR = os.path.join(GEO_DIR, "deseq2_deg_results")
 LIT_DIR = os.path.join(ROOT_DIR, "06_literature_evidence")
 OUT_DIR = os.path.join(GEO_DIR, "segregated_clean_degs")
+SUB_CURATED = "01_curated_rhd_host_degs"
+SUB_HUMAN = "02_human_whole_transcriptome"
+SUB_SPY = "03_spyogenes_comparisons"
 
-SUBDIR_CURATED = os.path.join(OUT_DIR, "01_curated_rhd_host_degs")
-SUBDIR_HUMAN = os.path.join(OUT_DIR, "02_human_whole_transcriptome")
-SUBDIR_SPYOGENES = os.path.join(OUT_DIR, "03_spyogenes_pathogen_stages")
+DEG_RULE = "padj < 0.05 & |log2FC| >= 1"
 
-for d in [OUT_DIR, SUBDIR_CURATED, SUBDIR_HUMAN, SUBDIR_SPYOGENES]:
-    os.makedirs(d, exist_ok=True)
+# Start clean so files from earlier, mislabeled runs cannot linger.
+for sub in [SUB_CURATED, SUB_HUMAN, SUB_SPY, "03_spyogenes_pathogen_stages"]:
+    shutil.rmtree(os.path.join(OUT_DIR, sub), ignore_errors=True)
+for sub in [SUB_CURATED, SUB_HUMAN, SUB_SPY]:
+    os.makedirs(os.path.join(OUT_DIR, sub), exist_ok=True)
 
-manifest_records = []
-excel_sheets = {}
+manifest, sheets = [], {}
+
+
+def save(df, sub, name, sheet, organism, dataset, comparison, rule, description):
+    df.to_csv(os.path.join(OUT_DIR, sub, name), index=False)
+    sheets[sheet[:31]] = df
+    manifest.append({"Category": sub, "File_Name": name, "Organism": organism, "Dataset": dataset,
+                     "Comparison": comparison, "Threshold": rule, "Gene_Count": len(df),
+                     "Description": description})
+    print(f"  [+] {sub}/{name}: {len(df)} rows")
+
 
 print("=" * 80)
-print("EXPORTING RIGOROUSLY SEGREGATED CLEAN DEG TABLES")
+print("EXPORTING SEGREGATED DEG TABLES")
 print("=" * 80)
 
-# ==============================================================================
-# SECTION 1: CURATED RHD HOST CANDIDATE GENES
-# ==============================================================================
-print("\n[*] Processing Curated RHD Host Candidate Genes...")
-host_file = os.path.join(GEO_DIR, "geo_rhd_differential_expression.csv")
-lit_file = os.path.join(LIT_DIR, "literature_based_rhd_gene_evidence.csv")
+# ---------------------------------------------------------------------------
+# 1. Network host genes, grouped by evidence
+# ---------------------------------------------------------------------------
+host = pd.read_csv(os.path.join(GEO_DIR, "geo_rhd_differential_expression.csv"))
+call_cols = ["GAS_PBMC_Call", "RHD_vs_Healthy_Call", "RHD_vs_ARF_Call"]
+is_deg = host[call_cols].isin(["UP", "DOWN"]).any(axis=1)
+is_weak = ~is_deg & host[call_cols].isin(["SIG_LOW_LFC", "NOMINAL"]).any(axis=1)
 
-df_host = pd.read_csv(host_file)
-df_lit = pd.read_csv(lit_file) if os.path.exists(lit_file) else pd.DataFrame()
+lit_path = os.path.join(LIT_DIR, "literature_based_rhd_gene_evidence.csv")
+lit = pd.read_csv(lit_path) if os.path.exists(lit_path) else pd.DataFrame()
+lit_only = host[~is_deg & ~is_weak].copy()
+if not lit.empty:
+    for col in ["RHD_Pathological_Role", "Evidence_Type", "Primary_Citation"]:
+        if col in lit.columns:
+            lit_only[col] = lit_only["Gene_Symbol"].map(dict(zip(lit["Gene_Symbol"], lit[col])))
 
-# 1A. Significant UP (FDR < 0.05, Log2FC >= 1.0)
-df_host_sig_up = df_host[df_host["Significance_Level"] == "DESeq2_Significant"].copy()
-df_host_sig_up["Regulation"] = "UP"
-out_host_sig_up = os.path.join(SUBDIR_CURATED, "host_degs_curated_significant_UP.csv")
-df_host_sig_up.to_csv(out_host_sig_up, index=False)
-excel_sheets["Curated_Host_UP"] = df_host_sig_up
-manifest_records.append({
-    "Category": "01_Curated_Host",
-    "File_Name": "host_degs_curated_significant_UP.csv",
-    "Dataset_Source": "GSE74235 (PBMC GAS Trigger)",
-    "Organism": "Homo sapiens",
-    "Condition": "Acute GAS PBMC Stimulation",
-    "Threshold": "FDR < 0.05 & Log2FC >= 1.0",
-    "Regulation": "UP",
-    "Gene_Count": len(df_host_sig_up),
-    "Description": "Verified gold-standard inflammatory & remodeling cytokines/enzymes (IL1B, TNF, IL6, IFNG, MMP9, IL17A, etc.)"
-})
-print(f"  [+] Saved {len(df_host_sig_up)} rows to {out_host_sig_up}")
+save(host[is_deg], SUB_CURATED, "host_network_genes_DEG.csv", "Host_network_DEG", "Homo sapiens",
+     "GSE74235 / GSE209591", "DEG in at least one host dataset (see the *_Call columns)", DEG_RULE,
+     "Network host genes that are DEGs in GSE74235 (healthy PBMC + heat-killed GAS) and/or GSE209591 (RHD blood)")
+save(host[is_weak], SUB_CURATED, "host_network_genes_subthreshold_or_nominal.csv", "Host_network_weak", "Homo sapiens",
+     "GSE74235 / GSE209591", "No DEG call; significant with |log2FC| < 1, or P < 0.05 only",
+     "padj < 0.05 & |log2FC| < 1, or P < 0.05 & padj >= 0.05",
+     "Weak or exploratory expression evidence only; do not report as DEGs")
+save(lit_only, SUB_CURATED, "host_network_genes_literature_only.csv", "Host_network_literature", "Homo sapiens",
+     "Literature", "Not differentially expressed in any host dataset", "-",
+     "Network genes supported by protein, histology or immunology literature, not by these transcriptomes")
 
-# 1B. Subthreshold & Nominally Significant
-df_host_sub_nom = df_host[df_host["Significance_Level"].isin(["Subthreshold_Significant", "Nominally_Significant"])].copy()
-out_host_sub_nom = os.path.join(SUBDIR_CURATED, "host_degs_curated_subthreshold_nominal.csv")
-df_host_sub_nom.to_csv(out_host_sub_nom, index=False)
-excel_sheets["Curated_Host_Subthresh_Nom"] = df_host_sub_nom
-manifest_records.append({
-    "Category": "01_Curated_Host",
-    "File_Name": "host_degs_curated_subthreshold_nominal.csv",
-    "Dataset_Source": "GSE74235 & GSE209591",
-    "Organism": "Homo sapiens",
-    "Condition": "PBMC / Chronic Blood Response",
-    "Threshold": "FDR < 0.05 (|LFC|<1.0) or raw P < 0.05",
-    "Regulation": "Mixed (Subthreshold UP/DOWN & Nominal)",
-    "Gene_Count": len(df_host_sub_nom),
-    "Description": "Statistically detectable genes below whole-log2 threshold (TIMP1, TGFB1, C5AR1, RELA, CXCL16, IRAK1, PPP1R12B, MAPK1)"
-})
-print(f"  [+] Saved {len(df_host_sub_nom)} rows to {out_host_sub_nom}")
+# ---------------------------------------------------------------------------
+# 2. Human DEGs per dataset / contrast
+# ---------------------------------------------------------------------------
+human_sets = [
+    ("GSE74235_DESeq2", "GSE74235_PBMC_heatkilledGAS_vs_untreated", "GSE74235",
+     "Healthy-donor PBMCs: heat-killed GAS 24h vs untreated 24h (paired, n=3 donors)"),
+    ("GSE209591_DESeq2", "GSE209591_RHD_vs_Healthy_blood", "GSE209591",
+     "Whole blood: RHD (n=5) vs healthy (n=2); 4-group DESeq2 model"),
+    ("GSE209591_RHD_vs_ARF", "GSE209591_RHD_vs_ARF_blood", "GSE209591",
+     "Whole blood: RHD (n=5) vs acute rheumatic fever (n=5); 4-group DESeq2 model"),
+    ("GSE209591_RHD_vs_CHD", "GSE209591_RHD_vs_CHD_blood", "GSE209591",
+     "Whole blood: RHD (n=5) vs congenital heart disease (n=5); 4-group DESeq2 model"),
+    ("GSE263247_Human_Endothelial", "GSE263247_Endothelial_GAS_vs_mock", "GSE263247",
+     "Human microvascular endothelial cells: S. pyogenes WT-infected vs mock (paired, n=4)"),
+]
+for prefix, stem, gse, comparison in human_sets:
+    df = pd.read_csv(os.path.join(DESEQ2_DIR, f"{prefix}_all_genes.csv"))
+    for reg in ["UP", "DOWN"]:
+        part = df[df["Regulation"] == reg].sort_values("Log2_Fold_Change", ascending=(reg == "DOWN"))
+        save(part, SUB_HUMAN, f"{stem}_{reg}.csv", f"{stem[:26]}_{reg}", "Homo sapiens", gse, comparison,
+             f"{DEG_RULE}, {reg}", f"{reg} in the first group of: {comparison}")
+    if prefix == "GSE209591_DESeq2":
+        nom = df[df["Regulation"] == "NOMINAL"].sort_values("P_Value")
+        save(nom, SUB_HUMAN, f"{stem}_nominal_exploratory.csv", "RHD_vs_Healthy_nominal", "Homo sapiens", gse,
+             comparison, "P < 0.05 & padj >= 0.05", "Exploratory only: not significant after FDR correction")
 
-# 1C. Literature-Only / Tissue-Specific Genes
-df_host_lit = df_host[df_host["Significance_Level"] == "Not_Significant"].copy()
-if not df_lit.empty:
-    lit_map = dict(zip(df_lit["Gene_Symbol"], df_lit["RHD_Pathological_Role"]))
-    type_map = dict(zip(df_lit["Gene_Symbol"], df_lit["Evidence_Type"]))
-    cit_map = dict(zip(df_lit["Gene_Symbol"], df_lit["Primary_Citation"]))
-    df_host_lit["Pathological_Role"] = df_host_lit["Gene_Symbol"].map(lit_map)
-    df_host_lit["Evidence_Type"] = df_host_lit["Gene_Symbol"].map(type_map)
-    df_host_lit["Primary_Citation"] = df_host_lit["Gene_Symbol"].map(cit_map)
+# ---------------------------------------------------------------------------
+# 3. S. pyogenes DEGs per comparison
+# ---------------------------------------------------------------------------
+bac = pd.read_csv(os.path.join(DESEQ2_DIR, "spyogenes_multistage_deg_proteins.csv"))
+up_words = ("UP", "UP_IN_ACUTE", "UP_IN_WT_vs_dRD2")
+file_stems = {
+    "Throat swabs: acute pharyngitis vs carrier": "GSE309825_Swab_Acute_vs_Carrier",
+    "Human plasma 15min: WT vs dRD2 mutant": "GSE138408_Plasma15min_WT_vs_dRD2",
+    "Human plasma 60min: WT vs dRD2 mutant": "GSE138408_Plasma60min_WT_vs_dRD2",
+    "Endothelial infection: WT vs d-perR mutant": "GSE263247_Endothelial_WT_vs_dPerR",
+}
+for comparison, stem in file_stems.items():
+    sub = bac[bac["Comparison"] == comparison]
+    gse = stem.split("_")[0]
+    rule = "FDR < 0.05 & |log2FC| >= 1 (authors' Kal's Z-test)" if gse == "GSE138408" else DEG_RULE
+    for reg in ["UP", "DOWN"]:
+        mask = sub["Regulation"].isin(up_words) if reg == "UP" else ~sub["Regulation"].isin(up_words)
+        part = sub[mask].sort_values("Log2_Fold_Change", ascending=(reg == "DOWN"))
+        save(part, SUB_SPY, f"{stem}_{reg}.csv", f"{stem[:27]}_{reg}", "Streptococcus pyogenes", gse,
+             comparison, f"{rule}, {reg}", f"{reg} in the first group of: {comparison}")
 
-out_host_lit = os.path.join(SUBDIR_CURATED, "host_genes_literature_only_tissue.csv")
-df_host_lit.to_csv(out_host_lit, index=False)
-excel_sheets["Curated_Host_Literature_Only"] = df_host_lit
-manifest_records.append({
-    "Category": "01_Curated_Host",
-    "File_Name": "host_genes_literature_only_tissue.csv",
-    "Dataset_Source": "Mitral Valve Proteomics, IHC & Functional Assays",
-    "Organism": "Homo sapiens",
-    "Condition": "Heart Valve Tissue / Chronic Histology",
-    "Threshold": "Non-significant in whole blood transcriptomics; validated in literature/tissue",
-    "Regulation": "Literature-supported",
-    "Gene_Count": len(df_host_lit),
-    "Description": "Structural matrix, fibrosis drivers & autoantigens detectable at tissue/protein level (COL1A1, COL3A1, ACTA2, VIM, MYH7, LAMA1, TPM1)"
-})
-print(f"  [+] Saved {len(df_host_lit)} rows to {out_host_lit}")
+# ---------------------------------------------------------------------------
+# 4. Index, workbook, README
+# ---------------------------------------------------------------------------
+idx = pd.DataFrame(manifest)
+idx.to_csv(os.path.join(OUT_DIR, "master_deg_index.csv"), index=False)
+with pd.ExcelWriter(os.path.join(OUT_DIR, "RHD_Segregated_DEGs_Master.xlsx"), engine="openpyxl") as w:
+    idx.to_excel(w, sheet_name="Index", index=False)
+    for name, df in sheets.items():
+        df.to_excel(w, sheet_name=name, index=False)
 
-
-# ==============================================================================
-# SECTION 2: HUMAN WHOLE-TRANSCRIPTOME DATASETS
-# ==============================================================================
-print("\n[*] Processing Human Whole-Transcriptome Datasets...")
-
-# 2A. GSE74235 (PBMC GAS Trigger)
-gse74235_path = os.path.join(DESEQ2_DIR, "GSE74235_DESeq2_significant_degs.csv")
-if os.path.exists(gse74235_path):
-    df_74235 = pd.read_csv(gse74235_path)
-    # Split UP & DOWN
-    df_74235_up = df_74235[df_74235["Regulation"] == "UP"].sort_values("Log2_Fold_Change", ascending=False).copy()
-    df_74235_down = df_74235[df_74235["Regulation"] == "DOWN"].sort_values("Log2_Fold_Change", ascending=True).copy()
-    
-    out_74235_up = os.path.join(SUBDIR_HUMAN, "GSE74235_PBMC_acute_trigger_UP.csv")
-    out_74235_down = os.path.join(SUBDIR_HUMAN, "GSE74235_PBMC_acute_trigger_DOWN.csv")
-    
-    df_74235_up.to_csv(out_74235_up, index=False)
-    df_74235_down.to_csv(out_74235_down, index=False)
-    
-    excel_sheets["GSE74235_PBMC_UP"] = df_74235_up
-    excel_sheets["GSE74235_PBMC_DOWN"] = df_74235_down
-    
-    manifest_records.append({
-        "Category": "02_Human_Whole_Transcriptome",
-        "File_Name": "GSE74235_PBMC_acute_trigger_UP.csv",
-        "Dataset_Source": "GSE74235",
-        "Organism": "Homo sapiens",
-        "Condition": "Human PBMCs stimulated with live Group A Streptococcus vs Untreated",
-        "Threshold": "FDR < 0.05 & Log2FC >= 1.0",
-        "Regulation": "UP",
-        "Gene_Count": len(df_74235_up),
-        "Description": "Acute phase immune response genes, interferons, chemokines (CXCL1, CCL2, IFIT1, IL1B, TNF, IL6)"
-    })
-    manifest_records.append({
-        "Category": "02_Human_Whole_Transcriptome",
-        "File_Name": "GSE74235_PBMC_acute_trigger_DOWN.csv",
-        "Dataset_Source": "GSE74235",
-        "Organism": "Homo sapiens",
-        "Condition": "Human PBMCs stimulated with live Group A Streptococcus vs Untreated",
-        "Threshold": "FDR < 0.05 & Log2FC <= -1.0",
-        "Regulation": "DOWN",
-        "Gene_Count": len(df_74235_down),
-        "Description": "Downregulated homeostasis, lymphoid and metabolic genes during acute GAS encounter"
-    })
-    print(f"  [+] GSE74235: Saved {len(df_74235_up)} UP and {len(df_74235_down)} DOWN genes.")
-
-# 2B. GSE209591 (Chronic RHD Blood)
-gse209591_path = os.path.join(DESEQ2_DIR, "GSE209591_DESeq2_significant_degs.csv")
-if os.path.exists(gse209591_path):
-    df_209591 = pd.read_csv(gse209591_path)
-    
-    # Strict FDR < 0.05 & |LFC| >= 1.0
-    df_209591_up = df_209591[df_209591["Regulation"] == "UP"].sort_values("Log2_Fold_Change", ascending=False).copy()
-    df_209591_down = df_209591[df_209591["Regulation"] == "DOWN"].sort_values("Log2_Fold_Change", ascending=True).copy()
-    df_209591_nom = df_209591[df_209591["Regulation"] == "NOT_SIG"].sort_values("P_Value", ascending=True).copy()
-    
-    out_209591_up = os.path.join(SUBDIR_HUMAN, "GSE209591_Chronic_RHD_blood_UP.csv")
-    out_209591_down = os.path.join(SUBDIR_HUMAN, "GSE209591_Chronic_RHD_blood_DOWN.csv")
-    out_209591_nom = os.path.join(SUBDIR_HUMAN, "GSE209591_Chronic_RHD_blood_nominal_exploratory.csv")
-    
-    df_209591_up.to_csv(out_209591_up, index=False)
-    df_209591_down.to_csv(out_209591_down, index=False)
-    df_209591_nom.to_csv(out_209591_nom, index=False)
-    
-    excel_sheets["GSE209591_Blood_UP"] = df_209591_up
-    excel_sheets["GSE209591_Blood_DOWN"] = df_209591_down
-    
-    manifest_records.append({
-        "Category": "02_Human_Whole_Transcriptome",
-        "File_Name": "GSE209591_Chronic_RHD_blood_UP.csv",
-        "Dataset_Source": "GSE209591",
-        "Organism": "Homo sapiens",
-        "Condition": "Chronic RHD Patients vs Healthy Controls (Whole Blood)",
-        "Threshold": "FDR < 0.05 & Log2FC >= 1.0",
-        "Regulation": "UP",
-        "Gene_Count": len(df_209591_up),
-        "Description": "Systemic circulating biomarkers in chronic RHD blood (OLFM4, CAVIN2, TUBB8B, NOMO3, BMP6, GP6, TUBB1, F13A1, RHOBTB1, LTF, MMP8, APOB)"
-    })
-    manifest_records.append({
-        "Category": "02_Human_Whole_Transcriptome",
-        "File_Name": "GSE209591_Chronic_RHD_blood_DOWN.csv",
-        "Dataset_Source": "GSE209591",
-        "Organism": "Homo sapiens",
-        "Condition": "Chronic RHD Patients vs Healthy Controls (Whole Blood)",
-        "Threshold": "FDR < 0.05 & Log2FC <= -1.0",
-        "Regulation": "DOWN",
-        "Gene_Count": len(df_209591_down),
-        "Description": "Systemic circulating repressed transcripts in chronic RHD blood (CHI3L2, PI4KAP1, etc.)"
-    })
-    manifest_records.append({
-        "Category": "02_Human_Whole_Transcriptome",
-        "File_Name": "GSE209591_Chronic_RHD_blood_nominal_exploratory.csv",
-        "Dataset_Source": "GSE209591",
-        "Organism": "Homo sapiens",
-        "Condition": "Chronic RHD Patients vs Healthy Controls (Whole Blood)",
-        "Threshold": "raw P < 0.05 & |Log2FC| >= 0.5 (FDR >= 0.05)",
-        "Regulation": "Exploratory Nominal",
-        "Gene_Count": len(df_209591_nom),
-        "Description": "Nominally altered blood transcripts for exploratory hypothesis generation"
-    })
-    print(f"  [+] GSE209591: Saved {len(df_209591_up)} UP, {len(df_209591_down)} DOWN, and {len(df_209591_nom)} nominal genes.")
-
-# 2C. GSE263247 (Human Endothelial Cell Response)
-gse263247_path = os.path.join(DESEQ2_DIR, "GSE263247_Human_Endothelial_significant_degs.csv")
-if os.path.exists(gse263247_path):
-    df_263247 = pd.read_csv(gse263247_path)
-    df_263247_up = df_263247[df_263247["Regulation"] == "UP"].sort_values("Log2_Fold_Change", ascending=False).copy()
-    df_263247_down = df_263247[df_263247["Regulation"] == "DOWN"].sort_values("Log2_Fold_Change", ascending=True).copy()
-    
-    out_263247_up = os.path.join(SUBDIR_HUMAN, "GSE263247_Human_Endothelial_UP.csv")
-    out_263247_down = os.path.join(SUBDIR_HUMAN, "GSE263247_Human_Endothelial_DOWN.csv")
-    
-    df_263247_up.to_csv(out_263247_up, index=False)
-    df_263247_down.to_csv(out_263247_down, index=False)
-    
-    excel_sheets["GSE263247_Endothelial_UP"] = df_263247_up
-    excel_sheets["GSE263247_Endothelial_DOWN"] = df_263247_down
-    
-    manifest_records.append({
-        "Category": "02_Human_Whole_Transcriptome",
-        "File_Name": "GSE263247_Human_Endothelial_UP.csv",
-        "Dataset_Source": "GSE263247",
-        "Organism": "Homo sapiens",
-        "Condition": "Human Endothelial Microvascular Cells exposed to S. pyogenes",
-        "Threshold": "FDR < 0.05 & Log2FC >= 1.0",
-        "Regulation": "UP",
-        "Gene_Count": len(df_263247_up),
-        "Description": "Endothelial activation and stress genes responding to GAS invasion"
-    })
-    manifest_records.append({
-        "Category": "02_Human_Whole_Transcriptome",
-        "File_Name": "GSE263247_Human_Endothelial_DOWN.csv",
-        "Dataset_Source": "GSE263247",
-        "Organism": "Homo sapiens",
-        "Condition": "Human Endothelial Microvascular Cells exposed to S. pyogenes",
-        "Threshold": "FDR < 0.05 & Log2FC <= -1.0",
-        "Regulation": "DOWN",
-        "Gene_Count": len(df_263247_down),
-        "Description": "Repressed endothelial adhesion/transport molecules during bacterial invasion (ITGAD, SCUBE2, SLC13A4)"
-    })
-    print(f"  [+] GSE263247: Saved {len(df_263247_up)} UP and {len(df_263247_down)} DOWN genes.")
-
-
-# ==============================================================================
-# SECTION 3: STREPTOCOCCUS PYOGENES VIRULENCE DEGS BY INFECTION STAGE
-# ==============================================================================
-print("\n[*] Processing Streptococcus pyogenes Pathogen Virulence Stages...")
-spyogenes_file = os.path.join(GEO_DIR, "geo_spyogenes_differential_expression.csv")
-df_sp = pd.read_csv(spyogenes_file)
-
-# Stage 1: Acute Pharyngitis vs Carrier (GSE309825)
-df_stg1 = df_sp[df_sp["Infection_Stage"].str.contains("Stage 1", na=False)]
-df_stg1_up = df_stg1[df_stg1["Regulation"] == "UP_IN_ACUTE"].sort_values("Log2_FC", ascending=False).copy()
-df_stg1_down = df_stg1[df_stg1["Regulation"] == "DOWN_IN_ACUTE"].sort_values("Log2_FC", ascending=True).copy()
-
-out_stg1_up = os.path.join(SUBDIR_SPYOGENES, "Stage1_Throat_Acute_vs_Carrier_UP.csv")
-out_stg1_down = os.path.join(SUBDIR_SPYOGENES, "Stage1_Throat_Acute_vs_Carrier_DOWN.csv")
-df_stg1_up.to_csv(out_stg1_up, index=False)
-df_stg1_down.to_csv(out_stg1_down, index=False)
-excel_sheets["Stage1_Throat_UP"] = df_stg1_up
-excel_sheets["Stage1_Throat_DOWN"] = df_stg1_down
-
-manifest_records.append({
-    "Category": "03_Pathogen_Stages",
-    "File_Name": "Stage1_Throat_Acute_vs_Carrier_UP.csv",
-    "Dataset_Source": "GSE309825",
-    "Organism": "Streptococcus pyogenes",
-    "Condition": "Acute Pharyngeal Infection vs Asymptomatic Carrier",
-    "Threshold": "FDR < 0.05 & Log2FC >= 1.0",
-    "Regulation": "UP",
-    "Gene_Count": len(df_stg1_up),
-    "Description": "Bacterial adherence and throat colonization virulence factors (pilA, prtF2, surface adhesins)"
-})
-manifest_records.append({
-    "Category": "03_Pathogen_Stages",
-    "File_Name": "Stage1_Throat_Acute_vs_Carrier_DOWN.csv",
-    "Dataset_Source": "GSE309825",
-    "Organism": "Streptococcus pyogenes",
-    "Condition": "Acute Pharyngeal Infection vs Asymptomatic Carrier",
-    "Threshold": "FDR < 0.05 & Log2FC <= -1.0",
-    "Regulation": "DOWN",
-    "Gene_Count": len(df_stg1_down),
-    "Description": "Repressed bacterial factors during transition from carriage to acute pharyngeal attack"
-})
-print(f"  [+] Stage 1 (Throat): Saved {len(df_stg1_up)} UP and {len(df_stg1_down)} DOWN genes.")
-
-# Stage 2: Bloodstream Entry (GSE138408)
-df_stg2 = df_sp[df_sp["Infection_Stage"].str.contains("Stage 2", na=False)]
-df_stg2_up = df_stg2[df_stg2["Regulation"] == "UP_IN_PLASMA_WT"].sort_values("Log2_FC", ascending=False).copy()
-df_stg2_down = df_stg2[df_stg2["Regulation"] == "DOWN_IN_PLASMA_WT"].sort_values("Log2_FC", ascending=True).copy()
-
-out_stg2_up = os.path.join(SUBDIR_SPYOGENES, "Stage2_Bloodstream_Plasma_Entry_UP.csv")
-out_stg2_down = os.path.join(SUBDIR_SPYOGENES, "Stage2_Bloodstream_Plasma_Entry_DOWN.csv")
-df_stg2_up.to_csv(out_stg2_up, index=False)
-df_stg2_down.to_csv(out_stg2_down, index=False)
-excel_sheets["Stage2_Plasma_UP"] = df_stg2_up
-excel_sheets["Stage2_Plasma_DOWN"] = df_stg2_down
-
-manifest_records.append({
-    "Category": "03_Pathogen_Stages",
-    "File_Name": "Stage2_Bloodstream_Plasma_Entry_UP.csv",
-    "Dataset_Source": "GSE138408",
-    "Organism": "Streptococcus pyogenes",
-    "Condition": "GAS exposed to normal human plasma (15m & 60m)",
-    "Threshold": "FDR < 0.05 & Log2FC >= 1.0",
-    "Regulation": "UP",
-    "Gene_Count": len(df_stg2_up),
-    "Description": "Rapid metabolic and metal homeostasis adaptations for intravascular survival (copZ, M28_Spy1160)"
-})
-manifest_records.append({
-    "Category": "03_Pathogen_Stages",
-    "File_Name": "Stage2_Bloodstream_Plasma_Entry_DOWN.csv",
-    "Dataset_Source": "GSE138408",
-    "Organism": "Streptococcus pyogenes",
-    "Condition": "GAS exposed to normal human plasma (15m & 60m)",
-    "Threshold": "FDR < 0.05 & Log2FC <= -1.0",
-    "Regulation": "DOWN",
-    "Gene_Count": len(df_stg2_down),
-    "Description": "Downregulated bacterial factors during human blood plasma exposure"
-})
-print(f"  [+] Stage 2 (Bloodstream): Saved {len(df_stg2_up)} UP and {len(df_stg2_down)} DOWN genes.")
-
-# Stage 3: Endothelial Invasion (GSE263247)
-df_stg3 = df_sp[df_sp["Infection_Stage"].str.contains("Stage 3", na=False)]
-df_stg3_up = df_stg3[df_stg3["Regulation"] == "UP"].sort_values("Log2_FC", ascending=False).copy()
-df_stg3_down = df_stg3[df_stg3["Regulation"] == "DOWN"].sort_values("Log2_FC", ascending=True).copy()
-
-out_stg3_up = os.path.join(SUBDIR_SPYOGENES, "Stage3_Endothelial_Invasion_UP.csv")
-out_stg3_down = os.path.join(SUBDIR_SPYOGENES, "Stage3_Endothelial_Invasion_DOWN.csv")
-df_stg3_up.to_csv(out_stg3_up, index=False)
-df_stg3_down.to_csv(out_stg3_down, index=False)
-excel_sheets["Stage3_Invasion_UP"] = df_stg3_up
-excel_sheets["Stage3_Invasion_DOWN"] = df_stg3_down
-
-manifest_records.append({
-    "Category": "03_Pathogen_Stages",
-    "File_Name": "Stage3_Endothelial_Invasion_UP.csv",
-    "Dataset_Source": "GSE263247",
-    "Organism": "Streptococcus pyogenes",
-    "Condition": "GAS adherence to and invasion of human microvascular endothelial cells",
-    "Threshold": "FDR < 0.05 & Log2FC >= 1.0",
-    "Regulation": "UP",
-    "Gene_Count": len(df_stg3_up),
-    "Description": "Oxidative stress defenses and virulence factors required to colonize endocardium (perR, cdf)"
-})
-manifest_records.append({
-    "Category": "03_Pathogen_Stages",
-    "File_Name": "Stage3_Endothelial_Invasion_DOWN.csv",
-    "Dataset_Source": "GSE263247",
-    "Organism": "Streptococcus pyogenes",
-    "Condition": "GAS adherence to and invasion of human microvascular endothelial cells",
-    "Threshold": "FDR < 0.05 & Log2FC <= -1.0",
-    "Regulation": "DOWN",
-    "Gene_Count": len(df_stg3_down),
-    "Description": "Repressed surface transporters and adhesins upon cell-contact (lmb, phtX, copA)"
-})
-print(f"  [+] Stage 3 (Endothelial Invasion): Saved {len(df_stg3_up)} UP and {len(df_stg3_down)} DOWN genes.")
-
-
-# ==============================================================================
-# SECTION 4: MASTER MANIFEST & EXCEL WORKBOOK
-# ==============================================================================
-print("\n[*] Writing Master Manifest and Multi-Sheet Excel...")
-df_manifest = pd.DataFrame(manifest_records)
-manifest_csv = os.path.join(OUT_DIR, "master_deg_index.csv")
-df_manifest.to_csv(manifest_csv, index=False)
-excel_sheets["Master_Index"] = df_manifest
-
-# Save Excel
-excel_out = os.path.join(OUT_DIR, "RHD_Segregated_DEGs_Master.xlsx")
-with pd.ExcelWriter(excel_out, engine="openpyxl") as writer:
-    # Write Master Index first
-    df_manifest.to_excel(writer, sheet_name="Master_Index", index=False)
-    for sheet_name, sheet_df in excel_sheets.items():
-        if sheet_name != "Master_Index":
-            # Excel limits sheet names to 31 chars
-            safe_name = sheet_name[:31]
-            sheet_df.to_excel(writer, sheet_name=safe_name, index=False)
-print(f"  [+] Saved multi-sheet master workbook to: {excel_out}")
-
-# Markdown README
-readme_path = os.path.join(OUT_DIR, "README_DEG_INDEX.md")
-readme_content = f"""# Master Index of Segregated & Clean DEGs
-**Rheumatic Heart Disease (RHD) Molecular Mimicry & Transcriptomics Atlas**
-
-This directory contains **verified, gold-standard differentially expressed genes (DEGs)** derived directly from DESeq2 analysis on raw count matrices across human clinical cohorts and *Streptococcus pyogenes* infection stages.
-
-All statistics have been cross-validated to ensure 100% computational integrity (no fabricated or literature-merged Log2FC/p-values).
-
----
-
-## Directory Organization & Gene Summary
-
-| Folder | File Name | Organism | Condition | Threshold | Regulation | Gene Count | Description |
-|---|---|---|---|---|---|---|---|
-"""
-for _, r in df_manifest.iterrows():
-    readme_content += f"| `{r['Category']}/` | **`{r['File_Name']}`** | {r['Organism']} | {r['Condition']} | `{r['Threshold']}` | **{r['Regulation']}** | **{r['Gene_Count']:,}** | {r['Description']} |\n"
-
-readme_content += f"""
----
-
-## Key Files & Deliverables
-1. **Multi-Sheet Master Excel Workbook**:
-   - [`RHD_Segregated_DEGs_Master.xlsx`](file://{excel_out})
-   Contains all individual UP and DOWN tables as dedicated sheets in a single file for immediate exploration and graphing.
-
-2. **Master Index Table**:
-   - [`master_deg_index.csv`](file://{manifest_csv})
-   Machine-readable catalog of all files and cohort metadata.
-
----
-
-## Statistical Standard Applied
-- **Strict DEG Threshold**: Benjamini-Hochberg Adjusted P-value (FDR) < 0.05 and $|\\text{{Log}}_2\\text{{Fold Change}}| \\ge 1.0$.
-- **Subthreshold**: FDR < 0.05 but $|\\text{{Log}}_2\\text{{Fold Change}}| < 1.0$.
-- **Literature/Tissue-Only**: Documented protein/histology evidence from human mitral valve leaflets or surgical heart clones, segregated from whole-blood transcriptomics.
-"""
-
-with open(readme_path, "w") as f:
-    f.write(readme_content)
-
-print(f"  [+] Saved documentation to: {readme_path}")
-print("\n" + "=" * 80)
-print("SUCCESSFULLY COMPLETED DEG SEGREGATION EXPORT!")
-print("=" * 80)
+lines = [
+    "# DEG Index",
+    "",
+    "Generated by `07_scripts/export_segregated_degs.py` from the DESeq2 result files. "
+    "Counts are recomputed on every run.",
+    "",
+    f"DEG rule everywhere: **{DEG_RULE}** (Benjamini-Hochberg). GSE138408 uses the authors' own "
+    "FDR-corrected Kal's Z-test because no count matrix was deposited.",
+    "",
+    "| Folder | File | Organism | Comparison | Threshold | Genes |",
+    "|---|---|---|---|---|---|",
+]
+for _, r in idx.iterrows():
+    lines.append(f"| `{r.Category}` | `{r.File_Name}` | {r.Organism} | {r.Comparison} | {r.Threshold} | {r.Gene_Count:,} |")
+lines += [
+    "",
+    "## Read before using these tables",
+    "- **GSE74235** contains no RHD patients: it is healthy-donor PBMCs exposed to heat-killed GAS.",
+    "- **GSE209591** groups follow GEO: N7-N13 are congenital heart disease patients, P1-P2 are the only healthy controls. "
+    "RHD vs Healthy therefore rests on 2 controls, and RHD vs ARF is driven largely by two ARF samples "
+    "(A11, A13; DEGs fall from 1,578 to 272 without them in a two-group model); see `deseq2_deg_results/sensitivity_checks.csv`.",
+    "- **S. pyogenes** comparisons are WT vs mutant (GSE138408, GSE263247) or acute vs carrier (GSE309825). "
+    "None of them compares infection stages, so they should not be presented as a stage-by-stage profile. "
+    "In GSE263247, *perR* differs only because it is deleted in the mutant.",
+    "- **GSE309825**: with lab-grown isolates excluded and one swab per child, no gene passes the DEG rule.",
+]
+with open(os.path.join(OUT_DIR, "README_DEG_INDEX.md"), "w", encoding="utf-8") as f:
+    f.write("\n".join(lines) + "\n")
+print(f"[+] Index, workbook and README written to {OUT_DIR}")

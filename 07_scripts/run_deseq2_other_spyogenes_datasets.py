@@ -1,20 +1,35 @@
 """
-DESeq2 Pipeline for Additional S. pyogenes GEO Datasets
-======================================================
-1. GSE309825: Acute Pharyngitis vs. Asymptomatic Carrier State (58 Human Throat Swabs)
-2. GSE138408: Human Blood / Plasma Exposure Response (15 mins & 60 mins)
+Differential expression for two more S. pyogenes GEO datasets
+=============================================================
+1. GSE309825 - GAS transcriptomes from children's throat swabs: acute
+   pharyngitis vs. asymptomatic carriage.
+   The series also contains "Liq" samples, i.e. the isolates re-grown in lab
+   broth. 20 of the 21 Liq samples are from acute cases, so mixing them with
+   swabs would confound disease state with growth condition. Analysis is
+   therefore restricted to throat SWABS (in vivo), one swab per child
+   (Swab1, or the only swab available), to avoid counting a child twice.
+   Samples were sequenced on two platforms (GPL20656, GPL35068) and carriers are
+   over-represented on the older one, so the design is ~ platform + condition.
 
-Outputs:
-  - 03_geo_transcriptomics/deseq2_deg_results/GSE309825_Spyogenes_Acute_vs_Carrier_all_genes.csv
-  - 03_geo_transcriptomics/deseq2_deg_results/GSE309825_Spyogenes_Acute_vs_Carrier_significant_degs.csv
-  - 03_geo_transcriptomics/deseq2_deg_results/GSE309825_Spyogenes_volcano_plot.png
-  - 03_geo_transcriptomics/deseq2_deg_results/GSE138408_Spyogenes_Plasma_15min_significant_degs.csv
-  - 03_geo_transcriptomics/deseq2_deg_results/GSE138408_Spyogenes_Plasma_60min_significant_degs.csv
-  - 03_geo_transcriptomics/deseq2_deg_results/GSE138408_Spyogenes_volcano_plot.png
+2. GSE138408 - M28 strain MGAS6180 (WT) vs. its RD2-island deletion mutant
+   (dRD2), both incubated in human plasma for 15 and 60 min (3 replicates each).
+   This is a WT-vs-mutant comparison IN plasma; it does not compare bacteria in
+   plasma vs. outside plasma, so it is not a "bloodstream entry" profile.
+   No count matrix is deposited; the authors' processed tables are used as-is
+   (CLC Genomics, Kal's Z-test with FDR correction - not DESeq2).
+   The authors' fold-change column is "M28dRD2 vs MGAS6180" (mutant / WT).
+   It is converted here to WT / mutant, so UP means higher in WT.
+
+Thresholds: padj (FDR) < 0.05 and |log2FC| >= 1.
+
+Outputs (03_geo_transcriptomics/deseq2_deg_results/):
+  GSE309825_Spyogenes_Acute_vs_Carrier_all_genes.csv / _significant_degs.csv / _volcano_plot.png
+  GSE138408_Spyogenes_Plasma_{15min,60min}_all_genes.csv / _significant_degs.csv
+  GSE138408_Spyogenes_volcano_plot.png
 """
 
 import os
-import sys
+import re
 import gzip
 import numpy as np
 import pandas as pd
@@ -22,28 +37,21 @@ import matplotlib.pyplot as plt
 from pydeseq2.dds import DeseqDataSet
 from pydeseq2.ds import DeseqStats
 
-# Paths
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, ".."))
 RAW_DIR = os.path.join(ROOT_DIR, "03_geo_transcriptomics", "raw_geo_datasets")
 RES_DIR = os.path.join(ROOT_DIR, "03_geo_transcriptomics", "deseq2_deg_results")
 os.makedirs(RES_DIR, exist_ok=True)
 
-def run_gse309825():
-    print("=" * 80)
-    print("ANALYSIS 1: GSE309825 - ACUTE PHARYNGITIS VS. CARRIER (58 THROAT SWABS)")
-    print("=" * 80)
+PADJ_CUT, LFC_CUT = 0.05, 1.0
 
-    counts_path = os.path.join(RAW_DIR, "GSE309825_quant_counts.txt.gz")
-    with gzip.open(counts_path, "rt") as f:
-        counts = pd.read_csv(f, sep="\t", index_col=0)
 
-    # Parse metadata
-    sample_meta = {}
-    for mat in ["GSE309825-GPL20656_series_matrix.txt.gz", "GSE309825-GPL35068_series_matrix.txt.gz"]:
-        p = os.path.join(RAW_DIR, mat)
-        with gzip.open(p, "rt") as f:
-            titles, descs = [], []
+def read_gse309825_metadata():
+    rows = []
+    for platform in ["GPL20656", "GPL35068"]:
+        path = os.path.join(RAW_DIR, f"GSE309825-{platform}_series_matrix.txt.gz")
+        titles, descs = [], []
+        with gzip.open(path, "rt", encoding="utf-8") as f:
             for line in f:
                 if line.startswith("!Sample_title"):
                     titles = [x.strip('"\n ') for x in line.split("\t")[1:]]
@@ -51,175 +59,143 @@ def run_gse309825():
                     descs = [x.strip('"\n ').replace("Library name: ", "") for x in line.split("\t")[1:]]
                 elif line.startswith("!series_matrix_table_begin"):
                     break
-            for t, d in zip(titles, descs):
-                col_id = d.replace("-", "_")
-                cond = "Acute" if t.startswith("Act") else ("Carrier" if t.startswith("Car") else "Unknown")
-                stype = "Swab" if "Swab" in t else "Cultured"
-                sample_meta[col_id] = {"title": t, "condition": cond, "sample_type": stype}
+        for t, d in zip(titles, descs):
+            m = re.match(r"(Act|Car)(\d+)", t)
+            rows.append({
+                "column": d.replace("-", "_"),
+                "title": t,
+                "condition": "Acute" if m.group(1) == "Act" else "Carrier",
+                "child": m.group(1) + m.group(2),
+                "sample_type": "Swab" if "Swab" in t else "Culture",
+                "swab_no": int(re.search(r"Swab(\d+)", t).group(1)) if "Swab" in t else None,
+                "platform": platform,
+            })
+    return pd.DataFrame(rows)
 
-    meta_df = pd.DataFrame.from_dict(sample_meta, orient="index")
+
+def run_gse309825():
+    print("=" * 80)
+    print("GSE309825 - GAS in throat swabs: acute pharyngitis vs. carrier")
+    print("=" * 80)
+
+    with gzip.open(os.path.join(RAW_DIR, "GSE309825_quant_counts.txt.gz"), "rt") as f:
+        counts = pd.read_csv(f, sep="\t", index_col=0)
+
+    meta = read_gse309825_metadata()
+    print(f"[*] Series: {len(meta)} samples ({(meta.sample_type == 'Swab').sum()} swabs, "
+          f"{(meta.sample_type == 'Culture').sum()} lab cultures)")
+    swabs = meta[meta.sample_type == "Swab"].sort_values(["child", "swab_no"])
+    swabs = swabs.groupby("child", as_index=False).first()
+    meta_df = swabs.set_index("column")[["condition", "platform", "child", "title"]]
+    print(f"[*] Using one swab per child: {(meta_df.condition == 'Acute').sum()} acute, "
+          f"{(meta_df.condition == 'Carrier').sum()} carrier")
+    print(pd.crosstab(meta_df.platform, meta_df.condition).to_string())
+
     counts = counts[meta_df.index].T
+    counts = counts.loc[:, counts.sum(axis=0) >= 10]
+    print(f"[*] Count matrix: {counts.shape[0]} samples x {counts.shape[1]} genes; design ~ platform + condition")
 
-    # Filter low count genes
-    genes_keep = counts.columns[counts.sum(axis=0) >= 10]
-    counts_filtered = counts[genes_keep]
-    print(f"[*] Counts matrix: {counts_filtered.shape[0]} samples x {counts_filtered.shape[1]} genes")
-    print(f"    - Acute samples:   {(meta_df['condition'] == 'Acute').sum()}")
-    print(f"    - Carrier samples: {(meta_df['condition'] == 'Carrier').sum()}")
-
-    dds = DeseqDataSet(
-        counts=counts_filtered,
-        metadata=meta_df,
-        design_factors="condition",
-        refit_cooks=True,
-        n_cpus=4
-    )
+    dds = DeseqDataSet(counts=counts, metadata=meta_df[["condition", "platform"]],
+                       design="~ platform + condition", refit_cooks=True, n_cpus=4, quiet=True)
     dds.deseq2()
+    stat = DeseqStats(dds, contrast=["condition", "Acute", "Carrier"], n_cpus=4, quiet=True)
+    stat.summary()
+    res = stat.results_df.copy()
 
-    stat_res = DeseqStats(dds, contrast=["condition", "Acute", "Carrier"], n_cpus=4)
-    stat_res.summary()
-    res_df = stat_res.results_df.copy()
+    sig = res["padj"] < PADJ_CUT
+    res["Regulation"] = np.where(sig & (res["log2FoldChange"] >= LFC_CUT), "UP_IN_ACUTE",
+                        np.where(sig & (res["log2FoldChange"] <= -LFC_CUT), "DOWN_IN_ACUTE", "NOT_SIG"))
+    res["Comparison"] = "Acute vs carrier (throat swabs, one per child; ~ platform + condition)"
 
-    # Regulation
-    def classify(row):
-        if row["padj"] < 0.05:
-            if row["log2FoldChange"] >= 1.0:
-                return "UP_IN_ACUTE"
-            elif row["log2FoldChange"] <= -1.0:
-                return "DOWN_IN_ACUTE"
-        return "NOT_SIG"
-
-    res_df["Regulation"] = res_df.apply(classify, axis=1)
-
-    # Save CSVs
-    all_csv = os.path.join(RES_DIR, "GSE309825_Spyogenes_Acute_vs_Carrier_all_genes.csv")
+    res.to_csv(os.path.join(RES_DIR, "GSE309825_Spyogenes_Acute_vs_Carrier_all_genes.csv"))
+    sig_df = res[res["Regulation"] != "NOT_SIG"].sort_values("padj")
     sig_csv = os.path.join(RES_DIR, "GSE309825_Spyogenes_Acute_vs_Carrier_significant_degs.csv")
-
-    res_df.to_csv(all_csv)
-    sig_df = res_df[res_df["Regulation"] != "NOT_SIG"].sort_values(by="padj")
     sig_df.to_csv(sig_csv)
+    print(f"[+] {(sig_df.Regulation == 'UP_IN_ACUTE').sum()} UP, {(sig_df.Regulation == 'DOWN_IN_ACUTE').sum()} DOWN "
+          f"in acute (padj < {PADJ_CUT}, |LFC| >= {LFC_CUT}) -> {sig_csv}")
 
-    print(f"[+] GSE309825 DESeq2 Summary (padj < 0.05, |Log2FC| >= 1.0):")
-    print(f"    - Significantly Upregulated in Acute:   {(sig_df['Regulation'] == 'UP_IN_ACUTE').sum()}")
-    print(f"    - Significantly Downregulated in Acute: {(sig_df['Regulation'] == 'DOWN_IN_ACUTE').sum()}")
-    print(f"    - Total Significant DEGs:               {len(sig_df)}")
-    print(f"    - Saved to: {sig_csv}")
-
-    # Volcano Plot
+    valid = res.dropna(subset=["log2FoldChange", "padj"]).copy()
+    valid["y"] = -np.log10(valid["padj"].clip(lower=1e-30))
     plt.figure(figsize=(9, 7), dpi=300)
-    valid = res_df.dropna(subset=["log2FoldChange", "padj"]).copy()
-    valid["neg_log10_padj"] = -np.log10(valid["padj"].clip(lower=1e-30))
-
-    up = valid[valid["Regulation"] == "UP_IN_ACUTE"]
-    down = valid[valid["Regulation"] == "DOWN_IN_ACUTE"]
-    not_sig = valid[valid["Regulation"] == "NOT_SIG"]
-
-    plt.scatter(not_sig["log2FoldChange"], not_sig["neg_log10_padj"], c="lightgray", s=15, alpha=0.5, label="Not Significant")
-    plt.scatter(up["log2FoldChange"], up["neg_log10_padj"], c="#dc2626", s=30, alpha=0.8, label=f"Upregulated in Acute ({len(up)})")
-    plt.scatter(down["log2FoldChange"], down["neg_log10_padj"], c="#2563eb", s=30, alpha=0.8, label=f"Downregulated in Acute ({len(down)})")
-
-    # Annotate top genes
-    for idx, r in up.head(5).iterrows():
-        label = idx.replace("cds-", "")
-        plt.annotate(label, (r["log2FoldChange"], r["neg_log10_padj"]), fontsize=8, fontweight="bold",
-                     xytext=(5, 5), textcoords="offset points")
-
-    plt.axvline(x=1.0, color="gray", linestyle="--", alpha=0.6)
-    plt.axvline(x=-1.0, color="gray", linestyle="--", alpha=0.6)
-    plt.axhline(y=-np.log10(0.05), color="gray", linestyle="--", alpha=0.6)
-
-    plt.title("GSE309825: S. pyogenes Acute Pharyngitis vs. Asymptomatic Carrier\n(58 Human Clinical Throat Swabs - DESeq2)", fontsize=12, fontweight="bold")
-    plt.xlabel("Log2 Fold Change (Acute / Carrier)", fontsize=11)
-    plt.ylabel("-Log10 Adjusted P-Value", fontsize=11)
+    for reg, col, lab in [("NOT_SIG", "lightgray", "Not significant"), ("UP_IN_ACUTE", "#dc2626", "Up in acute"),
+                          ("DOWN_IN_ACUTE", "#2563eb", "Down in acute")]:
+        v = valid[valid.Regulation == reg]
+        plt.scatter(v["log2FoldChange"], v["y"], c=col, s=15 if reg == "NOT_SIG" else 30,
+                    alpha=0.5 if reg == "NOT_SIG" else 0.8, label=f"{lab} ({len(v)})")
+    for x in (LFC_CUT, -LFC_CUT):
+        plt.axvline(x=x, color="gray", linestyle="--", alpha=0.6)
+    plt.axhline(y=-np.log10(PADJ_CUT), color="gray", linestyle="--", alpha=0.6)
+    n_a, n_c = (meta_df.condition == "Acute").sum(), (meta_df.condition == "Carrier").sum()
+    plt.title(f"GSE309825: S. pyogenes in throat swabs, acute pharyngitis vs. carrier\n"
+              f"({n_a} acute vs {n_c} carrier children; DESeq2 ~ platform + condition)", fontsize=12, fontweight="bold")
+    plt.xlabel("Log2 fold change (acute / carrier)", fontsize=11)
+    plt.ylabel("-Log10 adjusted P-value", fontsize=11)
     plt.legend(frameon=True, loc="upper right")
     plt.grid(True, linestyle=":", alpha=0.4)
-
-    plot_path = os.path.join(RES_DIR, "GSE309825_Spyogenes_volcano_plot.png")
     plt.tight_layout()
-    plt.savefig(plot_path)
+    plt.savefig(os.path.join(RES_DIR, "GSE309825_Spyogenes_volcano_plot.png"))
     plt.close()
-    print(f"[+] Saved volcano plot to: {plot_path}")
+
+
+def load_gse138408(timepoint):
+    df = pd.read_excel(os.path.join(RAW_DIR, f"GSE138408_Processed_file_{timepoint}s.xlsx"))
+    fc_col = [c for c in df.columns if "fold-change" in c.lower()][0]
+    p_col = [c for c in df.columns if "fdr" in c.lower()][0]
+    assert "vs MGAS6180" in fc_col, f"Unexpected fold-change column: {fc_col}"
+    # CLC signed fold change (mutant / WT): |FC| >= 1, sign = direction. Convert to log2(WT / mutant).
+    log2_mut_vs_wt = np.log2(df[fc_col].abs()) * np.sign(df[fc_col])
+    out = pd.DataFrame({
+        "Gene name": df["Gene name"],
+        "WT_Normalized_Expression": df["WT normalized expression value"],
+        "dRD2_Normalized_Expression": df[[c for c in df.columns
+                                          if "normalized expression" in c and not c.startswith("WT")][0]],
+        "Log2_Fold_Change": -log2_mut_vs_wt,
+        "FDR_PValue": df[p_col],
+    })
+    sig = out["FDR_PValue"] < PADJ_CUT
+    out["Regulation"] = np.where(sig & (out["Log2_Fold_Change"] >= LFC_CUT), "UP_IN_WT_vs_dRD2",
+                        np.where(sig & (out["Log2_Fold_Change"] <= -LFC_CUT), "DOWN_IN_WT_vs_dRD2", "NOT_SIG"))
+    out["Comparison"] = f"MGAS6180 WT vs dRD2 mutant, both in human plasma {timepoint.replace('_', ' ')}"
+    out["Statistic"] = "Authors' processed table: CLC Kal's Z-test, FDR-corrected (not DESeq2)"
+    return out
+
 
 def run_gse138408():
     print("\n" + "=" * 80)
-    print("ANALYSIS 2: GSE138408 - S. PYOGENES HUMAN PLASMA EXPOSURE (15m & 60m)")
+    print("GSE138408 - M28 WT vs dRD2 mutant in human plasma (15 and 60 min)")
     print("=" * 80)
+    results = {}
+    for tp, label in [("15_min", "15min"), ("60_min", "60min")]:
+        df = load_gse138408(tp)
+        df.to_csv(os.path.join(RES_DIR, f"GSE138408_Spyogenes_Plasma_{label}_all_genes.csv"), index=False)
+        sig = df[df.Regulation != "NOT_SIG"].sort_values("FDR_PValue")
+        out = os.path.join(RES_DIR, f"GSE138408_Spyogenes_Plasma_{label}_significant_degs.csv")
+        sig.to_csv(out, index=False)
+        print(f"[+] {label}: {(sig.Regulation == 'UP_IN_WT_vs_dRD2').sum()} higher in WT, "
+              f"{(sig.Regulation == 'DOWN_IN_WT_vs_dRD2').sum()} higher in dRD2 -> {out}")
+        results[label] = df
 
-    f15_path = os.path.join(RAW_DIR, "GSE138408_Processed_file_15_mins.xlsx")
-    f60_path = os.path.join(RAW_DIR, "GSE138408_Processed_file_60_mins.xlsx")
-
-    df15 = pd.read_excel(f15_path)
-    df60 = pd.read_excel(f60_path)
-
-    # Standardize 15 mins
-    pcol15 = [c for c in df15.columns if "p-value" in c.lower() or "fdr" in c.lower()][0]
-    fccol15 = [c for c in df15.columns if "fold-change" in c.lower() or "fold change" in c.lower()][0]
-
-    df15["Log2_Fold_Change"] = np.log2(df15[fccol15].abs().clip(lower=1e-5)) * np.sign(df15[fccol15])
-    df15["FDR_PValue"] = df15[pcol15]
-
-    def classify_15(row):
-        if row["FDR_PValue"] < 0.05:
-            if row["Log2_Fold_Change"] >= 1.0:
-                return "UP_IN_PLASMA_WT"
-            elif row["Log2_Fold_Change"] <= -1.0:
-                return "DOWN_IN_PLASMA_WT"
-        return "NOT_SIG"
-
-    df15["Regulation"] = df15.apply(classify_15, axis=1)
-    sig15 = df15[df15["Regulation"] != "NOT_SIG"].sort_values(by="FDR_PValue")
-    out15 = os.path.join(RES_DIR, "GSE138408_Spyogenes_Plasma_15min_significant_degs.csv")
-    sig15.to_csv(out15, index=False)
-    print(f"[+] GSE138408 (15m Plasma) Summary (FDR < 0.05, |Log2FC| >= 1.0):")
-    print(f"    - Significant DEGs: {len(sig15)} (Saved to {out15})")
-
-    # Standardize 60 mins
-    pcol60 = [c for c in df60.columns if "p-value" in c.lower() or "fdr" in c.lower()][0]
-    fccol60 = [c for c in df60.columns if "fold-change" in c.lower() or "fold change" in c.lower()][0]
-
-    df60["Log2_Fold_Change"] = np.log2(df60[fccol60].abs().clip(lower=1e-5)) * np.sign(df60[fccol60])
-    df60["FDR_PValue"] = df60[pcol60]
-    df60["Regulation"] = df60.apply(classify_15, axis=1)
-    sig60 = df60[df60["Regulation"] != "NOT_SIG"].sort_values(by="FDR_PValue")
-    out60 = os.path.join(RES_DIR, "GSE138408_Spyogenes_Plasma_60min_significant_degs.csv")
-    sig60.to_csv(out60, index=False)
-    print(f"[+] GSE138408 (60m Plasma) Summary (FDR < 0.05, |Log2FC| >= 1.0):")
-    print(f"    - Significant DEGs: {len(sig60)} (Saved to {out60})")
-
-    # Volcano Plot for GSE138408
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15, 6), dpi=300)
-
-    for ax, df, title, sig_cnt in [(ax1, df15, "15 Minutes Plasma Exposure", len(sig15)),
-                                   (ax2, df60, "60 Minutes Plasma Exposure", len(sig60))]:
+    fig, axes = plt.subplots(1, 2, figsize=(15, 6), dpi=300)
+    for ax, (label, df) in zip(axes, results.items()):
         v = df.dropna(subset=["Log2_Fold_Change", "FDR_PValue"]).copy()
-        v["neg_log10_fdr"] = -np.log10(v["FDR_PValue"].clip(lower=1e-30))
-        up = v[v["Regulation"] == "UP_IN_PLASMA_WT"]
-        down = v[v["Regulation"] == "DOWN_IN_PLASMA_WT"]
-        ns = v[v["Regulation"] == "NOT_SIG"]
-
-        ax.scatter(ns["Log2_Fold_Change"], ns["neg_log10_fdr"], c="lightgray", s=15, alpha=0.5, label="Not Sig")
-        ax.scatter(up["Log2_Fold_Change"], up["neg_log10_fdr"], c="#dc2626", s=25, alpha=0.8, label=f"UP ({len(up)})")
-        ax.scatter(down["Log2_Fold_Change"], down["neg_log10_fdr"], c="#2563eb", s=25, alpha=0.8, label=f"DOWN ({len(down)})")
-
-        for _, r in up.head(4).iterrows():
-            ax.annotate(str(r["Gene name"]), (r["Log2_Fold_Change"], r["neg_log10_fdr"]), fontsize=8, fontweight="bold",
-                        xytext=(4, 4), textcoords="offset points")
-
-        ax.axvline(x=1.0, color="gray", linestyle="--", alpha=0.6)
-        ax.axvline(x=-1.0, color="gray", linestyle="--", alpha=0.6)
-        ax.axhline(y=-np.log10(0.05), color="gray", linestyle="--", alpha=0.6)
-        ax.set_title(f"GSE138408: {title}\n(Total Sig: {sig_cnt})", fontsize=11, fontweight="bold")
-        ax.set_xlabel("Log2 Fold Change", fontsize=10)
-        ax.set_ylabel("-Log10 FDR", fontsize=10)
+        v["y"] = -np.log10(v["FDR_PValue"].clip(lower=1e-30))
+        for reg, col, lab in [("NOT_SIG", "lightgray", "Not significant"), ("UP_IN_WT_vs_dRD2", "#dc2626", "Higher in WT"),
+                              ("DOWN_IN_WT_vs_dRD2", "#2563eb", "Higher in ΔRD2")]:
+            s = v[v.Regulation == reg]
+            ax.scatter(s["Log2_Fold_Change"], s["y"], c=col, s=15 if reg == "NOT_SIG" else 25,
+                       alpha=0.5 if reg == "NOT_SIG" else 0.8, label=f"{lab} ({len(s)})")
+        for x in (LFC_CUT, -LFC_CUT):
+            ax.axvline(x=x, color="gray", linestyle="--", alpha=0.6)
+        ax.axhline(y=-np.log10(PADJ_CUT), color="gray", linestyle="--", alpha=0.6)
+        ax.set_title(f"GSE138408: WT vs ΔRD2 in human plasma, {label}", fontsize=11, fontweight="bold")
+        ax.set_xlabel("Log2 fold change (WT / ΔRD2)", fontsize=10)
+        ax.set_ylabel("-Log10 FDR (authors' Kal's Z-test)", fontsize=10)
         ax.legend(frameon=True, loc="upper right")
         ax.grid(True, linestyle=":", alpha=0.4)
-
     plt.tight_layout()
-    v_path = os.path.join(RES_DIR, "GSE138408_Spyogenes_volcano_plot.png")
-    plt.savefig(v_path)
+    plt.savefig(os.path.join(RES_DIR, "GSE138408_Spyogenes_volcano_plot.png"))
     plt.close()
-    print(f"[+] Saved volcano plot to: {v_path}")
-    print("=" * 80)
+
 
 if __name__ == "__main__":
     run_gse309825()

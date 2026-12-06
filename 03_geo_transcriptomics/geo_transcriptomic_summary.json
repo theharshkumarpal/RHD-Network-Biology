@@ -1,23 +1,54 @@
 {
-  "Human_DEGs": {
-    "Total_Evaluated_Genes": 42,
-    "DESeq2_Significant_Full_Threshold": 12,
-    "Subthreshold_Significant_FDR_Pass_Only": 5,
-    "Nominally_Significant_Raw_P": 3,
-    "Not_Significant": 22,
-    "Datasets_Used": [
-      "GSE209591",
-      "GSE74235"
+  "GEO_Accession": "GSE209591",
+  "Tissue": "Whole blood",
+  "Method": "PyDESeq2, one model ~ condition on all 17 samples; Wald test; BH FDR",
+  "DEG_Threshold": "padj < 0.05 and |log2FC| >= 1",
+  "Sample_Groups": {
+    "Healthy": [
+      "P1",
+      "P2"
     ],
-    "Significance_Threshold": "DESeq2_Significant: FDR < 0.05 and |Log2FC| >= 1.0; Subthreshold: FDR < 0.05 and |Log2FC| < 1.0; Nominal: raw P < 0.05"
-  },
-  "Spyogenes_DEGs": {
-    "Total_Genes": 226,
-    "Datasets_Used": [
-      "GSE263247",
-      "GSE138408",
-      "GSE309825"
+    "CHD": [
+      "N7",
+      "N8",
+      "N9",
+      "N12",
+      "N13"
+    ],
+    "ARF": [
+      "A8",
+      "A9",
+      "A11",
+      "A12",
+      "A13"
+    ],
+    "RHD": [
+      "A5",
+      "C39",
+      "C41",
+      "C42",
+      "C44"
     ]
   },
-  "Audit_Findings": "Previous files in build_geo_expression_dataset.py had manually invented p-values (e.g. 4.1e-8, 1.2e-6). Now all statistics are verified directly from DESeq2 runs on raw GEO datasets."
+  "Note": "N7-N13 are congenital heart disease (CHD) patients, not healthy controls. RHD vs Healthy rests on only 2 healthy samples (P1, P2).",
+  "Total_Genes_Tested": 17897,
+  "RHD_vs_Healthy": {
+    "UP": 4,
+    "DOWN": 36,
+    "Significant_LFC_below_1": 0,
+    "Nominal_only": 2260
+  },
+  "RHD_vs_ARF": {
+    "UP": 396,
+    "DOWN": 1379,
+    "Significant_LFC_below_1": 443,
+    "Nominal_only": 2808
+  },
+  "RHD_vs_CHD": {
+    "UP": 1,
+    "DOWN": 1,
+    "Significant_LFC_below_1": 0,
+    "Nominal_only": 685
+  },
+  "Mimicry_Targets_Evaluated": 502
 }

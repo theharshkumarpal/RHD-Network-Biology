@@ -32,13 +32,19 @@ BTPSheet/
 │
 ├── 📁 03_geo_transcriptomics/          # RNA-seq Transcriptomics & DEG Analysis
 │   ├── raw_geo_datasets/              # Raw data from NCBI GEO (GSE209591, GSE74235, etc.)
-│   ├── deseq2_deg_results/            # Gold-standard DESeq2 differential expression results
-│   │   ├── GSE74235_DESeq2_significant_degs.csv  # 1,235 significant DEGs in Strep infection
-│   │   ├── GSE74235_DESeq2_volcano_plot.png      # Volcano plot of Strep immune surge
-│   │   ├── GSE209591_DESeq2_significant_degs.csv # 1,215 altered genes in chronic RHD
-│   │   ├── GSE209591_DESeq2_volcano_plot.png     # Volcano plot of chronic RHD targets
-│   │   ├── deg_encoded_proteins.csv              # All DEGs mapped to UniProt IDs & proteins
-│   │   └── deg_top_candidate_proteins.csv        # Curated top candidate targets (406 rows)
+│   ├── deseq2_deg_results/            # DESeq2 results (padj < 0.05 & |log2FC| >= 1)
+│   │   ├── GSE74235_DESeq2_*              # Healthy PBMCs + heat-killed GAS vs untreated: 766 up, 466 down
+│   │   ├── GSE209591_DESeq2_*             # Whole blood, RHD vs healthy (n=5 vs 2): 4 up, 36 down
+│   │   ├── GSE209591_RHD_vs_ARF_*         # Whole blood, RHD vs ARF (n=5 vs 5): 396 up, 1,379 down
+│   │   ├── GSE209591_RHD_vs_CHD_*         # Whole blood, RHD vs congenital heart disease: 1 up, 1 down
+│   │   ├── GSE263247_*                    # Endothelial dual RNA-seq (WT vs ΔperR; infected vs mock)
+│   │   ├── GSE309825_*                    # GAS in throat swabs, acute vs carrier: 0 DEGs
+│   │   ├── GSE138408_*                    # M28 WT vs ΔRD2 in human plasma (authors' statistics)
+│   │   ├── sensitivity_checks.csv         # How DEG counts change under alternative models
+│   │   ├── deg_encoded_proteins.csv       # Host DEGs mapped to UniProt (1,241 rows)
+│   │   └── deg_top_candidate_proteins.csv # Network / strongly changed / candidate subset (430 rows)
+│   ├── segregated_clean_degs/         # DEG tables split by dataset, comparison and direction
+│   ├── README_DATA_QUALITY_ASSESSMENT.md # Corrections made and caveats for each dataset
 │   └── geo_rhd_whole_transcriptome_degs.csv      # Whole-blood transcriptomic summary
 │
 ├── 📁 04_sequence_structural_mimicry/  # Sequence Alignments & AlphaFold 3D Structures
@@ -83,12 +89,24 @@ BTPSheet/
 All analysis scripts can be executed directly from the project root or from `07_scripts/`:
 
 ```bash
-# 1. Run DESeq2 Differential Expression Analysis:
-python3 07_scripts/run_deseq2_analysis.py
+pip install -r requirements.txt
 
-# 2. Map DEGs to Human Proteins and Generate Volcano Plots:
+# Differential expression (run in this order)
+python3 07_scripts/run_deseq2_analysis.py                  # GSE74235, GSE209591
+python3 07_scripts/run_deseq2_spyogenes_endothelial.py     # GSE263247
+python3 07_scripts/run_deseq2_other_spyogenes_datasets.py  # GSE309825, GSE138408
+python3 07_scripts/process_geo_transcriptomics.py          # GSE209591 summary table
 python3 07_scripts/map_degs_to_proteins.py
+python3 07_scripts/map_spyogenes_degs_to_proteins.py
+python3 07_scripts/map_all_spyogenes_datasets_proteins.py
+python3 07_scripts/build_geo_expression_dataset.py         # also updates network node expression columns
+python3 07_scripts/export_segregated_degs.py
+python3 07_scripts/generate_all_publication_plots.py
+python3 07_scripts/sensitivity_checks.py
 
-# 3. Calculate Network Topologies & Centralities:
+# Network topology
 python3 07_scripts/analyze_network.py
 ```
+
+On Windows, clone to a short path (for example `C:hd`): some file paths in this
+repository are long enough to hit the 260-character limit.

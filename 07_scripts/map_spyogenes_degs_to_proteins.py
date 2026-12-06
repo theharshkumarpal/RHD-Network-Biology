@@ -2,7 +2,7 @@
 Map Streptococcus pyogenes (GAS) DEGs to Encoded Proteins
 =========================================================
 This script maps all significantly dysregulated genes of S. pyogenes from GSE263247
-(endothelial invasion) to their translated protein products, including:
+(WT vs. d-perR mutant, both infecting endothelial cells) to their protein products, including:
   - Gene Symbols and Locus Tags (RefSeq NC_011375.1 / NZ131)
   - NCBI RefSeq Protein Accessions (WP_...)
   - UniProt Accessions
@@ -51,7 +51,7 @@ PROTEIN_ANNOTATIONS = {
         "uniprot": "Q99XW2",
         "localization": "Cytoplasm",
         "category": "Fatty Acid Biosynthesis",
-        "rhd_relevance": "Enoyl-ACP reductase; remodels bacterial membrane phospholipids during human endothelial invasion"
+        "rhd_relevance": "Enoyl-ACP reductase; remodels bacterial membrane phospholipids; PerR-dependent during endothelial infection"
     },
     "fabZ": {
         "uniprot": "Q99XW6",
