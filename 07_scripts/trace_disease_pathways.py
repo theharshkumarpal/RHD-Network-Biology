@@ -33,7 +33,7 @@ import pandas as pd
 import networkx as nx
 
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-DIR = ROOT_DIR
+DIR = os.path.join(ROOT_DIR, "02_pathway_subnetworks")
 NODES_CSV = os.path.join(ROOT_DIR, "01_cytoscape_network", "network_nodes_expanded.csv")
 EDGES_CSV = os.path.join(ROOT_DIR, "01_cytoscape_network", "network_edges_expanded.csv")
 

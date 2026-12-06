@@ -293,20 +293,25 @@ def main():
             if gene in by_gene.index:
                 g = by_gene.loc[gene]
                 call = g["GAS_PBMC_Call"]
-                df_node.at[idx, "Log2_Fold_Change"] = num(g["GAS_PBMC_Log2FC"], 0.0)
-                df_node.at[idx, "P_Value"] = num(g["GAS_PBMC_P_Value"], 1.0)
-                df_node.at[idx, "Adj_P_Value"] = num(g["GAS_PBMC_Padj"], 1.0)
+                df_node.at[idx, "Log2_Fold_Change"] = num(g["GAS_PBMC_Log2FC"], np.nan)
+                df_node.at[idx, "P_Value"] = num(g["GAS_PBMC_P_Value"], np.nan)
+                df_node.at[idx, "Adj_P_Value"] = num(g["GAS_PBMC_Padj"], np.nan)
                 df_node.at[idx, "Expression_Regulation"] = (
                     {"UP": "Up in GAS-stimulated PBMCs", "DOWN": "Down in GAS-stimulated PBMCs"}.get(call, CALL_TEXT.get(call, call)))
                 df_node.at[idx, "Expression_Source"] = "GSE74235 (healthy PBMC + heat-killed GAS)"
                 df_node.at[idx, "RHD_Blood_Log2FC"] = g["RHD_vs_Healthy_Log2FC"]
                 df_node.at[idx, "RHD_Blood_Padj"] = g["RHD_vs_Healthy_Padj"]
                 df_node.at[idx, "RHD_Blood_Call"] = g["RHD_vs_Healthy_Call"]
-            elif str(nrow.get("Node_Type", "")).startswith("GAS"):
-                df_node.at[idx, "Log2_Fold_Change"] = 0.0
-                df_node.at[idx, "P_Value"] = 1.0
-                df_node.at[idx, "Adj_P_Value"] = 1.0
-                df_node.at[idx, "Expression_Regulation"] = "Not evaluated (pathogen trigger)"
+            else:
+                # Not a measured human gene: leave the statistics empty rather than
+                # writing placeholder values (log2FC 0, P 1) that look like results.
+                for col in ["Log2_Fold_Change", "P_Value", "Adj_P_Value"]:
+                    df_node.at[idx, col] = np.nan
+                for col in ["Expression_Source", "RHD_Blood_Log2FC", "RHD_Blood_Padj", "RHD_Blood_Call"]:
+                    df_node.at[idx, col] = ""
+                df_node.at[idx, "Expression_Regulation"] = (
+                    "Not evaluated (pathogen trigger)" if str(nrow.get("Node_Type", "")).startswith("GAS")
+                    else "Not evaluated (not a measured gene)")
         df_node.to_csv(path, index=False)
         print(f"[+] Updated network node expression columns: {path}")
 
