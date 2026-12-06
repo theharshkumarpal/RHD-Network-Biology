@@ -1,6 +1,6 @@
 {
   "PubMed_Query_Scope": "Rheumatic Heart Disease & Rheumatic Fever Immunology/Mimicry",
-  "Total_PubMed_Citations_Matched": 6976,
+  "Total_PubMed_Citations_Matched": 6981,
   "Total_Articles_Deep_Parsed": 5000,
   "Unique_MeSH_Descriptors_Extracted": 3957,
   "Unique_Chemicals_Extracted": 1321,
@@ -251,5 +251,5 @@
       "Citations": 1023
     }
   ],
-  "Execution_Time_Seconds": 118.47
+  "Execution_Time_Seconds": 1.62
 }

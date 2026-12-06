@@ -2,14 +2,18 @@
 """
 run_deseq2_spyogenes_endothelial.py
 -----------------------------------
-Calculates Differentially Expressed Genes (DEGs) for:
-1. Streptococcus pyogenes NZ131 during human endothelial cell invasion (GSE263247)
-   - Compares Wild-Type (WT) invading bacteria vs. PerR-regulated virulence mutant (d-perR) (N=4 vs N=4)
-   - Evaluates active expression and regulation of key streptococcal virulence/mimicry factors
-     (emm, speB, slo, scpA, dnaK, sagA, etc.)
-2. Human Microvascular Endothelial Host Response (HMEC-1)
-   - Compares GAS WT-infected endothelial cells vs. Mock uninfected controls (N=4 vs N=4)
-   - Evaluates endothelial activation markers (VCAM1, ICAM1, VIM, etc.)
+Calculates Differentially Expressed Genes (DEGs) for GSE263247 (dual RNA-seq of
+human microvascular endothelial cells infected with S. pyogenes NZ131, M49):
+1. Bacterial genes: wild type (WT) vs. the PerR deletion mutant (d-perR), both
+   during infection of endothelial cells (n=4 vs n=4).
+   This is a MUTANT comparison: it finds PerR-dependent genes. It does NOT compare
+   invading vs. non-invading bacteria, so it is not an "invasion stage" profile.
+   perR itself comes out as "UP in WT" only because it is deleted in the mutant.
+2. Human genes: WT-infected vs. mock-infected endothelial cells (n=4 vs n=4).
+
+Each replicate set (library prefix 0110, 0111, 0112, 0113) contains one mock, one
+WT and one d-perR sample processed together, so both models use the paired
+design ~ batch + condition.
 
 Pipeline:
 - Loads featureCounts outputs for all 12 samples
@@ -35,7 +39,7 @@ OUT_DIR = os.path.join(ROOT_DIR, "03_geo_transcriptomics", "deseq2_deg_results")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 print("=" * 80)
-print("DESeq2 PIPELINE: STREPTOCOCCUS PYOGENES & HUMAN ENDOTHELIAL INVASION (GSE263247)")
+print("DESeq2 PIPELINE: GSE263247 dual RNA-seq (S. pyogenes NZ131 + human endothelial cells)")
 print("=" * 80)
 
 # 1. Fetch & Parse S. pyogenes NZ131 Feature Table (NC_011375.1)
@@ -154,7 +158,7 @@ print(f"    Loaded {df_spy_raw.shape[0]:,} S. pyogenes genes and {df_human_raw.s
 # PART 1: Streptococcus pyogenes DESeq2 (WT vs. d-perR during invasion)
 # ==============================================================================
 print("\n" + "=" * 75)
-print("ANALYSIS 1: STREPTOCOCCUS PYOGENES INVASION DEGs (WT vs. d-perR, N=4 vs N=4)")
+print("ANALYSIS 1: S. PYOGENES PerR-DEPENDENT GENES (WT vs. d-perR during infection, n=4 vs n=4)")
 print("=" * 75)
 
 wt_cols = ["WT_1", "WT_2", "WT_3", "WT_4"]
@@ -167,13 +171,14 @@ spy_counts_df = spy_counts_df.loc[:, spy_counts_df.sum(axis=0) >= 10]
 print(f"[*] Filtered bacterial genes: {spy_counts_df.shape[1]:,} retained with sum >= 10.")
 
 spy_meta = pd.DataFrame({
+    "batch": ["B1", "B2", "B3", "B4"] * 2,
     "condition": ["WT"] * 4 + ["dPerR"] * 4
 }, index=spy_counts_df.index)
 
-dds_spy = DeseqDataSet(counts=spy_counts_df, metadata=spy_meta, design="~ condition", n_cpus=4)
+dds_spy = DeseqDataSet(counts=spy_counts_df, metadata=spy_meta, design="~ batch + condition", n_cpus=4, quiet=True)
 dds_spy.deseq2()
 
-stat_spy = DeseqStats(dds_spy, contrast=["condition", "WT", "dPerR"], n_cpus=4)
+stat_spy = DeseqStats(dds_spy, contrast=["condition", "WT", "dPerR"], n_cpus=4, quiet=True)
 stat_spy.summary()
 res_spy = stat_spy.results_df.copy()
 
@@ -188,6 +193,9 @@ res_spy = res_spy.rename(columns={"log2FoldChange": "Log2_Fold_Change", "pvalue"
 res_spy["Regulation"] = np.where((res_spy["Log2_Fold_Change"] >= 1.0) & (res_spy["FDR_Adj_PValue"] < 0.05), "UP",
                         np.where((res_spy["Log2_Fold_Change"] <= -1.0) & (res_spy["FDR_Adj_PValue"] < 0.05), "DOWN", "NOT_SIG"))
 
+res_spy["Comparison"] = "WT vs d-perR mutant (both infecting endothelial cells)"
+res_spy["Note"] = np.where(res_spy["Gene_Symbol"].str.lower() == "perr",
+                           "Deleted in the mutant: difference is the knockout itself, not biology", "")
 res_spy = res_spy.sort_values("FDR_Adj_PValue").reset_index(drop=True)
 
 # Export
@@ -226,13 +234,14 @@ hum_counts_df = hum_counts_df.loc[:, hum_counts_df.sum(axis=0) >= 10]
 print(f"[*] Filtered human genes: {hum_counts_df.shape[1]:,} retained with sum >= 10.")
 
 hum_meta = pd.DataFrame({
+    "batch": ["B1", "B2", "B3", "B4"] * 2,
     "condition": ["Mock"] * 4 + ["GAS_WT"] * 4
 }, index=hum_counts_df.index)
 
-dds_hum = DeseqDataSet(counts=hum_counts_df, metadata=hum_meta, design="~ condition", n_cpus=4)
+dds_hum = DeseqDataSet(counts=hum_counts_df, metadata=hum_meta, design="~ batch + condition", n_cpus=4, quiet=True)
 dds_hum.deseq2()
 
-stat_hum = DeseqStats(dds_hum, contrast=["condition", "GAS_WT", "Mock"], n_cpus=4)
+stat_hum = DeseqStats(dds_hum, contrast=["condition", "GAS_WT", "Mock"], n_cpus=4, quiet=True)
 stat_hum.summary()
 res_hum = stat_hum.results_df.copy()
 
@@ -278,7 +287,7 @@ plt.scatter(res_spy.loc[down_m, "Log2_Fold_Change"], res_spy.loc[down_m, "-log10
 plt.axvline(1.0, color="black", linestyle="--", linewidth=0.8, alpha=0.7)
 plt.axvline(-1.0, color="black", linestyle="--", linewidth=0.8, alpha=0.7)
 plt.axhline(-np.log10(0.05), color="black", linestyle="--", linewidth=0.8, alpha=0.7)
-plt.title("Streptococcus pyogenes: Virulence Regulation During Endothelial Invasion (GSE263247)", fontsize=11, fontweight="bold")
+plt.title("GSE263247: S. pyogenes NZ131 WT vs. ΔperR during endothelial infection", fontsize=11, fontweight="bold")
 plt.xlabel("Log2 Fold Change (WT vs. d-perR)", fontsize=11)
 plt.ylabel("-Log10 Adjusted P-value (padj)", fontsize=11)
 plt.legend(frameon=True, loc="upper right")

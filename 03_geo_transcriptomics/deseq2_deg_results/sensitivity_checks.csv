@@ -1,0 +1,11 @@
+Dataset,Contrast,Model,Design,Samples,DEGs,Min_padj,Main_analysis
+GSE209591,RHD vs Healthy,"4-group model, all 17 samples",~ condition,17,40,2.0978345583035696e-15,yes
+GSE209591,RHD vs ARF,"4-group model, all 17 samples",~ condition,17,1775,2.1773989286711971e-10,yes
+GSE209591,RHD vs CHD,"4-group model, all 17 samples",~ condition,17,2,0.005827162882184815,yes
+GSE209591,RHD vs Healthy,RHD + Healthy only,~ condition,7,186,4.6308371536363175e-08,
+GSE209591,RHD vs ARF,RHD + ARF only,~ condition,10,1578,9.804740115591553e-10,
+GSE209591,RHD vs ARF,"RHD + ARF without A11, A13",~ condition,8,272,1.9537489766806132e-06,
+GSE309825,Acute vs Carrier,one swab per child,~ platform + condition,34,0,0.9993292186887066,yes
+GSE309825,Acute vs Carrier,one swab per child,~ condition,34,1,0.021169799612622053,
+GSE309825,Acute vs Carrier,all swabs (repeat swabs kept),~ platform + condition,37,1,0.01347007931616775,
+GSE309825,Acute vs Carrier,original: swabs + lab cultures mixed,~ condition,58,73,0.000527734731359633,

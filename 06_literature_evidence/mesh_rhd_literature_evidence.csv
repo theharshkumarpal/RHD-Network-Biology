@@ -1392,7 +1392,7 @@ Lupus Coagulation Inhibitor,General Biomedical Concept,3,0.06,0.1631,No
 Cryopreservation,General Biomedical Concept,3,0.06,0.1631,No
 "Herpesvirus 4, Human",General Biomedical Concept,3,0.06,0.1631,No
 Bone Marrow Cells,General Biomedical Concept,3,0.06,0.1631,No
-"Creatine Kinase, MB Form",General Biomedical Concept,3,0.06,0.1631,Yes
+"Creatine Kinase, MB Form",General Biomedical Concept,3,0.06,0.1631,No
 Troponin T,General Biomedical Concept,3,0.06,0.1631,No
 Hematoma,General Biomedical Concept,3,0.06,0.1631,No
 Electrophysiology,General Biomedical Concept,3,0.06,0.1631,No
@@ -2673,7 +2673,7 @@ Cell Death,General Biomedical Concept,1,0.02,0.0816,No
 Mycobacterium Infections,General Biomedical Concept,1,0.02,0.0816,No
 Myelodysplastic Syndromes,General Biomedical Concept,1,0.02,0.0816,No
 Protein Isoforms,General Biomedical Concept,1,0.02,0.0816,No
-Chemokine CCL1,Cytokine / Inflammatory Mediator,1,0.02,0.0816,Yes
+Chemokine CCL1,Cytokine / Inflammatory Mediator,1,0.02,0.0816,No
 Chemokine CCL3,Cytokine / Inflammatory Mediator,1,0.02,0.0816,Yes
 Chemokine CXCL9,Cytokine / Inflammatory Mediator,1,0.02,0.0816,Yes
 Fetal Growth Retardation,General Biomedical Concept,1,0.02,0.0816,No

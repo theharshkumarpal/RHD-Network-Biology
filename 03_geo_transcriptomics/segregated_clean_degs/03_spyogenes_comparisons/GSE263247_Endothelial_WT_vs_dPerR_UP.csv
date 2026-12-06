@@ -1,0 +1,13 @@
+Gene_Symbol,Identifier,Protein_Name,Subcellular_Location,Log2_Fold_Change,FDR_Adj_PValue,Regulation,Comparison,Dataset_Source
+perR,SPY49_RS01005,peroxide-responsive transcriptional repressor PerR,"Cytoplasm, Nucleoid",3.0885475512810974,6.221564260677974e-24,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+fabK,SPY49_RS06765,enoyl-[acyl-carrier-protein] reductase FabK,Cytoplasm,1.3298973171833834,4.0618236706394635e-12,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+nrdH,SPY49_RS05445,redoxin NrdH,Cytoplasm,1.2837195956279415,0.025385293106699763,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+accC,SPY49_RS06735,acetyl-CoA carboxylase biotin carboxylase subunit,Cytoplasm,1.2092562010171073,2.289322674558683e-11,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+fabZ,SPY49_RS06740,3-hydroxyacyl-ACP dehydratase FabZ,Cytoplasm,1.201467546661071,3.802634202593894e-05,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+fabF,SPY49_RS06750,beta-ketoacyl-ACP synthase II,Cytoplasm,1.1721884981866388,9.133773754404307e-09,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+fabG,SPY49_RS06755,3-oxoacyl-[acyl-carrier-protein] reductase,Cytoplasm,1.1405438275846345,7.26518787303268e-10,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+accA,SPY49_RS06725,acetyl-CoA carboxylase carboxyl transferase subunit alpha,Cytoplasm,1.0716363254567478,1.7375104666505646e-07,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+pflB,SPY49_RS07130,serine hydrolase,Cytoplasm,1.0434827482846298,7.875431819018317e-07,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+arcC,SPY49_RS05895,carbamate kinase,Cytoplasm,1.0398946158403448,0.04857538640845971,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+fabD,SPY49_RS06760,ACP S-malonyltransferase,Cytoplasm,1.0203133209669326,1.395427146390269e-06,UP,Endothelial infection: WT vs d-perR mutant,GSE263247
+accD,SPY49_RS06730,"acetyl-CoA carboxylase, carboxyltransferase subunit beta",Cytoplasm,1.0065102224319757,3.0321631119358355e-07,UP,Endothelial infection: WT vs d-perR mutant,GSE263247

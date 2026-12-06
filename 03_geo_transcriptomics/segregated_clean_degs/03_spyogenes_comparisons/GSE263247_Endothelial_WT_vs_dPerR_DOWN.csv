@@ -1,0 +1,8 @@
+Gene_Symbol,Identifier,Protein_Name,Subcellular_Location,Log2_Fold_Change,FDR_Adj_PValue,Regulation,Comparison,Dataset_Source
+copA,SPY49_RS05665,heavy metal translocating P-type ATPase,Cell membrane,-3.423545672945982,2.358174416290228e-140,DOWN,Endothelial infection: WT vs d-perR mutant,GSE263247
+lmb,SPY49_RS08240,metal ABC transporter substrate-binding lipoprotein/laminin-binding adhesin Lmb,"Cell surface, Lipoprotein",-2.4149207426691333,3.729883922176215e-09,DOWN,Endothelial infection: WT vs d-perR mutant,GSE263247
+phtX,SPY49_RS08235,pneumococcal-type histidine triad protein,Cell surface,-2.3904223439198753,1.4713155639026017e-14,DOWN,Endothelial infection: WT vs d-perR mutant,GSE263247
+adcA,SPY49_RS02860,zinc ABC transporter substrate-binding protein AdcA,"Cell surface, Lipoprotein",-1.984578195110329,1.978760411122932e-30,DOWN,Endothelial infection: WT vs d-perR mutant,GSE263247
+sdaB,SPY49_RS08355,streptodornase B,Secreted / Extracellular,-1.3413863871345784,3.231595816936221e-09,DOWN,Endothelial infection: WT vs d-perR mutant,GSE263247
+scrB,SPY49_RS07000,sucrose-6-phosphate hydrolase,Cytoplasm,-1.2805659027463416,0.039065089984937545,DOWN,Endothelial infection: WT vs d-perR mutant,GSE263247
+dps,SPY49_RS05850,Dps family protein,"Cytoplasm, Nucleoid",-1.0880379609106319,8.358393124631118e-18,DOWN,Endothelial infection: WT vs d-perR mutant,GSE263247

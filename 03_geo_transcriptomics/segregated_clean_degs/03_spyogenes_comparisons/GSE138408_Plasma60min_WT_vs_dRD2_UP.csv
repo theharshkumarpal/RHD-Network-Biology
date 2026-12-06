@@ -1,0 +1,23 @@
+Gene_Symbol,Identifier,Protein_Name,Subcellular_Location,Log2_Fold_Change,FDR_Adj_PValue,Regulation,Comparison,Dataset_Source
+mrp,mrp,Bacterial protein,Cytoplasm,2.131401787608278,0.0,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1275,M28_Spy1275,DnaD-like protein,Cytoplasm,1.9719856238304034,0.0016627910075187001,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+ssb1,ssb1,phage single-strand DNA binding protein,Cytoplasm,1.7835606217179307,0.0,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1277,M28_Spy1277,phage protein,Cytoplasm,1.7400318972139897,5.48751290554529e-14,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1274,M28_Spy1274,phage protein,Cytoplasm,1.722466024471091,8.612246484168916e-12,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1071,M28_Spy1071,hypothetical protein,Cytoplasm,1.669851398307669,0.02207925831201332,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+tag,tag,colligrin,Cytoplasm,1.615336149764675,0.0,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+ruvA,ruvA,DNA-3-methyladenine glycosylase,Cytoplasm,1.469218537429907,0.0,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1278,M28_Spy1278,phage protein,Cytoplasm,1.4391116342577015,1.5415062647975922e-05,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1265,M28_Spy1265,phage protein,Cytoplasm,1.3028823391968158,2.4614681002362337e-09,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1281,M28_Spy1281,phage antirepressor protein,Cytoplasm,1.2756344426134274,9.848389233873033e-05,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0326,M28_Spy0326,copper homeostasis protein,Cytoplasm,1.248451082689357,0.0,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1271,M28_Spy1271,phage protein,Cytoplasm,1.1699250014423124,8.740025964511334e-08,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1267,M28_Spy1267,phage protein,Cytoplasm,1.1458508664634548,9.277294465584592e-06,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0698,M28_Spy0698,rhodanese-related sulfurtransferases,Cytoplasm,1.139930261144475,0.001038034461580452,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+mutL,mutL,multidrug resistance protein B,Cytoplasm,1.1362148750865624,0.0,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1280,M28_Spy1280,phage protein,Cytoplasm,1.1208155955402461,6.0652602680969105e-09,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_SpyR0011,M28_SpyR0011,tRNA-Ala,Cytoplasm,1.1124747292584127,5.7382252847995856e-08,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+lmrP,lmrP,holliday junction DNA helicase,Cytoplasm,1.1091345929178444,0.0,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0083,M28_Spy0083,DNA-directed RNA polymerase beta' chain,Cytoplasm,1.1050289168216176,0.0,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+ssb2.1,ssb2.1,phage protein,Cytoplasm,1.0588936890535685,0.00048341576167794105,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1264,M28_Spy1264,phage protein,Cytoplasm,1.014213859219701,7.407974473664301e-05,UP_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408

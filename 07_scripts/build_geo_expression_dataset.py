@@ -2,11 +2,20 @@
 """
 build_geo_expression_dataset.py
 -------------------------------
-Extracts genuine DESeq2 differential expression statistics for human host genes
-and Streptococcus pyogenes virulence factors from raw GEO datasets:
-- GSE209591: Chronic RHD whole blood vs healthy normal controls
-- GSE74235: PBMCs stimulated with live Group A Streptococcus
-- GSE263247 / GSE138408 / GSE309825: S. pyogenes invasion & plasma entry stages
+Collects DESeq2 statistics for the network's human genes and the S. pyogenes DEGs.
+
+Human genes: every dataset is reported in its own columns; nothing is chosen
+per gene by "best p-value".
+- GAS_PBMC_*        GSE74235: healthy-donor PBMCs + heat-killed GAS vs untreated
+                    (an acute immune trigger in healthy cells, NOT RHD patients)
+- RHD_vs_Healthy_*  GSE209591: RHD vs healthy whole blood (only 2 healthy controls)
+- RHD_vs_ARF_*      GSE209591: RHD vs acute rheumatic fever whole blood
+Network nodes get the GSE74235 values (fixed rule, chosen before looking at
+results) in Log2_Fold_Change / P_Value / Adj_P_Value / Expression_Regulation,
+plus the RHD-vs-Healthy values in separate RHD_Blood_* columns.
+
+Bacterial genes: one row per significant gene per comparison (GSE309825,
+GSE138408 15/60 min, GSE263247); the "Comparison" column says what was compared.
 
 Outputs:
 - 03_geo_transcriptomics/geo_rhd_differential_expression.csv: Gold-standard human DEG table
@@ -17,6 +26,7 @@ Outputs:
 import csv
 import os
 import json
+import numpy as np
 import pandas as pd
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -28,9 +38,9 @@ OUTPUT_BAC = os.path.join(BASE, "geo_spyogenes_differential_expression.csv")
 NODES_EXPANDED = os.path.join(ROOT_DIR, "01_cytoscape_network", "network_nodes_expanded.csv")
 NODES_DRUGS = os.path.join(ROOT_DIR, "01_cytoscape_network", "network_nodes_with_drugs.csv")
 
-def load_gse209591_all():
+def load_gse209591_all(prefix="GSE209591_DESeq2"):
     results = {}
-    path = os.path.join(DESEQ2, "GSE209591_DESeq2_all_genes.csv")
+    path = os.path.join(DESEQ2, prefix + "_all_genes.csv")
     if not os.path.exists(path):
         return results
     with open(path) as f:
@@ -45,7 +55,7 @@ def load_gse209591_all():
                     reg = row.get("Regulation", "NOT_SIG")
                     results[gene] = {
                         "Log2FC": lfc, "P_Value": pval, "FDR": fdr,
-                        "Regulation": reg, "Source": "GSE209591"
+                        "Regulation": reg, "Source": prefix
                     }
                 except (ValueError, KeyError):
                     pass
@@ -194,300 +204,117 @@ UNIPROT_MAP = {
     "PPP1R12B": {"UniProt": "O60890", "Protein": "Protein Phosphatase 1 Regulatory Subunit 12B", "Subcellular": "Intracellular"},
 }
 
-def pick_best_human_result(gene, gse209591, gse74235, whole_tx):
-    candidates = []
-    for dataset_name, dataset in [("GSE74235", gse74235), ("GSE209591", gse209591)]:
-        if gene in dataset:
-            d = dataset[gene]
-            candidates.append({
-                "source": dataset_name,
-                "lfc": d["Log2FC"],
-                "pval": d["P_Value"],
-                "fdr": d["FDR"],
-                "reg": d["Regulation"],
-            })
+ROLES = {'IFNG': 'Th1 cytokine', 'TNF': 'Major effector cytokine', 'IL1B': 'Pro-inflammatory cytokine', 'IL6': 'Acute phase cytokine', 'IL17A': 'Th17 cytokine', 'IL4': 'Protective Th2 cytokine', 'CXCL9': 'IFN-gamma-induced chemokine', 'CXCL16': 'Scavenger chemokine', 'CXCR3': 'Chemokine receptor on Th1 cells', 'ICAM1': 'Adhesion molecule', 'VCAM1': 'Endothelial adhesion receptor', 'SELE': 'E-selectin', 'ITGA4': 'Integrin alpha-4', 'ITGB1': 'Integrin beta-1', 'C3': 'Central complement component', 'C5': 'Complement component', 'C5AR1': 'C5a receptor', 'C1QA': 'Classical complement initiator A chain', 'C1QB': 'Classical complement B chain', 'NFKB1': 'NF-kB p105/p50', 'RELA': 'NF-kB p65', 'IRAK1': 'IL-1R kinase', 'TRAF6': 'Ubiquitin ligase', 'TGFB1': 'TGF-beta master regulator', 'SMAD2': 'TGF-beta effector', 'SMAD3': 'TGF-beta effector', 'SMAD4': 'Common co-SMAD', 'MAPK1': 'ERK2', 'MAPK3': 'ERK1', 'MMP2': 'Gelatinase A', 'MMP9': 'Gelatinase B', 'TIMP1': 'MMP inhibitor', 'COL1A1': 'Fibrillar collagen', 'COL3A1': 'Reparative collagen', 'ACTA2': 'Alpha-SMA', 'VIM': 'Vimentin', 'ELN': 'Elastin', 'MYH7': 'Cardiac beta-myosin', 'LAMA1': 'Laminin alpha-1', 'TPM1': 'Tropomyosin', 'ACTC1': 'Cardiac actin', 'PPP1R12B': 'MYPT2'}
 
-    if not candidates:
-        if gene in whole_tx:
-            d = whole_tx[gene]
-            return {
-                "source": "GSE209591_Transcriptome",
-                "lfc": d["Log2FC"],
-                "pval": d["P_Value"],
-                "fdr": d["FDR"],
-                "reg": d["Regulation"],
-                "sig_level": "Not_Significant"
-            }
-        return None
+CALL_TEXT = {
+    "UP": "UP", "DOWN": "DOWN", "SIG_LOW_LFC": "significant, |log2FC| < 1",
+    "NOMINAL": "nominal only (P < 0.05, padj >= 0.05)", "NOT_SIG": "not significant",
+}
 
-    def sort_key(c):
-        fdr = c["fdr"] if c["fdr"] is not None else 1.0
-        pval = c["pval"] if c["pval"] is not None else 1.0
-        lfc = abs(c["lfc"])
-        if fdr < 0.05 and lfc >= 1.0:
-            rank = 0
-        elif fdr < 0.05:
-            rank = 1
-        elif pval < 0.05:
-            rank = 2
-        else:
-            rank = 3
-        return (rank, fdr, pval)
 
-    candidates.sort(key=sort_key)
-    best = candidates[0]
-    fdr = best["fdr"] if best["fdr"] is not None else 1.0
-    pval = best["pval"] if best["pval"] is not None else 1.0
-    lfc = best["lfc"]
+def stats_for(gene, dataset):
+    d = dataset.get(gene)
+    if d is None:
+        return None, None, None, "not tested"
+    return d["Log2FC"], d["P_Value"], d["FDR"], d["Regulation"]
 
-    if fdr < 0.05 and abs(lfc) >= 1.0:
-        best["sig_level"] = "DESeq2_Significant"
-    elif fdr < 0.05 and abs(lfc) < 1.0:
-        best["sig_level"] = "Subthreshold_Significant"
-    elif pval < 0.05:
-        best["sig_level"] = "Nominally_Significant"
-    else:
-        best["sig_level"] = "Not_Significant"
 
-    return best
+def fmt(x, spec):
+    return "NA" if x is None or (isinstance(x, float) and x != x) else format(x, spec)
 
-def determine_regulation(lfc, sig_level):
-    if sig_level == "DESeq2_Significant":
-        return "Upregulated in RHD" if lfc > 0 else "Downregulated in RHD"
-    elif sig_level == "Subthreshold_Significant":
-        return f"Sub-threshold (FDR < 0.05, |LFC| < 1.0; {'up' if lfc > 0 else 'down'})"
-    elif sig_level == "Nominally_Significant":
-        return f"Nominally Significant (P < 0.05, FDR >= 0.05; {'up' if lfc > 0 else 'down'})"
-    else:
-        if lfc > 0:
-            return "Not Significant (trend upward)"
-        elif lfc < 0:
-            return "Not Significant (trend downward)"
-        else:
-            return "Not Significant"
 
-def build_clinical_context(gene, lfc, sig_level, source):
-    contexts = {
-        "IFNG": "Th1 cytokine; highly significant DEG in GAS-stimulated PBMCs (FC=5.66, FDR=7.1e-12); intralesional driver",
-        "TNF": "Major effector cytokine; highly significant DEG in GAS-stimulated PBMCs (FC=3.60, FDR=9.5e-94); cytotoxic",
-        "IL1B": "Pro-inflammatory cytokine; massive DEG in GAS-stimulated PBMCs (FC=6.90, FDR=0.0); endothelial activator",
-        "IL6": "Acute phase cytokine; massive DEG in GAS-stimulated PBMCs (FC=10.32, FDR=3.9e-53); systemic hallmark",
-        "IL17A": "Th17 cytokine; significant DEG in GAS-stimulated PBMCs (FC=7.11, FDR=3.9e-3); implicated in calcification",
-        "IL4": "Protective Th2 cytokine; NOT differentially expressed in blood transcriptomics (LFC=+0.03, NS); literature defect is protein-level",
-        "CXCL9": "IFN-gamma-induced chemokine; significant DEG in GAS-stimulated PBMCs (FC=4.55, FDR=5.0e-4); recruits CXCR3+ T cells",
-        "CXCL16": "Scavenger chemokine; sub-threshold in GAS response (LFC=0.455, FDR=7.2e-3, |LFC|<1.0); not significant in chronic RHD blood",
-        "CXCR3": "Chemokine receptor on Th1 cells; not significantly altered in transcriptomic blood cohorts; literature-defined receptor",
-        "ICAM1": "Adhesion molecule; significant DEG in GAS-stimulated PBMCs (FC=1.52, FDR=2.1e-20); leukocyte crawling",
-        "VCAM1": "Endothelial adhesion receptor; not significant in blood RNA-seq; literature evidence of endothelial upregulation",
-        "SELE": "E-selectin; not detected as significant DEG in blood datasets; literature adhesion marker",
-        "ITGA4": "Integrin alpha-4; not significant in blood transcriptomics; heterodimer partner of ITGB1",
-        "ITGB1": "Integrin beta-1; not significant after FDR correction in blood transcriptomics",
-        "C3": "Central complement component; significant DEG in GAS-stimulated PBMCs (FC=1.15, FDR=5.1e-19); opsonization",
-        "C5": "Complement component; not significant in any dataset after FDR correction",
-        "C5AR1": "C5a receptor; sub-threshold in GAS response (LFC=0.49, FDR=6.7e-4, |LFC|<1.0); nominal in chronic blood (P=0.043)",
-        "C1QA": "Classical complement initiator A chain; not significant after FDR correction (FDR=0.19)",
-        "C1QB": "Classical complement B chain; significant DEG in GAS-stimulated PBMCs (FC=1.16, FDR=1.6e-5)",
-        "NFKB1": "NF-kB p105/p50; significant DEG in GAS-stimulated PBMCs (FC=1.17, FDR=1.2e-16); nuclear transcription factor",
-        "RELA": "NF-kB p65; sub-threshold in GAS response (LFC=0.52, FDR=3.3e-3, |LFC|<1.0); activated downstream of antibodies",
-        "IRAK1": "IL-1R kinase; nominally significant in GAS response (P=0.045, FDR=0.16); protein phosphorylation in Delunardo 2013",
-        "TRAF6": "Ubiquitin ligase; not significant in transcriptomic blood cohorts",
-        "TGFB1": "TGF-beta master regulator; sub-threshold in GAS response (LFC=-0.65, FDR=1.97e-4, |LFC|<1.0); primary role in valvular fibrosis is local tissue protein-level",
-        "SMAD2": "TGF-beta effector; not significant in blood transcriptomics",
-        "SMAD3": "TGF-beta effector; not significant in blood transcriptomics",
-        "SMAD4": "Common co-SMAD; not significant in blood transcriptomics",
-        "MAPK1": "ERK2; nominally significant in GSE209591 (P=0.021, FDR=0.45); non-canonical fibrotic signaling",
-        "MAPK3": "ERK1; not significant in blood transcriptomics",
-        "MMP2": "Gelatinase A; significant DEG in GAS-stimulated PBMCs (FC=1.56, FDR=6.5e-3); basement membrane degradation",
-        "MMP9": "Gelatinase B; significant DEG in GAS-stimulated PBMCs (FC=1.16, FDR=6.4e-10); active intralesional remodeling",
-        "TIMP1": "MMP inhibitor; sub-threshold in GAS response (LFC=0.78, FDR=3.1e-9, |LFC|<1.0); balance with MMPs regulates matrix accumulation",
-        "COL1A1": "Fibrillar collagen; not significant in blood (structural valve ECM protein); literature marker of valve stiffening",
-        "COL3A1": "Reparative collagen; not significant in blood (structural valve ECM protein); literature marker of valve thickening",
-        "ACTA2": "Alpha-SMA; not significant in blood (intracellular filament); marker of activated VIC myofibroblasts in stenotic leaflets",
-        "VIM": "Vimentin; not significant in blood; cell-surface autoantigen targeted by cross-reactive antibodies (Delunardo 2013)",
-        "ELN": "Elastin; not significant in blood; literature histological marker of elastic fiber loss",
-        "MYH7": "Cardiac beta-myosin; sarcomeric autoantigen; not expressed/significant in blood; target of cross-reactive T cells and mAbs",
-        "LAMA1": "Laminin alpha-1; extracellular matrix autoantigen; target of carditis mAb 3.B6; not significant in blood",
-        "TPM1": "Tropomyosin; alpha-helical coiled-coil autoantigen recognized by carditis T cells; not significant in blood",
-        "ACTC1": "Cardiac actin; autoantigen target in sarcomeric myocarditis; not significant in blood",
-        "PPP1R12B": "MYPT2; novel sarcomeric autoantigen identified by PhIP-Seq (McGregor 2026); nominally significant in GSE74235 (P=0.047)",
-    }
-    return contexts.get(gene, f"Gene in RHD network; source: {source}")
+def describe(label, lfc, padj, call):
+    if call == "not tested":
+        return f"{label}: not tested (filtered as low count)"
+    return f"{label}: log2FC {fmt(lfc, '.2f')}, padj {fmt(padj, '.2g')} ({CALL_TEXT.get(call, call)})"
+
 
 def main():
     print("=" * 80)
-    print("EXTRACTING GENUINE DESeq2 DIFFERENTIAL EXPRESSION PROFILES")
+    print("COLLECTING DESeq2 EXPRESSION STATISTICS")
     print("=" * 80)
-    gse209591 = load_gse209591_all()
-    gse74235 = load_gse74235_all()
-    whole_tx = load_whole_transcriptome()
-    candidates = load_deg_candidate_proteins()
+    gas = load_gse74235_all()
+    rhd_h = load_gse209591_all("GSE209591_DESeq2")
+    rhd_arf = load_gse209591_all("GSE209591_RHD_vs_ARF")
 
-    target_genes = list(UNIPROT_MAP.keys())
     rows = []
+    for gene, info in UNIPROT_MAP.items():
+        row = {"Gene_Symbol": gene, "Protein_Name": info["Protein"], "UniProt_ID": info["UniProt"]}
+        parts = []
+        for prefix, label, data in [("GAS_PBMC", "GSE74235 PBMC + GAS", gas),
+                                    ("RHD_vs_Healthy", "GSE209591 RHD vs healthy", rhd_h),
+                                    ("RHD_vs_ARF", "GSE209591 RHD vs ARF", rhd_arf)]:
+            lfc, p, padj, call = stats_for(gene, data)
+            row[f"{prefix}_Log2FC"] = fmt(lfc, ".4f")
+            row[f"{prefix}_P_Value"] = fmt(p, ".4e")
+            row[f"{prefix}_Padj"] = fmt(padj, ".4e")
+            row[f"{prefix}_Call"] = call
+            parts.append(describe(label, lfc, padj, call))
+        row["Role"] = ROLES.get(gene, "")
+        row["Expression_Summary"] = "; ".join(parts)
+        rows.append(row)
 
-    for gene in target_genes:
-        result = pick_best_human_result(gene, gse209591, gse74235, whole_tx)
-        uniprot_info = UNIPROT_MAP[gene]
+    out = pd.DataFrame(rows)
+    order = {"UP": 0, "DOWN": 0, "SIG_LOW_LFC": 1, "NOMINAL": 2, "NOT_SIG": 3, "not tested": 4}
+    out["_o"] = out["GAS_PBMC_Call"].map(order)
+    out = out.sort_values(["_o", "Gene_Symbol"]).drop(columns="_o")
+    out.to_csv(OUTPUT_HUMAN, index=False)
+    print(f"[+] Wrote {len(out)} network host genes to: {OUTPUT_HUMAN}")
+    print(out["GAS_PBMC_Call"].value_counts().rename("GSE74235 calls").to_string())
+    print(out["RHD_vs_Healthy_Call"].value_counts().rename("RHD vs healthy calls").to_string())
 
-        if result is None:
-            rows.append({
-                "Gene_Symbol": gene,
-                "Protein_Name": uniprot_info["Protein"],
-                "UniProt_ID": uniprot_info["UniProt"],
-                "Log2_FC": "NA",
-                "P_Value": "NA",
-                "Adj_P_Value": "NA",
-                "Regulation": "Not in datasets",
-                "Significance_Level": "Not_Evaluated",
-                "Best_Dataset": "None",
-                "Clinical_Context": build_clinical_context(gene, 0, "Not_Significant", "None"),
-            })
-            continue
+    # Bacterial DEGs: straight from the combined per-comparison table
+    multi_path = os.path.join(DESEQ2, "spyogenes_multistage_deg_proteins.csv")
+    bac = pd.read_csv(multi_path) if os.path.exists(multi_path) else pd.DataFrame()
+    if not bac.empty:
+        bac = bac.assign(Statistic=np.where(bac["Dataset_Source"] == "GSE138408",
+                                            "Authors' Kal's Z-test FDR (not DESeq2)", "DESeq2 padj"))
+        bac["_abs"] = bac["Log2_Fold_Change"].abs()
+        bac = bac.sort_values(["Dataset_Source", "Comparison", "_abs"], ascending=[True, True, False]).drop(columns="_abs")
+    bac.to_csv(OUTPUT_BAC, index=False)
+    print(f"[+] Wrote {len(bac)} S. pyogenes DEG rows to: {OUTPUT_BAC}")
+    if not bac.empty:
+        print(bac.groupby("Comparison").size().rename("rows").to_string())
 
-        lfc = result["lfc"]
-        pval = result["pval"]
-        fdr = result["fdr"]
-        sig = result["sig_level"]
-        source = result["source"]
-
-        if gene in candidates:
-            cp = candidates[gene]
-            cp_fdr = cp["FDR"] if cp["FDR"] is not None else 1.0
-            cp_lfc = cp["Log2FC"]
-            if cp_fdr < 0.05 and abs(cp_lfc) >= 1.0:
-                lfc = cp_lfc
-                pval = cp["P_Value"]
-                fdr = cp_fdr
-                source = cp["Source"]
-                sig = "DESeq2_Significant"
-
-        regulation = determine_regulation(lfc, sig)
-        context = build_clinical_context(gene, lfc, sig, source)
-
-        rows.append({
-            "Gene_Symbol": gene,
-            "Protein_Name": uniprot_info["Protein"],
-            "UniProt_ID": uniprot_info["UniProt"],
-            "Log2_FC": f"{lfc:.4f}" if isinstance(lfc, float) else str(lfc),
-            "P_Value": f"{pval:.6e}" if pval is not None else "NA",
-            "Adj_P_Value": f"{fdr:.6e}" if fdr is not None else "NA",
-            "Regulation": regulation,
-            "Significance_Level": sig,
-            "Best_Dataset": source,
-            "Clinical_Context": context,
-        })
-
-    sig_order = {"DESeq2_Significant": 0, "Subthreshold_Significant": 1, "Nominally_Significant": 2, "Not_Significant": 3, "Not_Evaluated": 4}
-    rows.sort(key=lambda r: (sig_order.get(r["Significance_Level"], 4), float(r["Adj_P_Value"]) if r["Adj_P_Value"] != "NA" else 1.0))
-
-    fieldnames = ["Gene_Symbol", "Protein_Name", "UniProt_ID", "Log2_FC", "P_Value", "Adj_P_Value", "Regulation", "Significance_Level", "Best_Dataset", "Clinical_Context"]
-    with open(OUTPUT_HUMAN, "w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
-        writer.writeheader()
-        writer.writerows(rows)
-    print(f"[+] Wrote {len(rows)} verified human host DEGs to: {OUTPUT_HUMAN}")
-
-    # Bacterial DEGs
-    bac_encoded = load_spyogenes_encoded_proteins()
-    bac_multi = load_spyogenes_multistage()
-    bac_rows = []
-    seen = set()
-
-    for gene, data in bac_encoded.items():
-        seen.add(gene)
-        try:
-            lfc = float(data.get("Log2_Fold_Change", 0))
-            pval = data.get("P_Value", "NA")
-            fdr = data.get("FDR_Adj_PValue", "NA")
-            reg = data.get("Regulation", "")
-        except:
-            continue
-        bac_rows.append({
-            "Gene_Symbol": gene,
-            "Locus_Tag": data.get("Locus_Tag", ""),
-            "Protein_Name": data.get("Protein_Name", ""),
-            "UniProt_ID": data.get("UniProt_ID", ""),
-            "RefSeq_ID": data.get("RefSeq_Protein_ID", ""),
-            "Log2_FC": f"{lfc:.4f}",
-            "P_Value": str(pval),
-            "FDR_Adj_PValue": str(fdr),
-            "Regulation": reg,
-            "Significance_Level": "DESeq2_Significant",
-            "Infection_Stage": "Stage 3: Microvascular Endothelial Invasion",
-            "Dataset": "GSE263247",
-            "Subcellular_Location": data.get("Subcellular_Location", ""),
-            "RHD_Pathology_Mechanism": data.get("RHD_Pathology_Mechanism", ""),
-        })
-
-    for gene, data in bac_multi.items():
-        if gene in seen:
-            continue
-        seen.add(gene)
-        try:
-            lfc = float(data.get("Log2_Fold_Change", 0))
-            fdr = data.get("FDR_Adj_PValue", "NA")
-            reg = data.get("Regulation", "")
-        except:
-            continue
-        bac_rows.append({
-            "Gene_Symbol": gene,
-            "Locus_Tag": data.get("Identifier", data.get("Locus_Tag", "")),
-            "Protein_Name": data.get("Protein_Name", ""),
-            "UniProt_ID": "",
-            "RefSeq_ID": "",
-            "Log2_FC": f"{lfc:.4f}",
-            "P_Value": "NA",
-            "FDR_Adj_PValue": str(fdr),
-            "Regulation": reg,
-            "Significance_Level": "DESeq2_Significant",
-            "Infection_Stage": data.get("Infection_Stage", ""),
-            "Dataset": data.get("Dataset_Source", ""),
-            "Subcellular_Location": data.get("Subcellular_Location", ""),
-            "RHD_Pathology_Mechanism": "",
-        })
-
-    bac_rows.sort(key=lambda r: -abs(float(r["Log2_FC"])))
-    bac_fields = ["Gene_Symbol", "Locus_Tag", "Protein_Name", "UniProt_ID", "RefSeq_ID",
-                  "Log2_FC", "P_Value", "FDR_Adj_PValue", "Regulation", "Significance_Level",
-                  "Infection_Stage", "Dataset", "Subcellular_Location", "RHD_Pathology_Mechanism"]
-
-    with open(OUTPUT_BAC, "w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=bac_fields)
-        writer.writeheader()
-        writer.writerows(bac_rows)
-    print(f"[+] Wrote {len(bac_rows)} verified S. pyogenes DEGs to: {OUTPUT_BAC}")
-
-    # Synchronize network nodes
-    deg_map = {}
-    for r in rows:
-        deg_map[r["Gene_Symbol"]] = {
-            "LFC": float(r["Log2_FC"]) if r["Log2_FC"] != "NA" else 0.0,
-            "P": float(r["P_Value"]) if r["P_Value"] != "NA" else 1.0,
-            "FDR": float(r["Adj_P_Value"]) if r["Adj_P_Value"] != "NA" else 1.0,
-            "Reg": r["Regulation"],
-        }
-
+    # Network nodes: fixed rule = GSE74235 values, plus RHD-vs-healthy in their own columns
+    by_gene = out.set_index("Gene_Symbol")
+    def num(x, default):
+        return float(x) if x not in ("NA", None) else default
     for path in [NODES_EXPANDED, NODES_DRUGS]:
-        if os.path.exists(path):
-            df_node = pd.read_csv(path)
-            for idx, row in df_node.iterrows():
-                gene = str(row.get("Gene_Symbol", "")).strip()
-                if gene in deg_map:
-                    df_node.at[idx, "Log2_Fold_Change"] = deg_map[gene]["LFC"]
-                    df_node.at[idx, "P_Value"] = deg_map[gene]["P"]
-                    df_node.at[idx, "Adj_P_Value"] = deg_map[gene]["FDR"]
-                    df_node.at[idx, "Expression_Regulation"] = deg_map[gene]["Reg"]
-                elif str(row.get("Node_Type", "")).startswith("GAS"):
-                    df_node.at[idx, "Log2_Fold_Change"] = 0.0
-                    df_node.at[idx, "P_Value"] = 1.0
-                    df_node.at[idx, "Adj_P_Value"] = 1.0
-                    df_node.at[idx, "Expression_Regulation"] = "Not Evaluated / Trigger"
-            df_node.to_csv(path, index=False)
-            print(f"[+] Synchronized network nodes: {path}")
+        if not os.path.exists(path):
+            continue
+        df_node = pd.read_csv(path)
+        for col in ["Expression_Regulation", "Expression_Source", "RHD_Blood_Log2FC", "RHD_Blood_Padj", "RHD_Blood_Call"]:
+            if col not in df_node.columns:
+                df_node[col] = ""
+            df_node[col] = df_node[col].astype(object)
+        for idx, nrow in df_node.iterrows():
+            gene = str(nrow.get("Gene_Symbol", "")).strip()
+            if gene in by_gene.index:
+                g = by_gene.loc[gene]
+                call = g["GAS_PBMC_Call"]
+                df_node.at[idx, "Log2_Fold_Change"] = num(g["GAS_PBMC_Log2FC"], np.nan)
+                df_node.at[idx, "P_Value"] = num(g["GAS_PBMC_P_Value"], np.nan)
+                df_node.at[idx, "Adj_P_Value"] = num(g["GAS_PBMC_Padj"], np.nan)
+                df_node.at[idx, "Expression_Regulation"] = (
+                    {"UP": "Up in GAS-stimulated PBMCs", "DOWN": "Down in GAS-stimulated PBMCs"}.get(call, CALL_TEXT.get(call, call)))
+                df_node.at[idx, "Expression_Source"] = "GSE74235 (healthy PBMC + heat-killed GAS)"
+                df_node.at[idx, "RHD_Blood_Log2FC"] = g["RHD_vs_Healthy_Log2FC"]
+                df_node.at[idx, "RHD_Blood_Padj"] = g["RHD_vs_Healthy_Padj"]
+                df_node.at[idx, "RHD_Blood_Call"] = g["RHD_vs_Healthy_Call"]
+            else:
+                # Not a measured human gene: leave the statistics empty rather than
+                # writing placeholder values (log2FC 0, P 1) that look like results.
+                for col in ["Log2_Fold_Change", "P_Value", "Adj_P_Value"]:
+                    df_node.at[idx, col] = np.nan
+                for col in ["Expression_Source", "RHD_Blood_Log2FC", "RHD_Blood_Padj", "RHD_Blood_Call"]:
+                    df_node.at[idx, col] = ""
+                df_node.at[idx, "Expression_Regulation"] = (
+                    "Not evaluated (pathogen trigger)" if str(nrow.get("Node_Type", "")).startswith("GAS")
+                    else "Not evaluated (not a measured gene)")
+        df_node.to_csv(path, index=False)
+        print(f"[+] Updated network node expression columns: {path}")
 
-    print("=" * 80)
-    print("ALL EXPRESSION DATASETS SUCCESSFULLY COMPILED!")
-    print("=" * 80)
 
 if __name__ == "__main__":
     main()

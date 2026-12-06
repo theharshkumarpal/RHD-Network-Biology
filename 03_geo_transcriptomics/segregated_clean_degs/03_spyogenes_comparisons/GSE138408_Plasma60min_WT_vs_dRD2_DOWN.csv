@@ -1,0 +1,52 @@
+Gene_Symbol,Identifier,Protein_Name,Subcellular_Location,Log2_Fold_Change,FDR_Adj_PValue,Regulation,Comparison,Dataset_Source
+M28_Spy1072,M28_Spy1072,transposase,Cytoplasm,-2.206450877467426,0.00023347497782358968,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1576,M28_Spy1576,hypothetical ABC transporter permease protein,Cell membrane / Surface,-1.8453227722566246,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0206,M28_Spy0206,LSU ribosomal protein L34P,Cytoplasm,-1.8349407537295037,1.05556508415928e-12,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1811,M28_Spy1811,phage protein,Cytoplasm,-1.7589919004962051,0.007253629657705104,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+ska,ska,leucine rich protein,Cytoplasm,-1.7143734009629026,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1732,M28_Spy1732,"PTS system, cellobiose-specific IIC component",Cytoplasm,-1.691877704637668,0.010807911476460914,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0874,M28_Spy0874,Mg2+/citrate complex secondary transporter,Cell membrane / Surface,-1.691877704637668,0.010807911476460914,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1733,M28_Spy1733,"PTS system, cellobiose-specific IIB component",Cytoplasm,-1.6502539609728752,2.106202882515263e-05,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+atoE,atoE,hypothetical protein,Cytoplasm,-1.6006441229534258,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0147,M28_Spy0147,"PTS system, 3-keto-L-gulonate specific IIC component",Cytoplasm,-1.5972408304995929,2.125773748790235e-05,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+glnH,glnH,excinuclease ABC subunit B,Secreted,-1.5429520893341322,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1365,M28_Spy1365,16S small subunit ribosomal RNA,Cytoplasm,-1.5317480454607033,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1790,M28_Spy1790,DNA integration/recombination/invertion protein,Cytoplasm,-1.506959988719883,0.007390515432730511,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1613,M28_Spy1613,hypothetical protein,Cytoplasm,-1.494764691749578,0.049023924210067044,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+fruR,fruR,2-dehydropantoate 2-reductase,Cytoplasm,-1.4898663982715656,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+lacB.2,lacB.2,tagatose-6-phosphate kinase,Cytoplasm,-1.4854268271702418,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+lacF,lacF,"PTS system, lactose-specific IIBC component",Cytoplasm,-1.468675462880917,5.067669492207332e-10,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1803,M28_Spy1803,phage protein,Cytoplasm,-1.4288432988038744,0.04223286298532717,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1070,M28_Spy1070,GTP-binding protein OBG family,Cytoplasm,-1.4249666165225756,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+fruB,fruB,fructose repressor,Cytoplasm,-1.419579873093485,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0967,M28_Spy0967,putative membrane-associated alkaline phosphatase,Cell membrane / Surface,-1.4150374992788437,0.009197101945251723,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0146,M28_Spy0146,leucyl-tRNA synthetase,Cytoplasm,-1.4111954329844496,1.252433451066495e-12,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0148,M28_Spy0148,"PTS system, 3-keto-L-gulonate specific IIB component",Cytoplasm,-1.4080847386370767,2.607550166444507e-05,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+endoS,endoS,fructokinase,Cytoplasm,-1.3969565581767933,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1421,M28_Spy1421,trans-acting positive regulator,Cytoplasm,-1.3757190091183964,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0208,M28_Spy0208,N-acetylneuraminate-binding protein,Cytoplasm,-1.372658897008292,2.3068047451798004e-08,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1443,M28_Spy1443,"PTS system, galactose-specific IIC component",Cytoplasm,-1.3625700793847084,0.001095613267943602,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1731,M28_Spy1731,formate acetyltransferase,Cytoplasm,-1.3185295184254975,5.350969900992138e-07,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0210,M28_Spy0210,N-acetylneuraminate transport system permease protein,Cell membrane / Surface,-1.3145106233248793,0.0009587046053092051,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1160,M28_Spy1160,dihydroorotate dehydrogenase,Cytoplasm,-1.289506617194985,0.03404468493308488,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+rpmG,rpmG,LSU ribosomal protein L32P,Cytoplasm,-1.257496222292364,1.7483902145023265e-06,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1528,M28_Spy1528,endo-beta-N-acetylglucosaminidase F2 precursor,Cytoplasm,-1.2451124978365313,0.01154082908185334,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0116,M28_Spy0116,short-chain fatty acids transporter,Cell membrane / Surface,-1.209817728565825,3.3692771910249845e-13,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+czcD,czcD,hypothetical cytosolic protein,Cytoplasm,-1.2021888506132667,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+lacD.2,lacD.2,"PTS system, lactose-specific IIA component",Cytoplasm,-1.1175695963811763,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1746,M28_Spy1746,"transcriptional regulator, MutR family",Cytoplasm,-1.0901978089715783,0.02144137940446871,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1736,M28_Spy1736,"transcriptional regulator, DeoR family",Cytoplasm,-1.08639720409179,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1197,M28_Spy1197,xylose repressor,Cytoplasm,-1.0782285224063473,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0440,M28_Spy0440,transcriptional regulator,Cytoplasm,-1.0721497857558353,0.010827220419620224,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0771,M28_Spy0771,LSU ribosomal protein L7/L12P,Cytoplasm,-1.0699020132301562,4.5184464492487995e-07,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1799,M28_Spy1799,phage protein,Cytoplasm,-1.0573331750659516,0.01499528649735108,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1794,M28_Spy1794,phage transcriptional repressor,Cytoplasm,-1.0506260730699681,0.009741103799590188,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+carB,carB,hypothetical protein,Cytoplasm,-1.0490621738279413,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0650,M28_Spy0650,IgG-degrading protease,Secreted,-1.0426443374084937,0.004896634724418409,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+lacC.2,lacC.2,tagatose-bisphosphate aldolase,Cytoplasm,-1.0145204177387117,4.7361514109955325e-14,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0333,M28_Spy0333,methionyl-tRNA synthetase,Cytoplasm,-1.0123837244558322,0.003306584339075617,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1055,M28_Spy1055,D-alanine-activating enzyme,Cytoplasm,-1.0079927907535307,9.704756931506794e-08,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+copA,copA,copper chaperone,Cytoplasm,-1.0072201531533602,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+glnQ.2,glnQ.2,transporter,Cell membrane / Surface,-1.006490516005022,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy1420,M28_Spy1420,transaldolase,Cytoplasm,-1.0025602403185638,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408
+M28_Spy0757,M28_Spy0757,hypothetical membrane spanning protein,Cell membrane / Surface,-1.001100314054268,0.0,DOWN_IN_WT_vs_dRD2,Human plasma 60min: WT vs dRD2 mutant,GSE138408

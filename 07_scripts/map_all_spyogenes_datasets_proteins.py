@@ -3,7 +3,7 @@ Map Proteins for All Three S. pyogenes Bacterial Datasets
 ========================================================
 1. GSE309825: Acute Pharyngitis vs. Asymptomatic Carrier (58 Throat Swabs)
 2. GSE138408: Human Blood / Plasma Exposure (15m and 60m)
-3. GSE263247: Microvascular Endothelial Invasion
+3. GSE263247: WT vs d-perR mutant during endothelial infection
 
 Outputs:
   - 03_geo_transcriptomics/deseq2_deg_results/GSE138408_Spyogenes_Plasma_15min_annotated_proteins.csv
@@ -164,7 +164,9 @@ def map_gse309825():
             "Dataset": "GSE309825 (Throat Swabs: Acute vs Carrier)"
         })
 
-    res_df = pd.DataFrame(records)
+    res_df = pd.DataFrame(records, columns=["Gene_Symbol", "Gene_ID", "Protein_Name", "Subcellular_Location",
+                                            "Log2_Fold_Change", "P_Value", "FDR_Adj_PValue", "Regulation",
+                                            "RHD_Pathology_Mechanism", "Dataset"])
     res_df.to_csv(out_csv, index=False)
     print(f"[+] Saved {len(res_df)} annotated proteins to: {out_csv}")
 
@@ -173,64 +175,39 @@ def build_combined_multistage_table():
     print("BUILDING COMBINED MULTI-STAGE S. PYOGENES PROTEIN TABLE")
     print("=" * 80)
 
-    # Load all 3
+    # One row per significant gene per comparison. "Comparison" says what was compared;
+    # none of these datasets compares infection stages with each other.
     df_endo = pd.read_csv(os.path.join(RES_DIR, "spyogenes_deg_encoded_proteins.csv"))
-    df_endo["Infection_Stage"] = "Stage 3: Microvascular Endothelial Invasion"
-    df_endo["Dataset_Source"] = "GSE263247"
-
     df_swab = pd.read_csv(os.path.join(RES_DIR, "GSE309825_Spyogenes_Acute_vs_Carrier_annotated_proteins.csv"))
-    df_swab["Infection_Stage"] = "Stage 1: Acute Pharyngitis vs. Carrier (Throat Origin)"
-    df_swab["Dataset_Source"] = "GSE309825"
+    sources = [
+        (df_swab, "Gene_ID", "FDR_Adj_PValue", "Throat swabs: acute pharyngitis vs carrier", "GSE309825"),
+    ]
+    for tp in ["15min", "60min"]:
+        df_p = pd.read_csv(os.path.join(RES_DIR, f"GSE138408_Spyogenes_Plasma_{tp}_annotated_proteins.csv"))
+        sources.append((df_p, "Locus_Tag", "FDR_PValue", f"Human plasma {tp}: WT vs dRD2 mutant", "GSE138408"))
+    sources.append((df_endo, "Locus_Tag", "FDR_Adj_PValue", "Endothelial infection: WT vs d-perR mutant", "GSE263247"))
 
-    df_plasma15 = pd.read_csv(os.path.join(RES_DIR, "GSE138408_Spyogenes_Plasma_15min_annotated_proteins.csv"))
-    df_plasma15["Infection_Stage"] = "Stage 2: Bloodstream Entry (15m Plasma)"
-    df_plasma15["Dataset_Source"] = "GSE138408"
-
-    # Harmonize columns
     master_records = []
-    for _, r in df_swab.iterrows():
-        master_records.append({
-            "Gene_Symbol": r["Gene_Symbol"],
-            "Identifier": r["Gene_ID"],
-            "Protein_Name": r["Protein_Name"],
-            "Subcellular_Location": r["Subcellular_Location"],
-            "Log2_Fold_Change": r["Log2_Fold_Change"],
-            "FDR_Adj_PValue": r["FDR_Adj_PValue"],
-            "Regulation": r["Regulation"],
-            "Infection_Stage": r["Infection_Stage"],
-            "Dataset_Source": r["Dataset_Source"]
-        })
+    for df, id_col, fdr_col, comparison, gse in sources:
+        for _, r in df.iterrows():
+            master_records.append({
+                "Gene_Symbol": r["Gene_Symbol"],
+                "Identifier": r[id_col],
+                "Protein_Name": r["Protein_Name"],
+                "Subcellular_Location": r["Subcellular_Location"],
+                "Log2_Fold_Change": r["Log2_Fold_Change"],
+                "FDR_Adj_PValue": r[fdr_col],
+                "Regulation": r["Regulation"],
+                "Comparison": comparison,
+                "Dataset_Source": gse,
+            })
 
-    for _, r in df_plasma15.iterrows():
-        master_records.append({
-            "Gene_Symbol": r["Gene_Symbol"],
-            "Identifier": r["Locus_Tag"],
-            "Protein_Name": r["Protein_Name"],
-            "Subcellular_Location": r["Subcellular_Location"],
-            "Log2_Fold_Change": r["Log2_Fold_Change"],
-            "FDR_Adj_PValue": r["FDR_PValue"],
-            "Regulation": r["Regulation"],
-            "Infection_Stage": r["Infection_Stage"],
-            "Dataset_Source": r["Dataset_Source"]
-        })
-
-    for _, r in df_endo.iterrows():
-        master_records.append({
-            "Gene_Symbol": r["Gene_Symbol"],
-            "Identifier": r["Locus_Tag"],
-            "Protein_Name": r["Protein_Name"],
-            "Subcellular_Location": r["Subcellular_Location"],
-            "Log2_Fold_Change": r["Log2_Fold_Change"],
-            "FDR_Adj_PValue": r["FDR_Adj_PValue"],
-            "Regulation": r["Regulation"],
-            "Infection_Stage": r["Infection_Stage"],
-            "Dataset_Source": r["Dataset_Source"]
-        })
-
-    master_df = pd.DataFrame(master_records)
+    master_df = pd.DataFrame(master_records, columns=["Gene_Symbol", "Identifier", "Protein_Name", "Subcellular_Location",
+                                                      "Log2_Fold_Change", "FDR_Adj_PValue", "Regulation",
+                                                      "Comparison", "Dataset_Source"])
     out_master = os.path.join(RES_DIR, "spyogenes_multistage_deg_proteins.csv")
     master_df.to_csv(out_master, index=False)
-    print(f"[+] Successfully saved Master Multi-Stage Table ({len(master_df)} rows) to:\n    {out_master}")
+    print(f"[+] Saved combined S. pyogenes DEG table ({len(master_df)} rows) to:\n    {out_master}")
     print("=" * 80)
 
 if __name__ == "__main__":

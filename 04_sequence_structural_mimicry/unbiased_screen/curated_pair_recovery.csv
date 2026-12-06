@@ -1,0 +1,7 @@
+Edge_ID,GAS_Protein_ID,Human_Gene,In_Screened_Proteome,Best_HSP_Score,FDR,Rank_Among_Human_Proteins,Human_Proteins_With_Shared_Pentapeptide,Recovered_FDR_le_0.05
+CM01,P02977,MYH7,True,41.0,0.7277,166.0,4138.0,False
+CM02,GAC,MYH7,False,,,,,
+CM03,GAC,LAMA1,False,,,,,
+CM04,P0C0C6,VIM,True,,,,4550.0,False
+CM05,P0C0J1,VIM,True,23.0,0.9549,2216.0,2695.0,False
+CM06,M6,TPM1,False,,,,,
