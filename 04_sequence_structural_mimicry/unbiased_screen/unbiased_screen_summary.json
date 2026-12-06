@@ -1,0 +1,20 @@
+{
+  "Method": "Exact shared 5-mer seed, ungapped BLOSUM62 extension (+/-12), best HSP per protein pair, shuffle-null empirical FDR",
+  "GAS_Proteins": 1692,
+  "Human_Proteins": 20414,
+  "Protein_Pairs_Tested": 34540488,
+  "Pairs_With_Shared_Pentapeptide": 3438680,
+  "Seed_Pairs_Extended": 4366185,
+  "Null_Shuffles_Each_Of_Global_And_Local": 5,
+  "RNG_Seed": 20261206,
+  "Null_Pairs_Per_Shuffle_Mean": 3268681.3,
+  "Pairs_FDR_le_0.25_written": 5416,
+  "Pairs_FDR_le_0.05": 2932,
+  "Pairs_FDR_le_0.05_excluding_low_complexity_and_conserved_motifs": 846,
+  "Conserved_Motif_Pairs_FDR_le_0.05": 1086,
+  "Low_Complexity_Pairs_FDR_le_0.05": 1655,
+  "Distinct_Human_Proteins_FDR_le_0.05": 673,
+  "Distinct_GAS_Proteins_FDR_le_0.05": 289,
+  "Score_Needed_For_FDR_0.05": 57,
+  "Runtime_Seconds": 113.8
+}

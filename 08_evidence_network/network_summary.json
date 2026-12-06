@@ -1,0 +1,165 @@
+{
+  "Nodes": {
+    "Human": 89,
+    "S_pyogenes": 8
+  },
+  "Edges": {
+    "PPI_STRING": 728,
+    "Mimicry_curated": 6,
+    "Mimicry_screen": 4
+  },
+  "Path_Completion_Proteins": [
+    "KNG1",
+    "MYLK",
+    "TREM2"
+  ],
+  "Roles": {
+    "Bridge": 40,
+    "Disease gene": 30,
+    "Autoantigen (antibody evidence)": 8,
+    "Screen candidate": 4,
+    "Curated mimicry target": 4,
+    "Bridge (path)": 3
+  },
+  "Connected_Components": 1,
+  "Parameters": {
+    "STRING_min_score": 700,
+    "SCREEN_FDR": 0.05,
+    "SCREEN_CAP": 0.3,
+    "MIN_CV_TPM": 5.0,
+    "MAX_DIST_TO_DISEASE": 2,
+    "N_SCREEN_TARGETS": 20,
+    "BRIDGE_K": 40,
+    "DISEASE_IN_NETWORK": 30,
+    "DISEASE_MIN_SCORE": 0.5,
+    "RWR_restart": 0.4,
+    "Permutations": 1000,
+    "Weights": {
+      "Mimicry": 0.25,
+      "Immunology": 0.2,
+      "Tissue_Expression": 0.1,
+      "Disease_Expression": 0.1,
+      "Trigger_Expression": 0.1,
+      "Genetic": 0.1,
+      "Network": 0.15
+    }
+  },
+  "Disease_Gene_Set": {
+    "Size": 80,
+    "GWAS": 14,
+    "Literature": 37,
+    "RHD_Blood_DEG": 34
+  },
+  "Screen_Edge_Funnel": {
+    "significant_no_lowcomplexity_no_motif": 846,
+    "expressed_in_heart_or_vessel": 559,
+    "exposed_on_both_sides_uniprot": 4,
+    "within_2_steps_of_disease_gene": 4,
+    "kept": 4
+  },
+  "Proximity_Tests": [
+    {
+      "Test": "Curated mimicry targets vs disease genes",
+      "n_targets": 4,
+      "n_disease": 80,
+      "Observed_Mean_Distance": 1.25,
+      "Null_Mean": 1.602,
+      "Null_SD": 0.252,
+      "Z": -1.39,
+      "Empirical_P_closer": 0.1818
+    },
+    {
+      "Test": "Curated targets + immunology-supported autoantigens vs disease genes",
+      "n_targets": 9,
+      "n_disease": 77,
+      "Observed_Mean_Distance": 1.444,
+      "Null_Mean": 1.711,
+      "Null_SD": 0.2,
+      "Z": -1.33,
+      "Empirical_P_closer": 0.1209
+    },
+    {
+      "Test": "Screen targets (FDR<=0.05, heart/vessel-expressed, exposed on both sides) vs disease genes",
+      "n_targets": 4,
+      "n_disease": 80,
+      "Observed_Mean_Distance": 1.5,
+      "Null_Mean": 1.581,
+      "Null_SD": 0.244,
+      "Z": -0.33,
+      "Empirical_P_closer": 0.5684
+    }
+  ],
+  "Weight_Sensitivity": {
+    "Draws": 1000,
+    "Median_Spearman_vs_default": 0.731,
+    "P05_Spearman": 0.433
+  },
+  "Curated_Pair_Recovery_By_Screen": [
+    {
+      "Edge_ID": "CM01",
+      "GAS_Protein_ID": "P02977",
+      "Human_Gene": "MYH7",
+      "In_Screened_Proteome": true,
+      "Best_HSP_Score": 41.0,
+      "FDR": 0.7277,
+      "Rank_Among_Human_Proteins": 166.0,
+      "Human_Proteins_With_Shared_Pentapeptide": 4138.0,
+      "Recovered_FDR_le_0.05": false
+    },
+    {
+      "Edge_ID": "CM02",
+      "GAS_Protein_ID": "GAC",
+      "Human_Gene": "MYH7",
+      "In_Screened_Proteome": false,
+      "Best_HSP_Score": NaN,
+      "FDR": NaN,
+      "Rank_Among_Human_Proteins": NaN,
+      "Human_Proteins_With_Shared_Pentapeptide": NaN,
+      "Recovered_FDR_le_0.05": NaN
+    },
+    {
+      "Edge_ID": "CM03",
+      "GAS_Protein_ID": "GAC",
+      "Human_Gene": "LAMA1",
+      "In_Screened_Proteome": false,
+      "Best_HSP_Score": NaN,
+      "FDR": NaN,
+      "Rank_Among_Human_Proteins": NaN,
+      "Human_Proteins_With_Shared_Pentapeptide": NaN,
+      "Recovered_FDR_le_0.05": NaN
+    },
+    {
+      "Edge_ID": "CM04",
+      "GAS_Protein_ID": "P0C0C6",
+      "Human_Gene": "VIM",
+      "In_Screened_Proteome": true,
+      "Best_HSP_Score": NaN,
+      "FDR": NaN,
+      "Rank_Among_Human_Proteins": NaN,
+      "Human_Proteins_With_Shared_Pentapeptide": 4550.0,
+      "Recovered_FDR_le_0.05": false
+    },
+    {
+      "Edge_ID": "CM05",
+      "GAS_Protein_ID": "P0C0J1",
+      "Human_Gene": "VIM",
+      "In_Screened_Proteome": true,
+      "Best_HSP_Score": 23.0,
+      "FDR": 0.9549,
+      "Rank_Among_Human_Proteins": 2216.0,
+      "Human_Proteins_With_Shared_Pentapeptide": 2695.0,
+      "Recovered_FDR_le_0.05": false
+    },
+    {
+      "Edge_ID": "CM06",
+      "GAS_Protein_ID": "M6",
+      "Human_Gene": "TPM1",
+      "In_Screened_Proteome": false,
+      "Best_HSP_Score": NaN,
+      "FDR": NaN,
+      "Rank_Among_Human_Proteins": NaN,
+      "Human_Proteins_With_Shared_Pentapeptide": NaN,
+      "Recovered_FDR_le_0.05": NaN
+    }
+  ]
+}

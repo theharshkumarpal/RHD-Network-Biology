@@ -110,3 +110,12 @@ python3 07_scripts/analyze_network.py
 
 On Windows, clone to a short path (for example `C:hd`): some file paths in this
 repository are long enough to hit the 260-character limit.
+
+## Evidence-weighted network (`08_evidence_network/`)
+Rebuilt from data by fixed rules: unbiased sequence screen with a shuffle null, curated experimental mimicry
+edges, STRING bridges to GWAS / literature / blood-DEG disease genes, GTEx tissue expression, UniProt localisation,
+per-node evidence scores, degree-matched proximity test and weight-sensitivity analysis. Read
+`08_evidence_network/README.md` for the results and their limits (the sequence screen did not recover the
+experimental mimics; targets are not significantly closer to disease genes than chance).
+Run: `screen_mimicry_unbiased.py`, `fetch_gwas_rhd_associations.py`, `fetch_gtex_cardiac_expression.py`,
+`fetch_uniprot_localization.py`, `build_evidence_network.py`, `plot_evidence_network.py`.

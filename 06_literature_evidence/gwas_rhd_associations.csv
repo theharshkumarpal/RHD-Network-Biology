@@ -1,0 +1,49 @@
+Query_Trait,Gene_Symbol,Association_ID,P_Value,Reported_Trait,Variant,PubMed_ID,Study_Accession,First_Author
+rheumatic heart disease,,192791301,1e-08,ICD10 I05-I09: Chronic rheumatic heart diseases,chrX:153043476-A,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,,192791295,3.0000000000000004e-08,ICD10 I05-I09: Chronic rheumatic heart diseases,chr9:73973936-C,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,,192791289,8e-10,ICD10 I05-I09: Chronic rheumatic heart diseases,chr9:22115960-G,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,,192791283,4e-08,ICD10 I05-I09: Chronic rheumatic heart diseases,chr8:48071171-G,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,,192791277,4e-08,ICD10 I05-I09: Chronic rheumatic heart diseases,chr8:42903454-G,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,,192791271,1e-11,ICD10 I05-I09: Chronic rheumatic heart diseases,chr6:160576086-T,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,,192791266,2e-08,ICD10 I05-I09: Chronic rheumatic heart diseases,chr4:110742777-T,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,,192791260,5e-08,ICD10 I05-I09: Chronic rheumatic heart diseases,chr22:33327897-A,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,,192791254,5e-08,ICD10 I05-I09: Chronic rheumatic heart diseases,chr19:5578326-C,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,,192791248,5e-08,ICD10 I05-I09: Chronic rheumatic heart diseases,chr17:11992053-C,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,,192791242,9.000000000000001e-09,ICD10 I05-I09: Chronic rheumatic heart diseases,chr13:89008769-A,40770095,GCST90667776,UK Biobank Whole-Genome Sequencing Consortium
+rheumatic heart disease,CYCSP30,191275217,1e-08,Rheumatic disease of the heart valves (PheCode 394),rs149068273-?,40465716,GCST90651498,Liu TY
+rheumatic heart disease,RPL23AP68,191275217,1e-08,Rheumatic disease of the heart valves (PheCode 394),rs149068273-?,40465716,GCST90651498,Liu TY
+rheumatic heart disease,CFH,88937416,9e-07,Rheumatic heart disease,rs3753395-?,34106200,GCST012115,Machipisa T
+rheumatic heart disease,NRG1,88937410,9e-07,Rheumatic heart disease,rs10755888-?,34106200,GCST012115,Machipisa T
+rheumatic heart disease,MMADHC-DT,88937402,7e-07,Rheumatic heart disease,rs13393120-?,34106200,GCST012115,Machipisa T
+rheumatic heart disease,MTATP6P21,88937394,4e-07,Rheumatic heart disease,rs10243436-?,34106200,GCST012115,Machipisa T
+rheumatic heart disease,STAG3L4,88937394,4e-07,Rheumatic heart disease,rs10243436-?,34106200,GCST012115,Machipisa T
+rheumatic heart disease,DPPA3P9,88937386,4e-07,Rheumatic heart disease,rs73295430-?,34106200,GCST012115,Machipisa T
+rheumatic heart disease,HNRNPA1P4,88937386,4e-07,Rheumatic heart disease,rs73295430-?,34106200,GCST012115,Machipisa T
+rheumatic heart disease,IGKV1D-32,88937379,3e-07,Rheumatic heart disease,rs2386325-?,34106200,GCST012115,Machipisa T
+rheumatic heart disease,IGKV1D-33,88937379,3e-07,Rheumatic heart disease,rs2386325-?,34106200,GCST012115,Machipisa T
+rheumatic heart disease,TINCR,88937359,6e-06,Rheumatic heart disease,rs636565-?,34106200,GCST012116,Machipisa T
+rheumatic heart disease,ZNRF4,88937359,6e-06,Rheumatic heart disease,rs636565-?,34106200,GCST012116,Machipisa T
+rheumatic heart disease,CFH,88937353,6e-06,Rheumatic heart disease,rs7535263-?,34106200,GCST012116,Machipisa T
+rheumatic heart disease,CHODL,88937346,4.9999999999999996e-06,Rheumatic heart disease,rs174742-?,34106200,GCST012116,Machipisa T
+rheumatic heart disease,PARVA,88937338,3e-06,Rheumatic heart disease,rs35209562-?,34106200,GCST012116,Machipisa T
+rheumatic heart disease,TEAD1,88937338,3e-06,Rheumatic heart disease,rs35209562-?,34106200,GCST012116,Machipisa T
+rheumatic heart disease,CAVIN3,88937330,3e-06,Rheumatic heart disease,rs11600751-?,34106200,GCST012116,Machipisa T
+rheumatic heart disease,CCKBR,88937330,3e-06,Rheumatic heart disease,rs11600751-?,34106200,GCST012116,Machipisa T
+rheumatic heart disease,GGCTP3,88937323,2e-07,Rheumatic heart disease,rs11125426-?,34106200,GCST012116,Machipisa T
+rheumatic heart disease,NRXN1-DT,88937323,2e-07,Rheumatic heart disease,rs11125426-?,34106200,GCST012116,Machipisa T
+rheumatic heart disease,NRG1,88937302,2e-06,Rheumatic heart disease,rs10755888-?,34106200,GCST012117,Machipisa T
+rheumatic heart disease,CTNNA3,88937296,1e-06,Rheumatic heart disease,rs11597859-?,34106200,GCST012117,Machipisa T
+rheumatic heart disease,NINJ2,88937289,1e-06,Rheumatic heart disease,rs10774343-?,34106200,GCST012117,Machipisa T
+rheumatic heart disease,DPPA3P9,88937281,1e-06,Rheumatic heart disease,rs73295430-?,34106200,GCST012117,Machipisa T
+rheumatic heart disease,HNRNPA1P4,88937281,1e-06,Rheumatic heart disease,rs73295430-?,34106200,GCST012117,Machipisa T
+rheumatic heart disease,LINC02775,88937274,1e-06,Rheumatic heart disease,rs1795030-?,34106200,GCST012117,Machipisa T
+rheumatic heart disease,RNU6-256P,88937262,4e-08,Rheumatic heart disease,rs1219406-C,34106200,GCST012117,Machipisa T
+rheumatic heart disease,SORL1,88937262,4e-08,Rheumatic heart disease,rs1219406-C,34106200,GCST012117,Machipisa T
+rheumatic heart disease,HLA-B,62055739,3e-06,Rheumatic heart disease,rs9405084-?,32488134,GCST010509,Auckland K
+rheumatic heart disease,HLA-DQB1,62055733,2e-07,Rheumatic heart disease,rs28724238-?,32488134,GCST010509,Auckland K
+rheumatic heart disease,PBX2,62055726,3e-10,Rheumatic heart disease,rs201026476-?,32488134,GCST010509,Auckland K
+rheumatic heart disease,IGHV3-62,21532756,4e-09,Rheumatic heart disease,rs11846409-?; rs200931578-G; rs201076896-C; rs201691548-A; rs202117805-G; rs202166511-C,28492228,GCST004366,Parks T
+rheumatic heart disease,IGHV4-61,21532756,4e-09,Rheumatic heart disease,rs11846409-?; rs200931578-G; rs201076896-C; rs201691548-A; rs202117805-G; rs202166511-C,28492228,GCST004366,Parks T
+rheumatic heart disease,IGHVII-62-1,21532756,4e-09,Rheumatic heart disease,rs11846409-?; rs200931578-G; rs201076896-C; rs201691548-A; rs202117805-G; rs202166511-C,28492228,GCST004366,Parks T
+rheumatic heart disease,IGHV3-62,21532060,4e-09,Rheumatic heart disease,rs11846409-?,28492228,GCST004366,Parks T
+rheumatic heart disease,IGHVII-62-1,21532060,4e-09,Rheumatic heart disease,rs11846409-?,28492228,GCST004366,Parks T
